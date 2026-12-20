@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- claude-bridge.md section 7, "İz'de": no cleartext, only the system's authorities (Tailscale's certificate is a
+     public one), no domain exception. The debug build's emulator trial adds its own file under src/debug. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>İz 2 · Takımyıldız</title>
+<link rel="stylesheet" href="../common/fonts.css">
+<link rel="stylesheet" href="../common/frame.css">
+<link rel="stylesheet" href="style.css">
+<style>
+  .desk { width: 330px; }
+  .desk .groups { overflow-y: auto; max-height: 52vh; padding-right: 4px; display: flex; flex-direction: column; gap: 10px; scrollbar-width: thin; }
+  .desk .groups h3 { font: 600 12px "Barlow Condensed", sans-serif; color: #8a8a94; margin: 4px 0 2px; }
+  .desk .flows { grid-template-columns: 1fr 1fr; }
+  .desk .flows button.on { border-color: #cfc8ff; color: #fff; }
+</style>
+</head>
+<body>
+
+<aside class="desk">
+  <div class="nav"><a href="../index.html">İz 2</a><a class="on" href="#">Takımyıldız</a><a href="../README.md">Tasarım notu</a></div>
+  <div><h1>Takımyıldız</h1><div class="sub">İz 2 · bütün uygulama</div></div>
+  <p class="about">Gökte dokunmak alanın sayfasını açar, basılı tutmak alanın asıl eylemini yapar. Aşağıdaki düğmeler her ekrana baştan, aynı dokunuşlarla gider.</p>
+  <div class="flows" id="clock"><button data-flow="later">Saat +45 dk</button><button data-flow="morning">Sabaha atla</button><button data-flow="shade">Bildirim çubuğu</button><button data-flow="ritim">Gece geçsin, ruh hali bildirimi</button></div>
+  <div class="groups" id="groups"></div>
+  <p class="hint">Ses ilk dokunuşta açılır. Üst kenardan aşağı çekmek bildirim çubuğunu açar.</p>
+  <div class="log"></div>
+</aside>
+
+<div class="phone-wrap"><div class="phone"><div class="screen" id="screen">
+  <canvas id="sky" width="407" height="904"></canvas>
+  <div class="night"></div>
+  <div class="dawn" id="dawn"></div>
+  <div id="home"><div id="homeIn">
+    <div class="top">
+      <div><div class="brand">İz</div><div class="today" id="today"></div><button class="statuschip" id="statusChip"><i></i>Durum</button></div>
+      <div class="topr"><button class="ibtn" id="gear" aria-label="Ayarlar"></button></div>
+    </div>
+    <div id="links"></div>
+    <div class="passive-title" id="passiveTitle">İz'in kendisi topladıkları</div>
+    <div id="stars"></div>
+  </div></div>
+  <div id="stack"></div>
+  <div class="scrim" id="scrim"></div>
+  <div class="sheet" id="sheet"></div>
+
+  <div id="mood">
+    <canvas id="field" width="117" height="242"></canvas>
+    <canvas id="neb" width="407" height="904"></canvas>
+    <div class="veil"></div>
+    <div class="words"><span style="top:150px;left:50%;transform:translateX(-50%)">enerjik</span><span style="bottom:118px;left:50%;transform:translateX(-50%)">durgun</span><span style="top:50%;left:14px">kötü</span><span style="top:50%;right:14px">iyi</span></div>
+    <button class="x" id="moodX" aria-label="Kapat">×</button>
+    <div class="ask" id="ask">Şu an hangi renktesin?</div>
+    <div id="pick"><div class="glow"></div><div class="dot"></div></div>
+    <div class="save" id="save"><input id="note" maxlength="24" placeholder="tek kelime, istersen"><button id="saveBtn">Kaydet</button></div>
+  </div>
+  <div class="whisper" id="whisper"></div>
+  <div class="sys" id="sys"></div>
+</div></div></div>
+
+<script src="../common/core.js"></script>
+<script src="data.js"></script>
+<script src="inventory.js"></script>
+<script src="app.js"></script>
+<script>
+(function () {
+  "use strict";
+  const run = (location.hash.match(/run=([\w-]+)/) || [])[1];
+  const groups = {};
+  IZ_SCREENS.forEach((s) => (groups[s.group] = groups[s.group] || []).push(s));
+  document.getElementById("groups").innerHTML = Object.entries(groups).map(([g, list]) =>
+    `<div><h3>${g}</h3><div class="flows">${list.map((s) => `<button data-run="${s.id}" class="${s.id === run ? "on" : ""}" title="${s.covers}">${s.title}</button>`).join("")}</div></div>`).join("");
+  // A button resets the app in place and plays the path; no reload, so the page keeps the user's
+  // activation and sounds keep playing. #run=<id> in the address does the same on load (silent until a first touch).
+  const play = (id) => {
+    const s = IZ_SCREENS.find((x) => x.id === id); if (!s) return;
+    document.querySelectorAll("[data-run]").forEach((b) => b.classList.toggle("on", b.dataset.run === id));
+    history.replaceState(null, "", "#run=" + id);
+    IzApp.reset();
+    window.__run = "running";
+    IzRun(s.steps).then(() => (window.__run = "done"), (e) => { if (e.message === "aborted") return; window.__run = "fail"; Iz.log("yol bulunamadı · " + e.message); });
+  };
+  document.querySelectorAll("[data-run]").forEach((b) => b.addEventListener("click", () => play(b.dataset.run)));
+  document.querySelectorAll("#clock [data-flow]").forEach((b) => b.addEventListener("click", () => IzApp.flows[b.dataset.flow]()));
+  if (run) setTimeout(() => play(run), 300);
+})();
+</script>
+</body>
+</html>

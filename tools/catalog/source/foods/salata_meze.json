@@ -1,0 +1,338 @@
+{
+  "category": "salata_meze",
+  "foods": [
+    {
+      "key": "coban_salatasi",
+      "name": "Çoban salatası",
+      "aliases": ["domates salatası", "gavur salatası", "salatalık domates salatası"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 170457, "desc": "Tomatoes, red, ripe, raw, year round average", "g": 200},
+          {"fdc": 168409, "desc": "Cucumber, with peel, raw", "g": 150},
+          {"fdc": 170427, "desc": "Peppers, sweet, green, raw", "g": 40},
+          {"fdc": 170000, "desc": "Onions, raw", "g": 30},
+          {"fdc": 2709796, "desc": "Parsley, raw", "g": 5},
+          {"fdc": 171413, "desc": "Oil, olive, salad or cooking", "g": 14},
+          {"fdc": 167747, "desc": "Lemon juice, raw", "g": 10}
+        ],
+        "basis": "tahmin: tek kişilik çoban salatası; 2 orta domates, 1 salatalık, 1 biber, bir parça soğan, maydanoz, 1 yemek kaşığı zeytinyağı ve limon suyu"
+      },
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 170457, "desc": "Tomatoes, red, ripe, raw, year round average", "portion": "cup, chopped or sliced"}},
+        {"unit": "tabak", "container": {"fdc": 170457, "desc": "Tomatoes, red, ripe, raw, year round average", "portion": "cup, chopped or sliced"}},
+        {"unit": "yemek_kasigi", "container": {"fdc": 170457, "desc": "Tomatoes, red, ripe, raw, year round average", "portion": "cup, chopped or sliced"}}
+      ],
+      "note": "Kap gramı doğranmış domatesin 1 cup ağırlığından (salatanın ana malzemesi, benzer parça yoğunluğu)."
+    },
+    {
+      "key": "mevsim_salatasi",
+      "name": "Mevsim salatası",
+      "aliases": ["yeşil salata", "marul salatası", "karışık salata"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 169248, "desc": "Lettuce, iceberg (includes crisphead types), raw", "g": 100},
+          {"fdc": 170457, "desc": "Tomatoes, red, ripe, raw, year round average", "g": 80},
+          {"fdc": 168409, "desc": "Cucumber, with peel, raw", "g": 60},
+          {"fdc": 170393, "desc": "Carrots, raw", "g": 30},
+          {"fdc": 171413, "desc": "Oil, olive, salad or cooking", "g": 8},
+          {"fdc": 167747, "desc": "Lemon juice, raw", "g": 8}
+        ],
+        "basis": "tahmin: marul, domates, salatalık ve havuçtan oluşan karışık yeşil salata; yaklaşık 2 tatlı kaşığı zeytinyağı ve limon suyu"
+      },
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 169975, "desc": "Cabbage, raw", "portion": "cup, chopped"}},
+        {"unit": "tabak", "container": {"fdc": 169975, "desc": "Cabbage, raw", "portion": "cup, chopped"}}
+      ],
+      "note": "Kap gramı doğranmış çiğ lahananın 1 cup ağırlığından (hafif yapraklı salata yoğunluğu)."
+    },
+    {
+      "key": "haydari",
+      "name": "Haydari",
+      "aliases": ["süzme yoğurt meze", "sarımsaklı yoğurt"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 171304, "desc": "Yogurt, Greek, plain, whole milk", "g": 200},
+          {"fdc": 169230, "desc": "Garlic, raw", "g": 4},
+          {"fdc": 171413, "desc": "Oil, olive, salad or cooking", "g": 8}
+        ],
+        "basis": "tahmin: süzme yoğurt, bir diş sarımsak ve biraz zeytinyağı; nane ve dereotu kalorisi ihmal edildi"
+      },
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 171284, "desc": "Yogurt, plain, whole milk", "portion": "cup (8 fl oz)"}},
+        {"unit": "yemek_kasigi", "container": {"fdc": 171284, "desc": "Yogurt, plain, whole milk", "portion": "cup (8 fl oz)"}}
+      ],
+      "note": "Kap gramı tam yağlı sade yoğurdun 1 cup ağırlığından (süzme yoğurt biraz daha yoğundur, fark küçük)."
+    },
+    {
+      "key": "cacik",
+      "name": "Cacık",
+      "aliases": ["salatalıklı yoğurt", "yoğurt cacık"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 171284, "desc": "Yogurt, plain, whole milk", "g": 150},
+          {"fdc": 168409, "desc": "Cucumber, with peel, raw", "g": 100},
+          {"fdc": 169230, "desc": "Garlic, raw", "g": 2},
+          {"fdc": 171413, "desc": "Oil, olive, salad or cooking", "g": 4},
+          {"fdc": 173647, "desc": "Beverages, water, tap, drinking", "g": 50}
+        ],
+        "basis": "tahmin: tam yağlı yoğurt, rendelenmiş salatalık, sarımsak, biraz zeytinyağı ve yoğurdu açan su"
+      },
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 171284, "desc": "Yogurt, plain, whole milk", "portion": "cup (8 fl oz)"}},
+        {"unit": "su_bardagi", "container": {"fdc": 171284, "desc": "Yogurt, plain, whole milk", "portion": "cup (8 fl oz)"}},
+        {"unit": "yemek_kasigi", "container": {"fdc": 171284, "desc": "Yogurt, plain, whole milk", "portion": "cup (8 fl oz)"}}
+      ]
+    },
+    {
+      "key": "aci_ezme",
+      "name": "Acı ezme",
+      "aliases": ["ezme", "domates ezmesi", "acılı ezme"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 170457, "desc": "Tomatoes, red, ripe, raw, year round average", "g": 200},
+          {"fdc": 170497, "desc": "Peppers, hot chili, green, raw", "g": 40},
+          {"fdc": 170000, "desc": "Onions, raw", "g": 40},
+          {"fdc": 171413, "desc": "Oil, olive, salad or cooking", "g": 15},
+          {"fdc": 170459, "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)", "g": 10},
+          {"fdc": 2709796, "desc": "Parsley, raw", "g": 5},
+          {"fdc": 167747, "desc": "Lemon juice, raw", "g": 5}
+        ],
+        "basis": "tahmin: ince doğranmış domates, acı biber, soğan, maydanoz, 1 yemek kaşığı zeytinyağı, biraz salça ve limon (nar ekşisi ihmal edildi)"
+      },
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 170457, "desc": "Tomatoes, red, ripe, raw, year round average", "portion": "cup, chopped or sliced"}},
+        {"unit": "yemek_kasigi", "container": {"fdc": 170457, "desc": "Tomatoes, red, ripe, raw, year round average", "portion": "cup, chopped or sliced"}}
+      ],
+      "note": "Kap gramı doğranmış domatesin 1 cup ağırlığından."
+    },
+    {
+      "key": "humus",
+      "name": "Humus",
+      "aliases": ["hummus", "nohut ezmesi"],
+      "kcal": {"fdc": 174289, "desc": "Hummus, commercial"},
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 174289, "desc": "Hummus, commercial", "portion": "cup"}},
+        {"unit": "yemek_kasigi", "container": {"fdc": 174289, "desc": "Hummus, commercial", "portion": "cup"}},
+        {"unit": "tabak", "container": {"fdc": 174289, "desc": "Hummus, commercial", "portion": "cup"}}
+      ],
+      "note": "Hazır humus kaydı (237 kcal; tahin ve zeytinyağı içerir). Ev yapımı humus benzer aralıktadır."
+    },
+    {
+      "key": "patlican_salatasi",
+      "name": "Patlıcan salatası",
+      "aliases": ["közlenmiş patlıcan salatası", "patlıcan ezmesi"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 169229, "desc": "Eggplant, cooked, boiled, drained, without salt", "g": 250},
+          {"fdc": 171413, "desc": "Oil, olive, salad or cooking", "g": 15},
+          {"fdc": 169230, "desc": "Garlic, raw", "g": 3},
+          {"fdc": 167747, "desc": "Lemon juice, raw", "g": 8}
+        ],
+        "basis": "tahmin: közlenmiş (pişmiş) patlıcan, sarımsak, zeytinyağı ve limon; közde pişen patlıcan için haşlanmış kayıt yaklaşık bir karşılıktır"
+      },
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 174289, "desc": "Hummus, commercial", "portion": "cup"}},
+        {"unit": "yemek_kasigi", "container": {"fdc": 174289, "desc": "Hummus, commercial", "portion": "cup"}}
+      ],
+      "note": "Ezilmiş patlıcan salatası humus gibi koyu bir ezmedir; kap gramı için patlıcan küpü yerine humusun 1 cup ağırlığı kullanıldı (benzer yoğunluk)."
+    },
+    {
+      "key": "rus_salatasi",
+      "name": "Rus salatası",
+      "aliases": ["rus", "patatesli salata", "mayonezli salata"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 170440, "desc": "Potatoes, boiled, cooked without skin, flesh, without salt", "g": 150},
+          {"fdc": 170393, "desc": "Carrots, raw", "g": 40},
+          {"fdc": 170420, "desc": "Peas, green, cooked, boiled, drained, without salt", "g": 50},
+          {"fdc": 168558, "desc": "Pickles, cucumber, dill or kosher dill", "g": 20},
+          {"fdc": 171009, "desc": "Salad dressing, mayonnaise, regular", "g": 40},
+          {"fdc": 171284, "desc": "Yogurt, plain, whole milk", "g": 40}
+        ],
+        "basis": "tahmin: haşlanmış patates, havuç, bezelye, turşu, mayonez ve yoğurt; havuç çiğ kayıtla sayıldı (haşlanmış havuç çok yakın)"
+      },
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 169269, "desc": "Potato salad, home-prepared", "portion": "cup"}},
+        {"unit": "tabak", "container": {"fdc": 169269, "desc": "Potato salad, home-prepared", "portion": "cup"}},
+        {"unit": "yemek_kasigi", "container": {"fdc": 169269, "desc": "Potato salad, home-prepared", "portion": "cup"}}
+      ],
+      "note": "Kap gramı FDC'nin ev yapımı patates salatası kaydının 1 cup ağırlığından."
+    },
+    {
+      "key": "piyaz",
+      "name": "Piyaz",
+      "aliases": ["fasulye piyazı", "kuru fasulye piyazı"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 175203, "desc": "Beans, white, mature seeds, cooked, boiled, without salt", "g": 200},
+          {"fdc": 170000, "desc": "Onions, raw", "g": 40},
+          {"fdc": 170457, "desc": "Tomatoes, red, ripe, raw, year round average", "g": 40},
+          {"fdc": 2709796, "desc": "Parsley, raw", "g": 8},
+          {"fdc": 171413, "desc": "Oil, olive, salad or cooking", "g": 18},
+          {"fdc": 167747, "desc": "Lemon juice, raw", "g": 10}
+        ],
+        "basis": "tahmin: haşlanmış kuru fasulye, soğan, domates, maydanoz, yaklaşık 1,5 yemek kaşığı zeytinyağı ve limon (yumurta ve sirke eklenmedi)"
+      },
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 175203, "desc": "Beans, white, mature seeds, cooked, boiled, without salt", "portion": "cup"}},
+        {"unit": "tabak", "container": {"fdc": 175203, "desc": "Beans, white, mature seeds, cooked, boiled, without salt", "portion": "cup"}},
+        {"unit": "yemek_kasigi", "container": {"fdc": 175203, "desc": "Beans, white, mature seeds, cooked, boiled, without salt", "portion": "cup"}}
+      ],
+      "note": "Kap gramı haşlanmış beyaz fasulyenin 1 cup ağırlığından."
+    },
+    {
+      "key": "kisir",
+      "name": "Kısır",
+      "aliases": ["bulgur salatası", "ince bulgur salatası"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 170287, "desc": "Bulgur, cooked", "g": 250},
+          {"fdc": 170459, "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)", "g": 30},
+          {"fdc": 171413, "desc": "Oil, olive, salad or cooking", "g": 25},
+          {"fdc": 167747, "desc": "Lemon juice, raw", "g": 15},
+          {"fdc": 2709794, "desc": "Onions, green, raw", "g": 30},
+          {"fdc": 2709796, "desc": "Parsley, raw", "g": 15},
+          {"fdc": 170457, "desc": "Tomatoes, red, ripe, raw, year round average", "g": 60}
+        ],
+        "basis": "tahmin: ince bulgur, salça, zeytinyağı, limon, yeşil soğan, maydanoz ve domates; 2 su bardağı bulgurdan yaklaşık 4-5 kişilik, burada 1 porsiyon ölçeğinde"
+      },
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 170287, "desc": "Bulgur, cooked", "portion": "cup"}},
+        {"unit": "tabak", "container": {"fdc": 170287, "desc": "Bulgur, cooked", "portion": "cup"}},
+        {"unit": "yemek_kasigi", "container": {"fdc": 170287, "desc": "Bulgur, cooked", "portion": "cup"}}
+      ],
+      "note": "Kap gramı pişmiş bulgurun 1 cup ağırlığından."
+    },
+    {
+      "key": "sezar_salata",
+      "name": "Sezar salata",
+      "aliases": ["caesar salata", "sezar", "caesar"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 2709591, "desc": "Caesar salad, with romaine, no dressing", "g": 150},
+          {"fdc": 169055, "desc": "Salad dressing, caesar dressing, regular", "g": 25}
+        ],
+        "basis": "tahmin: sezar salatası (marul, kruton, parmesan) 150 g ve 25 g sezar sosu (yaklaşık 1,5 yemek kaşığı); tavuk eklenmemiş hâl"
+      },
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 2709591, "desc": "Caesar salad, with romaine, no dressing", "portion": "1 cup"}},
+        {"unit": "tabak", "container": {"fdc": 2709591, "desc": "Caesar salad, with romaine, no dressing", "portion": "1 cup"}}
+      ],
+      "note": "Kap gramı FNDDS sezar salatasının 1 cup ağırlığından (sossuz hâl); tavuklu sezar için tavuk ayrıca eklenmelidir."
+    },
+    {
+      "key": "havuc_tarator",
+      "name": "Havuç tarator",
+      "aliases": ["yoğurtlu havuç", "havuç meze", "havuç salatası"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 170393, "desc": "Carrots, raw", "g": 150},
+          {"fdc": 171284, "desc": "Yogurt, plain, whole milk", "g": 100},
+          {"fdc": 169230, "desc": "Garlic, raw", "g": 2},
+          {"fdc": 171413, "desc": "Oil, olive, salad or cooking", "g": 6}
+        ],
+        "basis": "tahmin: rendelenmiş havuç, yoğurt, sarımsak ve zeytinyağı; ceviz eklenmedi"
+      },
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 170393, "desc": "Carrots, raw", "portion": "cup grated"}},
+        {"unit": "yemek_kasigi", "container": {"fdc": 170393, "desc": "Carrots, raw", "portion": "cup grated"}}
+      ],
+      "note": "Kap gramı rendelenmiş havucun 1 cup ağırlığından (yoğurt eklenince biraz sıkışır, fark küçük)."
+    },
+    {
+      "key": "gavurdagi_salatasi",
+      "name": "Gavurdağı salatası",
+      "aliases": ["gavurdağı", "cevizli domates salatası"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 170457, "desc": "Tomatoes, red, ripe, raw, year round average", "g": 150},
+          {"fdc": 170000, "desc": "Onions, raw", "g": 30},
+          {"fdc": 170187, "desc": "Nuts, walnuts, english", "g": 15},
+          {"fdc": 170427, "desc": "Peppers, sweet, green, raw", "g": 20},
+          {"fdc": 2709796, "desc": "Parsley, raw", "g": 10},
+          {"fdc": 171413, "desc": "Oil, olive, salad or cooking", "g": 12},
+          {"fdc": 167787, "desc": "Pomegranate juice, bottled", "g": 15}
+        ],
+        "basis": "tahmin: doğranmış domates, soğan, ceviz, biber, maydanoz, zeytinyağı ve nar ekşisi yerine nar suyu"
+      },
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 170457, "desc": "Tomatoes, red, ripe, raw, year round average", "portion": "cup, chopped or sliced"}},
+        {"unit": "yemek_kasigi", "container": {"fdc": 170457, "desc": "Tomatoes, red, ripe, raw, year round average", "portion": "cup, chopped or sliced"}}
+      ],
+      "note": "Kap gramı doğranmış domatesin 1 cup ağırlığından."
+    },
+    {
+      "key": "patates_salatasi",
+      "name": "Patates salatası",
+      "aliases": ["zeytinyağlı patates salatası", "haşlanmış patates salatası"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 170440, "desc": "Potatoes, boiled, cooked without skin, flesh, without salt", "g": 200},
+          {"fdc": 170000, "desc": "Onions, raw", "g": 20},
+          {"fdc": 2709796, "desc": "Parsley, raw", "g": 5},
+          {"fdc": 171413, "desc": "Oil, olive, salad or cooking", "g": 14},
+          {"fdc": 167747, "desc": "Lemon juice, raw", "g": 10}
+        ],
+        "basis": "tahmin: haşlanmış patates, soğan, maydanoz, 1 yemek kaşığı zeytinyağı ve limon (mayonezsiz Türk usulü)"
+      },
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 170438, "desc": "Potatoes, boiled, cooked in skin, flesh, without salt", "portion": "cup"}},
+        {"unit": "tabak", "container": {"fdc": 170438, "desc": "Potatoes, boiled, cooked in skin, flesh, without salt", "portion": "cup"}},
+        {"unit": "yemek_kasigi", "container": {"fdc": 170438, "desc": "Potatoes, boiled, cooked in skin, flesh, without salt", "portion": "cup"}}
+      ],
+      "note": "Kap gramı haşlanmış patatesin 1 cup ağırlığından (kayıt yarım cup için verilmiş, 1 cup'a çevrilir)."
+    },
+    {
+      "key": "lahana_salatasi",
+      "name": "Lahana salatası",
+      "aliases": ["beyaz lahana salatası", "coleslaw"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 169975, "desc": "Cabbage, raw", "g": 200},
+          {"fdc": 170393, "desc": "Carrots, raw", "g": 20},
+          {"fdc": 171413, "desc": "Oil, olive, salad or cooking", "g": 10},
+          {"fdc": 167747, "desc": "Lemon juice, raw", "g": 10}
+        ],
+        "basis": "tahmin: ince doğranmış beyaz lahana, biraz havuç, zeytinyağı ve limon (mayonezsiz)"
+      },
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 169975, "desc": "Cabbage, raw", "portion": "cup, shredded"}},
+        {"unit": "tabak", "container": {"fdc": 169975, "desc": "Cabbage, raw", "portion": "cup, shredded"}}
+      ],
+      "note": "Kap gramı rendelenmiş çiğ lahananın 1 cup ağırlığından."
+    },
+    {
+      "key": "salatalik_tursusu",
+      "name": "Salatalık turşusu",
+      "aliases": ["turşu", "hıyar turşusu", "kornişon"],
+      "kcal": {"fdc": 169379, "desc": "Pickles, cucumber, sour"},
+      "units": [
+        {"unit": "adet", "default": true, "portion": {"fdc": 169379, "desc": "Pickles, cucumber, sour", "portion": "medium (3-3/4\" long)"}},
+        {"unit": "kase", "container": {"fdc": 169379, "desc": "Pickles, cucumber, sour", "portion": "cup"}}
+      ],
+      "note": "Ekşi salamura salatalık turşusu (11 kcal); karışık turşular benzer düşük kalori aralığındadır."
+    },
+    {
+      "key": "ton_balikli_salata",
+      "name": "Ton balıklı salata",
+      "aliases": ["tonlu salata", "ton salatası"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 169248, "desc": "Lettuce, iceberg (includes crisphead types), raw", "g": 100},
+          {"fdc": 173708, "desc": "Fish, tuna, light, canned in oil, drained solids", "g": 60},
+          {"fdc": 170457, "desc": "Tomatoes, red, ripe, raw, year round average", "g": 60},
+          {"fdc": 168409, "desc": "Cucumber, with peel, raw", "g": 50},
+          {"fdc": 170000, "desc": "Onions, raw", "g": 20},
+          {"fdc": 171413, "desc": "Oil, olive, salad or cooking", "g": 8},
+          {"fdc": 167747, "desc": "Lemon juice, raw", "g": 8}
+        ],
+        "basis": "tahmin: marul, süzülmüş yağlı konserve ton balığı, domates, salatalık, soğan, zeytinyağı ve limon"
+      },
+      "units": [
+        {"unit": "kase", "default": true, "container": {"fdc": 169975, "desc": "Cabbage, raw", "portion": "cup, chopped"}},
+        {"unit": "tabak", "container": {"fdc": 169975, "desc": "Cabbage, raw", "portion": "cup, chopped"}}
+      ],
+      "note": "Kap gramı doğranmış çiğ lahananın 1 cup ağırlığından (hafif yapraklı salata yoğunluğu)."
+    }
+  ]
+}

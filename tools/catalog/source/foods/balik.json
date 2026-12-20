@@ -1,0 +1,778 @@
+{
+  "category": "balik",
+  "foods": [
+    {
+      "key": "hamsi_tava",
+      "name": "Hamsi tava",
+      "aliases": [
+        "hamsi kızartma",
+        "tava hamsi",
+        "mısır unlu hamsi"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 174182,
+            "desc": "Fish, anchovy, european, raw",
+            "g": 100
+          },
+          {
+            "fdc": 168867,
+            "desc": "Cornmeal, degermed, enriched, yellow",
+            "g": 20
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 12
+          }
+        ],
+        "basis": "tahmin: mısır unuyla kızartılmış hamsi; 100 g çiğ hamsi, 20 g mısır unu ve kızartmada emilen yaklaşık 12 g ayçiçek yağı"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "fried_anchovy_serving",
+            "grams": 150,
+            "why": "bir porsiyon hamsi tava (yaklaşık 12 balık) yaklaşık 150 g yenen et; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "fried_anchovy_piece",
+            "grams": 12,
+            "why": "bir tavada kızarmış hamsi yaklaşık 12 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Çiğ hamsi kaydı kullanıldı; kızartma sırasında su kaybı hesaba girmez, bu yüzden gerçek değer biraz daha yüksek olabilir."
+    },
+    {
+      "key": "levrek_izgara",
+      "name": "Levrek ızgara",
+      "aliases": [
+        "ızgara levrek",
+        "levrek",
+        "fırın levrek"
+      ],
+      "kcal": {
+        "fdc": 173694,
+        "desc": "Fish, sea bass, mixed species, cooked, dry heat"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "grilled_sea_bass_serving",
+            "grams": 150,
+            "why": "bir porsiyon ızgara levrek (1 orta boy balık) yaklaşık 150 g yenen et; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 173694,
+            "desc": "Fish, sea bass, mixed species, cooked, dry heat",
+            "portion": "fillet"
+          }
+        }
+      ],
+      "note": "Pişmiş deniz levreği (SR Legacy, kuru ısı). Adet, bir fileto."
+    },
+    {
+      "key": "cipura_izgara",
+      "name": "Çipura ızgara",
+      "aliases": [
+        "ızgara çipura",
+        "çipura",
+        "fırın çipura"
+      ],
+      "kcal": {
+        "ciqual": 27031,
+        "desc": "Gilthead seabream, roasted/baked"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "grilled_sea_bream_serving",
+            "grams": 150,
+            "why": "bir porsiyon ızgara çipura (1 orta boy balık) yaklaşık 150 g yenen et; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "CIQUAL'in fırında/ızgarada pişmiş çipura kaydı (çipura Akdeniz türü, Türk çipurasıyla aynı tür)."
+    },
+    {
+      "key": "somon_izgara",
+      "name": "Somon ızgara",
+      "aliases": [
+        "somon",
+        "fırın somon",
+        "ızgara somon"
+      ],
+      "kcal": {
+        "fdc": 175168,
+        "desc": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "grilled_salmon_serving",
+            "grams": 150,
+            "why": "bir porsiyon ızgara somon (1 fileto) yaklaşık 150 g yenen et; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Çiftlik Atlantik somonu, pişmiş. FDC'nin 'fillet' ölçüsü yarım fileto için yazıldığından porsiyon adı konmuş tahmindir."
+    },
+    {
+      "key": "uskumru_izgara",
+      "name": "Uskumru ızgara",
+      "aliases": [
+        "ızgara uskumru",
+        "uskumru",
+        "uskumru tava",
+        "uskumru fırın"
+      ],
+      "kcal": {
+        "fdc": 175120,
+        "desc": "Fish, mackerel, Atlantic, cooked, dry heat"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "grilled_mackerel_serving",
+            "grams": 150,
+            "why": "bir porsiyon ızgara uskumru (1 orta boy balık) yaklaşık 150 g yenen et; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 175120,
+            "desc": "Fish, mackerel, Atlantic, cooked, dry heat",
+            "portion": "fillet"
+          }
+        }
+      ],
+      "note": "Atlantik uskumrusu (Scomber scombrus), pişmiş; Türkiye'deki uskumruyla aynı tür. Adet, bir fileto."
+    },
+    {
+      "key": "ton_baligi_yagli",
+      "name": "Ton balığı konservesi (yağlı)",
+      "aliases": [
+        "ton balığı",
+        "ton konserve",
+        "yağda ton"
+      ],
+      "kcal": {
+        "fdc": 173708,
+        "desc": "Fish, tuna, light, canned in oil, drained solids"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 173708,
+            "desc": "Fish, tuna, light, canned in oil, drained solids",
+            "portion": "can"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 173708,
+            "desc": "Fish, tuna, light, canned in oil, drained solids",
+            "portion": "cup, solid or chunks"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 173708,
+            "desc": "Fish, tuna, light, canned in oil, drained solids",
+            "portion": "cup, solid or chunks"
+          }
+        }
+      ],
+      "note": "Süzülmüş, yağda hafif ton balığı. Adet, bir konserve kutusunun süzülmüş içi."
+    },
+    {
+      "key": "ton_baligi_sulu",
+      "name": "Ton balığı konservesi (suyunda)",
+      "aliases": [
+        "suda ton",
+        "light ton balığı"
+      ],
+      "kcal": {
+        "fdc": 173709,
+        "desc": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 173709,
+            "desc": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",
+            "portion": "can"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 173709,
+            "desc": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",
+            "portion": "cup, solid or chunks"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 173709,
+            "desc": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",
+            "portion": "cup, solid or chunks"
+          }
+        }
+      ],
+      "note": "Süzülmüş, suda hafif ton balığı. Adet, bir kutunun süzülmüş içi."
+    },
+    {
+      "key": "karides_haslama",
+      "name": "Karides (haşlanmış)",
+      "aliases": [
+        "haşlama karides",
+        "karides",
+        "buharda karides"
+      ],
+      "kcal": {
+        "fdc": 171971,
+        "desc": "Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "boiled_shrimp_serving",
+            "grams": 150,
+            "why": "bir porsiyon haşlanmış karides yaklaşık 150 g yenen et; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 171971,
+            "desc": "Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)",
+            "portion": "large"
+          }
+        }
+      ],
+      "note": "Haşlanmış karides, kabuksuz et. Adet, 'large' ölçüsüne göre bir iri karides (4 adet = 22 g)."
+    },
+    {
+      "key": "karides_tava",
+      "name": "Karides tava (pane)",
+      "aliases": [
+        "panelenmiş karides",
+        "kızarmış karides",
+        "karides kızartma"
+      ],
+      "kcal": {
+        "fdc": 171970,
+        "desc": "Crustaceans, shrimp, mixed species, cooked, breaded and fried"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "breaded_shrimp_serving",
+            "grams": 150,
+            "why": "bir porsiyon pane karides tava yaklaşık 150 g yenen et; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 171970,
+            "desc": "Crustaceans, shrimp, mixed species, cooked, breaded and fried",
+            "portion": "large"
+          }
+        }
+      ],
+      "note": "Panelenip kızartılmış karides (kabuksuz). Adet, 'large' ölçüsünün bir karidesi (4 adet = 30 g)."
+    },
+    {
+      "key": "karides_guvec",
+      "name": "Karides güveç",
+      "aliases": [
+        "güveçte karides",
+        "karides güveci"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 171971,
+            "desc": "Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)",
+            "g": 120
+          },
+          {
+            "fdc": 170050,
+            "desc": "Tomatoes, red, ripe, cooked",
+            "g": 60
+          },
+          {
+            "fdc": 170428,
+            "desc": "Peppers, sweet, green, cooked, boiled, drained, without salt",
+            "g": 30
+          },
+          {
+            "fdc": 170001,
+            "desc": "Onions, cooked, boiled, drained, without salt",
+            "g": 30
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 10
+          },
+          {
+            "ciqual": 12736,
+            "desc": "Gouda cheese, from cow's milk",
+            "g": 25
+          }
+        ],
+        "basis": "tahmin: ev usulü karides güveç; 120 g haşlanmış karides, 60 g domates, 30 g biber, 30 g soğan, 10 g tereyağı ve üzerinde 25 g kaşar peyniri (Gouda kaydı, CIQUAL 12736)"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "shrimp_casserole_serving",
+            "grams": 275,
+            "why": "bir güveç karides yaklaşık 275 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Kaşar, katalogun her yerinde CIQUAL 12736 (Gouda, inek sütü) ile hesaplanır: iki kaynakta kaşar kaydı yok, Gouda olgunlaştırılmış yarı sert inek peyniri olarak en yakın karşılıktır."
+    },
+    {
+      "key": "midye_dolma",
+      "name": "Midye dolma",
+      "aliases": [
+        "dolma midye",
+        "midye"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "ciqual": 10013,
+            "desc": "Mussel, boiled/cooked in water",
+            "g": 25
+          },
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 60
+          },
+          {
+            "fdc": 170001,
+            "desc": "Onions, cooked, boiled, drained, without salt",
+            "g": 10
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 5
+          }
+        ],
+        "basis": "tahmin: midye dolma; kabuk hariç yaklaşık 100 g iç: 25 g pişmiş midye eti, 60 g pişmiş iç pilav, 10 g soğan ve 5 g ayçiçek yağı"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "stuffed_mussel",
+            "grams": 25,
+            "why": "kabuk hariç bir midye dolma (midye eti ve pilav) yaklaşık 25 g; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "estimate": {
+            "name": "stuffed_mussel_serving",
+            "grams": 250,
+            "why": "bir porsiyon 10 midye dolma yaklaşık 250 g (kabuk hariç); adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Midye kaydı CIQUAL'in haşlanmış midyesi; pilav FDC pişmiş pirinç. Sokaktaki midye dolmanın içi çoğunlukla pilavdır."
+    },
+    {
+      "key": "midye_tava",
+      "name": "Midye tava",
+      "aliases": [
+        "kızarmış midye",
+        "tava midye"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "ciqual": 10013,
+            "desc": "Mussel, boiled/cooked in water",
+            "g": 70
+          },
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 15
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 10
+          }
+        ],
+        "basis": "tahmin: unlu midye tava; 70 g pişmiş midye eti, 15 g un ve kızartmada emilen yaklaşık 10 g ayçiçek yağı"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "fried_mussel_serving",
+            "grams": 150,
+            "why": "bir porsiyon midye tava (yaklaşık 12 şiş midye) yaklaşık 150 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Midye kaydı CIQUAL'in haşlanmış midyesi."
+    },
+    {
+      "key": "kalamar_tava",
+      "name": "Kalamar tava",
+      "aliases": [
+        "kızarmış kalamar",
+        "calamari",
+        "kalamar kızartma"
+      ],
+      "kcal": {
+        "fdc": 171982,
+        "desc": "Mollusks, squid, mixed species, cooked, fried"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "fried_squid_serving",
+            "grams": 150,
+            "why": "bir porsiyon kalamar tava yaklaşık 150 g yenen et; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Kızartılmış kalamar (SR Legacy)."
+    },
+    {
+      "key": "alabalik_izgara",
+      "name": "Alabalık ızgara",
+      "aliases": [
+        "alabalık",
+        "ızgara alabalık",
+        "fırın alabalık"
+      ],
+      "kcal": {
+        "fdc": 173718,
+        "desc": "Fish, trout, rainbow, farmed, cooked, dry heat"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "grilled_trout_serving",
+            "grams": 150,
+            "why": "bir porsiyon ızgara alabalık (1 balık) yaklaşık 150 g yenen et; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Çiftlik gökkuşağı alabalığı, pişmiş; Türkiye'de satılan alabalık bu türdür."
+    },
+    {
+      "key": "kilic_sis",
+      "name": "Kılıç şiş",
+      "aliases": [
+        "kılıç balığı",
+        "kılıç ızgara",
+        "kılıç"
+      ],
+      "kcal": {
+        "fdc": 173704,
+        "desc": "Fish, swordfish, cooked, dry heat"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 173704,
+            "desc": "Fish, swordfish, cooked, dry heat",
+            "portion": "piece"
+          }
+        }
+      ],
+      "note": "Pişmiş kılıç balığı; porsiyon FDC'nin 'piece' ölçüsü (106 g)."
+    },
+    {
+      "key": "sardalya_izgara",
+      "name": "Sardalya ızgara",
+      "aliases": [
+        "ızgara sardalya",
+        "sardalya",
+        "sardalye ızgara"
+      ],
+      "kcal": {
+        "ciqual": 26136,
+        "desc": "European pilchard or sardine, grilled/pan-fried without added fat"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "grilled_sardine_serving",
+            "grams": 150,
+            "why": "bir porsiyon ızgara sardalya (yaklaşık 4-5 balık) yaklaşık 150 g yenen et; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "grilled_sardine",
+            "grams": 30,
+            "why": "bir ızgara sardalya yaklaşık 30 g yenen et; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "CIQUAL'in yağ eklenmeden ızgarada pişmiş sardalya kaydı."
+    },
+    {
+      "key": "sardalya_konserve",
+      "name": "Sardalya konservesi",
+      "aliases": [
+        "konserve sardalya",
+        "sardalye konserve"
+      ],
+      "kcal": {
+        "fdc": 2706293,
+        "desc": "Fish, sardines, canned"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 2706293,
+            "desc": "Fish, sardines, canned",
+            "portion": "1 standard can"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 2706293,
+            "desc": "Fish, sardines, canned",
+            "portion": "1 sardine"
+          }
+        }
+      ],
+      "note": "FNDDS'nin konserve sardalya kaydı. Porsiyon bir kutunun süzülmüş içi (75 g), adet tek bir sardalya (12 g)."
+    },
+    {
+      "key": "mezgit_izgara",
+      "name": "Mezgit ızgara",
+      "aliases": [
+        "ızgara mezgit",
+        "mezgit",
+        "mezgit tava"
+      ],
+      "kcal": {
+        "fdc": 2706314,
+        "desc": "Fish, whiting, grilled"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 2706314,
+            "desc": "Fish, whiting, grilled",
+            "portion": "1 small/regular fillet"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "portion": {
+            "fdc": 2706314,
+            "desc": "Fish, whiting, grilled",
+            "portion": "1 large fillet"
+          }
+        }
+      ],
+      "note": "FNDDS ızgara mezgit (whiting; Türkiye'deki mezgit aynı cins)."
+    },
+    {
+      "key": "lufer_izgara",
+      "name": "Lüfer ızgara",
+      "aliases": [
+        "ızgara lüfer",
+        "lüfer",
+        "lüfer buğulama"
+      ],
+      "kcal": {
+        "fdc": 174229,
+        "desc": "Fish, bluefish, cooked, dry heat"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 174229,
+            "desc": "Fish, bluefish, cooked, dry heat",
+            "portion": "fillet"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "grilled_bluefish_serving",
+            "grams": 150,
+            "why": "bir porsiyon ızgara lüfer yaklaşık 150 g yenen et; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Pişmiş bluefish; lüfer aynı tür (Pomatomus saltatrix). Adet, bir fileto."
+    },
+    {
+      "key": "balik_tava",
+      "name": "Balık tava (unlu kızartma)",
+      "aliases": [
+        "tava balık",
+        "kızarmış balık",
+        "unlu balık"
+      ],
+      "kcal": {
+        "fdc": 2706227,
+        "desc": "Fish, NS as to type, fried"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 2706227,
+            "desc": "Fish, NS as to type, fried",
+            "portion": "1 small/regular fillet"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "portion": {
+            "fdc": 2706227,
+            "desc": "Fish, NS as to type, fried",
+            "portion": "1 large fillet"
+          }
+        }
+      ],
+      "note": "Türü belirtilmemiş kızarmış balık (barbunya, istavrit, mezgit gibi unlu tavada pişen balıklar için genel kayıt)."
+    },
+    {
+      "key": "ahtapot_haslama",
+      "name": "Ahtapot (haşlanmış)",
+      "aliases": [
+        "ahtapot",
+        "ahtapot salatası"
+      ],
+      "kcal": {
+        "fdc": 174249,
+        "desc": "Mollusks, octopus, common, cooked, moist heat"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "boiled_octopus_serving",
+            "grams": 150,
+            "why": "bir porsiyon haşlanmış ahtapot yaklaşık 150 g yenen et; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Haşlanmış ahtapot (nemli ısıda pişmiş). Sosu ve zeytinyağı yoktur."
+    },
+    {
+      "key": "kalkan_izgara",
+      "name": "Kalkan ızgara",
+      "aliases": [
+        "ızgara kalkan",
+        "kalkan tava",
+        "kalkan"
+      ],
+      "kcal": {
+        "fdc": 174245,
+        "desc": "Fish, turbot, european, cooked, dry heat"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "grilled_turbot_serving",
+            "grams": 150,
+            "why": "bir porsiyon ızgara kalkan yaklaşık 150 g yenen et; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Avrupa kalkanı (Scophthalmus maximus), pişmiş; Karadeniz kalkanı aynı tür."
+    },
+    {
+      "key": "somon_fume",
+      "name": "Somon füme",
+      "aliases": [
+        "füme somon",
+        "lox"
+      ],
+      "kcal": {
+        "fdc": 173687,
+        "desc": "Fish, salmon, chinook, smoked"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "smoked_salmon_serving",
+            "grams": 50,
+            "why": "bir porsiyon füme somon (3-4 dilim) yaklaşık 50 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Soğuk dumanlı çinuk somonu (SR Legacy)."
+    }
+  ]
+}

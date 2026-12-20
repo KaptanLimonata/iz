@@ -1,0 +1,318 @@
+{
+    "app": "iz",
+    "version": 2,
+    "exportedAt": "2026-12-17T19:58:07.918214",
+    "trackers": [
+        {
+            "name": "Uyku",
+            "type": "SLEEP",
+            "color": 4286611711,
+            "icon": "moon",
+            "unit": "",
+            "decimals": 1,
+            "ratingMax": 10,
+            "choices": [],
+            "multiChoice": false,
+            "aggregation": "SUM",
+            "target": null,
+            "sortOrder": 0,
+            "archived": false,
+            "createdAt": 1765000000000,
+            "builtinKey": "sleep",
+            "entries": [],
+            "sessions": [
+                {
+                    "startAt": 29420000,
+                    "endAt": 29420480,
+                    "flagged": false,
+                    "note": "iyi",
+                    "source": "manual",
+                    "externalId": null,
+                    "text": "",
+                    "value": null,
+                    "photo": null
+                },
+                {
+                    "startAt": 29421400,
+                    "endAt": null,
+                    "flagged": true,
+                    "note": "",
+                    "source": "manual",
+                    "externalId": null,
+                    "text": "",
+                    "value": null,
+                    "photo": null
+                },
+                {
+                    "startAt": null,
+                    "endAt": 29423000,
+                    "flagged": true,
+                    "note": "",
+                    "source": "manual",
+                    "externalId": null,
+                    "text": "",
+                    "value": null,
+                    "photo": null
+                },
+                {
+                    "startAt": 29425000,
+                    "endAt": 29425500,
+                    "flagged": false,
+                    "note": "saat",
+                    "source": "health_connect",
+                    "externalId": "hc-1",
+                    "text": "",
+                    "value": null,
+                    "photo": null
+                }
+            ],
+            "locations": [],
+            "moods": [],
+            "instants": [],
+            "passives": [
+                {
+                    "startUtc": 1764990000000,
+                    "endUtc": 1764990000000,
+                    "zoneOffsetMin": 180,
+                    "value": 7.0,
+                    "kind": "motion_sources",
+                    "externalId": null,
+                    "lat": null,
+                    "lng": null
+                },
+                {
+                    "startUtc": 1765000000000,
+                    "endUtc": 1765000000000,
+                    "zoneOffsetMin": 180,
+                    "value": 1.0,
+                    "kind": "motion",
+                    "externalId": null,
+                    "lat": null,
+                    "lng": null
+                },
+                {
+                    "startUtc": 1765000060000,
+                    "endUtc": 1765000090000,
+                    "zoneOffsetMin": 180,
+                    "value": 12.0,
+                    "kind": "night_steps",
+                    "externalId": null,
+                    "lat": null,
+                    "lng": null
+                }
+            ]
+        },
+        {
+            "name": "Konum",
+            "type": "LOCATION",
+            "color": 4283215696,
+            "icon": "pin",
+            "unit": "",
+            "decimals": 1,
+            "ratingMax": 10,
+            "choices": [],
+            "multiChoice": false,
+            "aggregation": "SUM",
+            "target": null,
+            "sortOrder": 1,
+            "archived": false,
+            "createdAt": 1765000000001,
+            "builtinKey": "location",
+            "entries": [],
+            "sessions": [],
+            "locations": [
+                {
+                    "epochDay": 20438,
+                    "places": [
+                        "İzmir",
+                        "Kayseri"
+                    ],
+                    "note": "yol"
+                },
+                {
+                    "epochDay": 20439,
+                    "places": [
+                        "Kayseri"
+                    ],
+                    "note": ""
+                }
+            ],
+            "moods": [],
+            "instants": [],
+            "passives": []
+        },
+        {
+            "name": "Ruh hali",
+            "type": "MOOD",
+            "color": 4294945600,
+            "icon": "smile",
+            "unit": "",
+            "decimals": 1,
+            "ratingMax": 10,
+            "choices": [],
+            "multiChoice": false,
+            "aggregation": "SUM",
+            "target": null,
+            "sortOrder": 2,
+            "archived": false,
+            "createdAt": 1765000000002,
+            "builtinKey": "mood",
+            "entries": [],
+            "sessions": [],
+            "locations": [],
+            "moods": [
+                {
+                    "epochDay": 20439,
+                    "slot": 0,
+                    "at": 29432000,
+                    "valence": 0.25,
+                    "arousal": -0.5,
+                    "hue": 120.5,
+                    "sat": 0.4,
+                    "value": 0.8,
+                    "note": "sabah"
+                },
+                {
+                    "epochDay": 20439,
+                    "slot": 1,
+                    "at": 29432700,
+                    "valence": -0.75,
+                    "arousal": 0.5,
+                    "hue": 10.0,
+                    "sat": 0.9,
+                    "value": 0.6,
+                    "note": ""
+                }
+            ],
+            "instants": [],
+            "passives": []
+        },
+        {
+            "name": "Kilo",
+            "type": "NUMBER",
+            "color": 4288585374,
+            "icon": "scale",
+            "unit": "kg",
+            "decimals": 1,
+            "ratingMax": 10,
+            "choices": [],
+            "multiChoice": false,
+            "aggregation": "AVERAGE",
+            "target": 70.0,
+            "sortOrder": 3,
+            "archived": false,
+            "createdAt": 1765000000003,
+            "builtinKey": null,
+            "entries": [
+                {
+                    "epochDay": 20439,
+                    "value": 68.6,
+                    "text": "",
+                    "note": "sabah"
+                }
+            ],
+            "sessions": [],
+            "locations": [],
+            "moods": [],
+            "instants": [],
+            "passives": []
+        },
+        {
+            "name": "Kahvaltı",
+            "type": "CHOICE",
+            "color": 4294198070,
+            "icon": "tag",
+            "unit": "",
+            "decimals": 1,
+            "ratingMax": 10,
+            "choices": [
+                "yumurta",
+                "peynir"
+            ],
+            "multiChoice": true,
+            "aggregation": "SUM",
+            "target": null,
+            "sortOrder": 4,
+            "archived": false,
+            "createdAt": 1765000000004,
+            "builtinKey": null,
+            "entries": [
+                {
+                    "epochDay": 20439,
+                    "value": null,
+                    "text": "yumurta\u001fpeynir",
+                    "note": ""
+                }
+            ],
+            "sessions": [],
+            "locations": [],
+            "moods": [],
+            "instants": [],
+            "passives": []
+        },
+        {
+            "name": "Şekerleme",
+            "type": "SLEEP",
+            "color": 4286611711,
+            "icon": "moon",
+            "unit": "",
+            "decimals": 1,
+            "ratingMax": 10,
+            "choices": [],
+            "multiChoice": false,
+            "aggregation": "SUM",
+            "target": null,
+            "sortOrder": 5,
+            "archived": false,
+            "createdAt": 1765000000005,
+            "builtinKey": null,
+            "entries": [],
+            "sessions": [
+                {
+                    "startAt": 29424100,
+                    "endAt": 29424160,
+                    "flagged": false,
+                    "note": "",
+                    "source": "manual",
+                    "externalId": null,
+                    "text": "",
+                    "value": null,
+                    "photo": null
+                }
+            ],
+            "locations": [],
+            "moods": [],
+            "instants": [],
+            "passives": []
+        },
+        {
+            "name": "Su",
+            "type": "INSTANT",
+            "color": 4288585374,
+            "icon": "water",
+            "unit": "ml",
+            "decimals": 1,
+            "ratingMax": 10,
+            "choices": [],
+            "multiChoice": false,
+            "aggregation": "SUM",
+            "target": null,
+            "sortOrder": 9,
+            "archived": false,
+            "createdAt": 1797537487849,
+            "builtinKey": null,
+            "entries": [],
+            "sessions": [],
+            "locations": [],
+            "moods": [],
+            "instants": [
+                {
+                    "at": 29425600,
+                    "value": 330.0,
+                    "note": "su"
+                }
+            ],
+            "passives": []
+        }
+    ]
+}

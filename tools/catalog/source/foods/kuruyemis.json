@@ -1,0 +1,581 @@
+{
+  "category": "kuruyemis",
+  "foods": [
+    {
+      "key": "findik",
+      "name": "Fındık",
+      "aliases": [
+        "iç fındık"
+      ],
+      "kcal": {
+        "fdc": 170581,
+        "desc": "Nuts, hazelnuts or filberts"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_kuruyemis",
+            "grams": 30,
+            "why": "Bir avuç kuruyemiş yaklaşık 30 g (FDC'nin 1 oz = 28,35 g ölçüsüne yakın); adlandırılmış tahmin, FDC'de avuç ölçüsü yok."
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 170581,
+            "desc": "Nuts, hazelnuts or filberts",
+            "portion": "cup, whole"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 170581,
+            "desc": "Nuts, hazelnuts or filberts",
+            "portion": "cup, whole"
+          }
+        }
+      ],
+      "note": "Çiğ fındık içi. Kap gramı bütün fındığın 1 cup ağırlığından (kaşık ve bardak da aynı yoğunlukla hesaplanır)."
+    },
+    {
+      "key": "kavrulmus_findik",
+      "name": "Kavrulmuş fındık",
+      "aliases": [],
+      "kcal": {
+        "fdc": 170583,
+        "desc": "Nuts, hazelnuts or filberts, dry roasted, without salt added"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_kuruyemis",
+            "grams": 30,
+            "why": "Bir avuç kuruyemiş yaklaşık 30 g (FDC'nin 1 oz = 28,35 g ölçüsüne yakın); adlandırılmış tahmin, FDC'de avuç ölçüsü yok."
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 170581,
+            "desc": "Nuts, hazelnuts or filberts",
+            "portion": "cup, whole"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 170581,
+            "desc": "Nuts, hazelnuts or filberts",
+            "portion": "cup, whole"
+          }
+        }
+      ],
+      "note": "Tuzsuz kuru kavrulmuş fındık. FDC'de bu kaydın cup ölçüsü yok; kap gramı çiğ fındığın 1 cup (bütün) ağırlığından."
+    },
+    {
+      "key": "ceviz",
+      "name": "Ceviz",
+      "aliases": [
+        "ceviz içi"
+      ],
+      "kcal": {
+        "fdc": 170187,
+        "desc": "Nuts, walnuts, english"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_kuruyemis",
+            "grams": 30,
+            "why": "Bir avuç kuruyemiş yaklaşık 30 g (FDC'nin 1 oz = 28,35 g ölçüsüne yakın); adlandırılmış tahmin, FDC'de avuç ölçüsü yok."
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 170187,
+            "desc": "Nuts, walnuts, english",
+            "portion": "cup shelled (50 halves)"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 170187,
+            "desc": "Nuts, walnuts, english",
+            "portion": "cup shelled (50 halves)"
+          }
+        }
+      ],
+      "note": "Kap gramı kabuğu ayıklanmış ceviz yarımlarının 1 cup ağırlığından (50 yarım, 100 g)."
+    },
+    {
+      "key": "badem",
+      "name": "Badem",
+      "aliases": [
+        "kavrulmuş badem"
+      ],
+      "kcal": {
+        "fdc": 170158,
+        "desc": "Nuts, almonds, dry roasted, without salt added"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_kuruyemis",
+            "grams": 30,
+            "why": "Bir avuç kuruyemiş yaklaşık 30 g (FDC'nin 1 oz = 28,35 g ölçüsüne yakın); adlandırılmış tahmin, FDC'de avuç ölçüsü yok."
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 170158,
+            "desc": "Nuts, almonds, dry roasted, without salt added",
+            "portion": "cup whole kernels"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 170158,
+            "desc": "Nuts, almonds, dry roasted, without salt added",
+            "portion": "cup whole kernels"
+          }
+        }
+      ],
+      "note": "Tuzsuz kuru kavrulmuş badem içi."
+    },
+    {
+      "key": "antep_fistigi",
+      "name": "Antep fıstığı",
+      "aliases": [
+        "fıstık"
+      ],
+      "kcal": {
+        "fdc": 170185,
+        "desc": "Nuts, pistachio nuts, dry roasted, without salt added"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_kuruyemis",
+            "grams": 30,
+            "why": "Bir avuç kuruyemiş yaklaşık 30 g (FDC'nin 1 oz = 28,35 g ölçüsüne yakın); adlandırılmış tahmin, FDC'de avuç ölçüsü yok."
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 170185,
+            "desc": "Nuts, pistachio nuts, dry roasted, without salt added",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 170185,
+            "desc": "Nuts, pistachio nuts, dry roasted, without salt added",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Tuzsuz kuru kavrulmuş Antep fıstığı içi (FDC 'pistachio nuts')."
+    },
+    {
+      "key": "kaju",
+      "name": "Kaju",
+      "aliases": [],
+      "kcal": {
+        "fdc": 170571,
+        "desc": "Nuts, cashew nuts, dry roasted, without salt added"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_kuruyemis",
+            "grams": 30,
+            "why": "Bir avuç kuruyemiş yaklaşık 30 g (FDC'nin 1 oz = 28,35 g ölçüsüne yakın); adlandırılmış tahmin, FDC'de avuç ölçüsü yok."
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 170571,
+            "desc": "Nuts, cashew nuts, dry roasted, without salt added",
+            "portion": "cup, halves and whole"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 170571,
+            "desc": "Nuts, cashew nuts, dry roasted, without salt added",
+            "portion": "cup, halves and whole"
+          }
+        }
+      ],
+      "note": "Tuzsuz kuru kavrulmuş kaju."
+    },
+    {
+      "key": "yer_fistigi",
+      "name": "Yer fıstığı",
+      "aliases": [
+        "kavrulmuş yer fıstığı",
+        "fıstık"
+      ],
+      "kcal": {
+        "fdc": 173806,
+        "desc": "Peanuts, all types, dry-roasted, without salt"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_kuruyemis",
+            "grams": 30,
+            "why": "Bir avuç kuruyemiş yaklaşık 30 g (FDC'nin 1 oz = 28,35 g ölçüsüne yakın); adlandırılmış tahmin, FDC'de avuç ölçüsü yok."
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 173806,
+            "desc": "Peanuts, all types, dry-roasted, without salt",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 173806,
+            "desc": "Peanuts, all types, dry-roasted, without salt",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Tuzsuz kuru kavrulmuş yer fıstığı içi."
+    },
+    {
+      "key": "ay_cekirdegi",
+      "name": "Ay çekirdeği",
+      "aliases": [
+        "çekirdek",
+        "ayçekirdeği"
+      ],
+      "kcal": {
+        "fdc": 170154,
+        "desc": "Seeds, sunflower seed kernels, toasted, without salt"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_kuruyemis",
+            "grams": 25,
+            "why": "Bir avuç kabuğu soyulmuş ay çekirdeği içi yaklaşık 25 g; adlandırılmış tahmin."
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 170154,
+            "desc": "Seeds, sunflower seed kernels, toasted, without salt",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 170154,
+            "desc": "Seeds, sunflower seed kernels, toasted, without salt",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Kalori ve gram, kabuğu ayıklanmış kavrulmuş ay çekirdeği içi içindir. Kabuklu çekirdekte yenen kısım kabuk payı kadar azdır; avuç ölçüsü iç ağırlığıdır."
+    },
+    {
+      "key": "kabak_cekirdegi",
+      "name": "Kabak çekirdeği",
+      "aliases": [
+        "çekirdek"
+      ],
+      "kcal": {
+        "fdc": 170557,
+        "desc": "Seeds, pumpkin and squash seed kernels, roasted, without salt"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_kuruyemis",
+            "grams": 25,
+            "why": "Bir avuç kabak çekirdeği içi yaklaşık 25 g; adlandırılmış tahmin."
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 170557,
+            "desc": "Seeds, pumpkin and squash seed kernels, roasted, without salt",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 170557,
+            "desc": "Seeds, pumpkin and squash seed kernels, roasted, without salt",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Kavrulmuş kabak çekirdeği içi (tuzsuz). Kabuklu çekirdekte kabuk payı ayrıdır."
+    },
+    {
+      "key": "leblebi",
+      "name": "Leblebi",
+      "aliases": [
+        "sarı leblebi"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 173756,
+            "desc": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+            "g": 100
+          }
+        ],
+        "basis": "tahmin: leblebi kavrulmuş kuru nohuttur; FDC'de kavrulmuş nohut kaydı yok, çiğ kuru nohudun enerjisi alındı (kavurma enerjiyi yaklaşık yüzde 5-10 değiştirir)"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_kuruyemis",
+            "grams": 30,
+            "why": "Bir avuç kuruyemiş yaklaşık 30 g (FDC'nin 1 oz = 28,35 g ölçüsüne yakın); adlandırılmış tahmin, FDC'de avuç ölçüsü yok."
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 173756,
+            "desc": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 173756,
+            "desc": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Kap gramı çiğ kuru nohudun 1 cup ağırlığından (leblebi biraz daha hafiftir)."
+    },
+    {
+      "key": "karisik_kuruyemis",
+      "name": "Karışık kuruyemiş",
+      "aliases": [
+        "kuruyemiş"
+      ],
+      "kcal": {
+        "fdc": 168599,
+        "desc": "Nuts, mixed nuts, dry roasted, with peanuts, with salt added"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_kuruyemis",
+            "grams": 30,
+            "why": "Bir avuç kuruyemiş yaklaşık 30 g (FDC'nin 1 oz = 28,35 g ölçüsüne yakın); adlandırılmış tahmin, FDC'de avuç ölçüsü yok."
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 168599,
+            "desc": "Nuts, mixed nuts, dry roasted, with peanuts, with salt added",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 168599,
+            "desc": "Nuts, mixed nuts, dry roasted, with peanuts, with salt added",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Fıstıklı, tuzlu, kuru kavrulmuş karışık kuruyemiş (FDC 'mixed nuts')."
+    },
+    {
+      "key": "cam_fistigi",
+      "name": "Çam fıstığı",
+      "aliases": [],
+      "kcal": {
+        "fdc": 170591,
+        "desc": "Nuts, pine nuts, dried"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_kuruyemis",
+            "grams": 15,
+            "why": "Bir avuç çam fıstığı küçük taneler olduğundan yaklaşık 15 g; adlandırılmış tahmin."
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 170591,
+            "desc": "Nuts, pine nuts, dried",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 170591,
+            "desc": "Nuts, pine nuts, dried",
+            "portion": "cup"
+          }
+        }
+      ]
+    },
+    {
+      "key": "kestane",
+      "name": "Kestane",
+      "aliases": [
+        "kavrulmuş kestane"
+      ],
+      "kcal": {
+        "fdc": 170190,
+        "desc": "Nuts, chestnuts, european, roasted"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 170190,
+            "desc": "Nuts, chestnuts, european, roasted",
+            "portion": "kernels"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 170190,
+            "desc": "Nuts, chestnuts, european, roasted",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Kavrulmuş Avrupa kestanesi (FDC 'chestnuts, european, roasted'); adet FDC'nin 10 kernel = 84 g ölçüsünün onda biri."
+    },
+    {
+      "key": "susam",
+      "name": "Susam",
+      "aliases": [
+        "tane susam"
+      ],
+      "kcal": {
+        "fdc": 170150,
+        "desc": "Seeds, sesame seeds, whole, dried"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_kuruyemis",
+            "grams": 30,
+            "why": "Bir avuç kuruyemiş yaklaşık 30 g (FDC'nin 1 oz = 28,35 g ölçüsüne yakın); adlandırılmış tahmin, FDC'de avuç ölçüsü yok."
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 170150,
+            "desc": "Seeds, sesame seeds, whole, dried",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 170150,
+            "desc": "Seeds, sesame seeds, whole, dried",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "tatli_kasigi",
+          "container": {
+            "fdc": 170150,
+            "desc": "Seeds, sesame seeds, whole, dried",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Bütün kurutulmuş susam. Yemek kaşığı FDC'nin cup ağırlığından hesaplanır."
+    },
+    {
+      "key": "hindistan_cevizi",
+      "name": "Hindistan cevizi",
+      "aliases": [],
+      "kcal": {
+        "fdc": 170169,
+        "desc": "Nuts, coconut meat, raw"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "portion": {
+            "fdc": 170169,
+            "desc": "Nuts, coconut meat, raw",
+            "portion": "piece (2\" x 2\" x 1/2\")"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 170169,
+            "desc": "Nuts, coconut meat, raw",
+            "portion": "cup, shredded"
+          }
+        }
+      ],
+      "note": "Taze çiğ hindistan cevizi içi; dilim FDC'nin 2x2x1/2 inç parçasıdır."
+    }
+  ]
+}

@@ -1,0 +1,735 @@
+{
+  "category": "tavuk",
+  "foods": [
+    {
+      "key": "izgara_tavuk_gogsu",
+      "name": "Izgara tavuk göğsü",
+      "aliases": [
+        "tavuk göğsü",
+        "ızgara piliç göğsü",
+        "tavuk ızgara"
+      ],
+      "kcal": {
+        "fdc": 2705968,
+        "desc": "Chicken breast, grilled without sauce, skin not eaten"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "grilled_chicken_breast_serving",
+            "grams": 150,
+            "why": "bir porsiyon ızgara tavuk göğsü (bir küçük göğüs fileto) yaklaşık 150 g; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 2705968,
+            "desc": "Chicken breast, grilled without sauce, skin not eaten",
+            "portion": "1 medium breast"
+          }
+        },
+        {
+          "unit": "dilim",
+          "portion": {
+            "fdc": 2705968,
+            "desc": "Chicken breast, grilled without sauce, skin not eaten",
+            "portion": "1 medium slice"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2705968,
+            "desc": "Chicken breast, grilled without sauce, skin not eaten",
+            "portion": "1 cup, cooked, diced"
+          }
+        }
+      ],
+      "note": "FNDDS 'ızgara, soslanmamış, derisi yenmeyen' kaydı. Derisiz göğüs Türkiye'de en yaygın biçim. Tabak gramı kaydın kendi 'doğranmış 1 cup' ölçüsünden."
+    },
+    {
+      "key": "tavuk_sote",
+      "name": "Tavuk sote",
+      "aliases": [
+        "sote tavuk",
+        "tavuk sote tabağı"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 171477,
+            "desc": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+            "g": 150
+          },
+          {
+            "fdc": 170428,
+            "desc": "Peppers, sweet, green, cooked, boiled, drained, without salt",
+            "g": 60
+          },
+          {
+            "fdc": 170050,
+            "desc": "Tomatoes, red, ripe, cooked",
+            "g": 80
+          },
+          {
+            "fdc": 170001,
+            "desc": "Onions, cooked, boiled, drained, without salt",
+            "g": 40
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 12
+          }
+        ],
+        "basis": "tahmin: ev usulü tavuk sote; 150 g pişmiş göğüs eti, 60 g biber, 80 g domates, 40 g soğan ve 12 g (yaklaşık 1 yemek kaşığı) ayçiçek yağı"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 171477,
+            "desc": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+            "portion": "cup, chopped or diced"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 171477,
+            "desc": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+            "portion": "cup, chopped or diced"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 171477,
+            "desc": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+            "portion": "cup, chopped or diced"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Kap gramı için en benzer yoğunluk olarak pişmiş tavuk göğsünün 'doğranmış 1 cup' ölçüsü kullanıldı (sebzeler sote içinde çok yer kaplamaz)."
+    },
+    {
+      "key": "tavuk_sis",
+      "name": "Tavuk şiş",
+      "aliases": [
+        "tavuk şişi",
+        "şiş tavuk"
+      ],
+      "kcal": {
+        "fdc": 2705970,
+        "desc": "Chicken breast, grilled with sauce, skin not eaten"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "chicken_shish_serving",
+            "grams": 150,
+            "why": "bir porsiyon tavuk şiş (2 şiş) yaklaşık 150 g pişmiş et; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "chicken_shish_skewer",
+            "grams": 75,
+            "why": "bir şiş (4-5 parça) yaklaşık 75 g pişmiş et; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Yoğurtlu ve baharatlı marine edilmiş ızgara tavuk için FNDDS 'soslu ızgara, derisi yenmeyen göğüs' kaydı."
+    },
+    {
+      "key": "firin_tavuk",
+      "name": "Fırın tavuk (derili, bütün piliç)",
+      "aliases": [
+        "fırında tavuk",
+        "piliç fırın",
+        "bütün tavuk"
+      ],
+      "kcal": {
+        "fdc": 171450,
+        "desc": "Chicken, broilers or fryers, meat and skin, cooked, roasted"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "roast_chicken_serving",
+            "grams": 200,
+            "why": "bir porsiyon fırın tavuk (göğüs, but veya karışık parça, derili ve kemiksiz yenen et) yaklaşık 200 g; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 171450,
+            "desc": "Chicken, broilers or fryers, meat and skin, cooked, roasted",
+            "portion": "cup, chopped or diced"
+          }
+        }
+      ],
+      "note": "Bütün piliçte açık ve koyu et ile derinin ortalaması (SR Legacy). Kemiksiz yenen et ağırlığıdır."
+    },
+    {
+      "key": "tavuk_but_firin",
+      "name": "Tavuk but (fırın)",
+      "aliases": [
+        "but",
+        "fırın tavuk but",
+        "tavuk bud"
+      ],
+      "kcal": {
+        "fdc": 173625,
+        "desc": "Chicken, broilers or fryers, thigh, meat and skin, cooked, roasted"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 173625,
+            "desc": "Chicken, broilers or fryers, thigh, meat and skin, cooked, roasted",
+            "portion": "thigh with skin"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "estimate": {
+            "name": "chicken_thigh_serving",
+            "grams": 200,
+            "why": "bir porsiyon iki but yaklaşık 200 g yenen et; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Derili but, fırında pişmiş. Adet gramı FDC'nin 'thigh with skin' ölçüsünden."
+    },
+    {
+      "key": "tavuk_baget",
+      "name": "Tavuk baget",
+      "aliases": [
+        "tavuk incik",
+        "drumstick"
+      ],
+      "kcal": {
+        "fdc": 173612,
+        "desc": "Chicken, broilers or fryers, drumstick, meat and skin, cooked, roasted"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 173612,
+            "desc": "Chicken, broilers or fryers, drumstick, meat and skin, cooked, roasted",
+            "portion": "drumstick with skin (yield from 1 lb ready-to-cook chicken)"
+          }
+        }
+      ],
+      "note": "Derili baget, fırında pişmiş."
+    },
+    {
+      "key": "tavuk_kanat",
+      "name": "Tavuk kanat (fırın)",
+      "aliases": [
+        "kanat",
+        "fırın kanat"
+      ],
+      "kcal": {
+        "fdc": 2706057,
+        "desc": "Chicken wing, baked, broiled, or roasted, from raw"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "chicken_wings_serving",
+            "grams": 175,
+            "why": "bir porsiyon 5 kanat yaklaşık 175 g (kanat başına 35 g yenen et); adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 2706057,
+            "desc": "Chicken wing, baked, broiled, or roasted, from raw",
+            "portion": "1 wing, any size"
+          }
+        }
+      ],
+      "note": "Sade fırın kanat (marine edilmemiş). FNDDS 'fırın, ızgara ya da kavrulmuş, çiğden' kaydı."
+    },
+    {
+      "key": "marine_tavuk_kanat",
+      "name": "Marine tavuk kanat (fırın)",
+      "aliases": [
+        "baharatlı kanat",
+        "soslu kanat",
+        "barbekü kanat"
+      ],
+      "kcal": {
+        "ciqual": 36035,
+        "desc": "Chicken, marinated wings, prepacked, roasted/baked"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "marinated_wings_serving",
+            "grams": 175,
+            "why": "bir porsiyon 5 kanat yaklaşık 175 g yenen et; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "marinated_wing",
+            "grams": 35,
+            "why": "bir marine kanat yaklaşık 35 g yenen et; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "CIQUAL'in hazır marine kanat kaydı (fırında pişmiş)."
+    },
+    {
+      "key": "tavuk_haslama",
+      "name": "Haşlanmış tavuk göğsü",
+      "aliases": [
+        "haşlama tavuk",
+        "haşlanmış tavuk",
+        "tavuk haşlama"
+      ],
+      "kcal": {
+        "fdc": 171478,
+        "desc": "Chicken, broilers or fryers, breast, meat only, cooked, stewed"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "boiled_chicken_serving",
+            "grams": 150,
+            "why": "bir porsiyon haşlanmış tavuk göğsü yaklaşık 150 g; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 171478,
+            "desc": "Chicken, broilers or fryers, breast, meat only, cooked, stewed",
+            "portion": "cup, chopped or diced"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 171478,
+            "desc": "Chicken, broilers or fryers, breast, meat only, cooked, stewed",
+            "portion": "cup, chopped or diced"
+          }
+        }
+      ],
+      "note": "Derisiz göğüs, suda haşlanmış (SR Legacy 'stewed' kaydı, haşlamanın karşılığı)."
+    },
+    {
+      "key": "tavuk_ciger_tava",
+      "name": "Tavuk ciğer tava",
+      "aliases": [
+        "tavuk ciğeri"
+      ],
+      "kcal": {
+        "fdc": 174491,
+        "desc": "Chicken, liver, all classes, cooked, pan-fried"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "chicken_liver_serving",
+            "grams": 150,
+            "why": "bir porsiyon tavuk ciğer tava (yaklaşık 3 ciğer) yaklaşık 150 g; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 174491,
+            "desc": "Chicken, liver, all classes, cooked, pan-fried",
+            "portion": "liver"
+          }
+        }
+      ],
+      "note": "Tavada pişmiş tavuk ciğeri; eklenen yağ kaydın içinde. Soğan eklenmemiş yalın ciğerdir."
+    },
+    {
+      "key": "tavuk_snitzel",
+      "name": "Tavuk şnitzel (pane)",
+      "aliases": [
+        "çıtır tavuk",
+        "panelenmiş tavuk",
+        "pane tavuk",
+        "tavuk pane"
+      ],
+      "kcal": {
+        "fdc": 2705975,
+        "desc": "Chicken breast, fried, coated, prepared skinless, coating eaten, from raw"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 2705975,
+            "desc": "Chicken breast, fried, coated, prepared skinless, coating eaten, from raw",
+            "portion": "1 small breast"
+          }
+        },
+        {
+          "unit": "dilim",
+          "portion": {
+            "fdc": 2705975,
+            "desc": "Chicken breast, fried, coated, prepared skinless, coating eaten, from raw",
+            "portion": "1 medium slice"
+          }
+        }
+      ],
+      "note": "Evde panelenip kızartılmış derisiz göğüs. Adet bir küçük göğüs fileto."
+    },
+    {
+      "key": "tavuk_nugget",
+      "name": "Tavuk nugget",
+      "aliases": [
+        "nugget",
+        "çıtır tavuk topları"
+      ],
+      "kcal": {
+        "fdc": 2706092,
+        "desc": "Chicken nuggets, NFS"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 2706092,
+            "desc": "Chicken nuggets, NFS",
+            "portion": "Quantity not specified"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 2706092,
+            "desc": "Chicken nuggets, NFS",
+            "portion": "1 nugget"
+          }
+        }
+      ],
+      "note": "FNDDS'nin genel 'nugget' kaydı. Porsiyon, kaydın kendi varsayılan miktarı (80 g, yaklaşık 5 adet)."
+    },
+    {
+      "key": "tavuk_parmak",
+      "name": "Tavuk parmak (tenders)",
+      "aliases": [
+        "tavuk strips",
+        "tavuk tenders",
+        "çıtır tavuk parmak"
+      ],
+      "kcal": {
+        "fdc": 2706099,
+        "desc": "Chicken tenders or strips, breaded, from fast food"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 2706099,
+            "desc": "Chicken tenders or strips, breaded, from fast food",
+            "portion": "1 tender, strip, or finger"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "portion": {
+            "fdc": 2706099,
+            "desc": "Chicken tenders or strips, breaded, from fast food",
+            "portion": "Quantity not specified"
+          }
+        }
+      ],
+      "note": "Fast food usulü panelenmiş tavuk parmak kaydı (marka içermeyen genel kayıt)."
+    },
+    {
+      "key": "tavuk_guvec",
+      "name": "Tavuk güveç",
+      "aliases": [
+        "güveçte tavuk",
+        "sebzeli tavuk güveç"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172389,
+            "desc": "Chicken, broilers or fryers, thigh, meat only, cooked, stewed",
+            "g": 120
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 70
+          },
+          {
+            "fdc": 170428,
+            "desc": "Peppers, sweet, green, cooked, boiled, drained, without salt",
+            "g": 40
+          },
+          {
+            "fdc": 170050,
+            "desc": "Tomatoes, red, ripe, cooked",
+            "g": 70
+          },
+          {
+            "fdc": 170001,
+            "desc": "Onions, cooked, boiled, drained, without salt",
+            "g": 30
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 8
+          }
+        ],
+        "basis": "tahmin: ev usulü tavuk güveç; 120 g pişmiş but eti, 70 g patates, 40 g biber, 70 g domates, 30 g soğan ve 8 g ayçiçek yağı"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 172389,
+            "desc": "Chicken, broilers or fryers, thigh, meat only, cooked, stewed",
+            "portion": "cup, chopped or diced"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 172389,
+            "desc": "Chicken, broilers or fryers, thigh, meat only, cooked, stewed",
+            "portion": "cup, chopped or diced"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Kap gramı için pişmiş tavuk butunun 'doğranmış 1 cup' ölçüsü kullanıldı."
+    },
+    {
+      "key": "mantarli_tavuk",
+      "name": "Mantarlı tavuk (kremalı)",
+      "aliases": [
+        "kremalı mantarlı tavuk",
+        "mantar soslu tavuk"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 171477,
+            "desc": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+            "g": 130
+          },
+          {
+            "fdc": 169252,
+            "desc": "Mushrooms, white, cooked, boiled, drained, without salt",
+            "g": 100
+          },
+          {
+            "fdc": 170859,
+            "desc": "Cream, fluid, heavy whipping",
+            "g": 25
+          },
+          {
+            "fdc": 170001,
+            "desc": "Onions, cooked, boiled, drained, without salt",
+            "g": 30
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 8
+          }
+        ],
+        "basis": "tahmin: ev usulü kremalı mantarlı tavuk; 130 g pişmiş göğüs eti, 100 g pişmiş mantar, 25 g krema, 30 g soğan ve 8 g tereyağı"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 171477,
+            "desc": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+            "portion": "cup, chopped or diced"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 171477,
+            "desc": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+            "portion": "cup, chopped or diced"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Kap gramı için pişmiş tavuk göğsünün 'doğranmış 1 cup' ölçüsü kullanıldı."
+    },
+    {
+      "key": "tavuk_kavurma",
+      "name": "Tavuk kavurma",
+      "aliases": [
+        "kavurma tavuk",
+        "soğanlı tavuk kavurma"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 171477,
+            "desc": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+            "g": 150
+          },
+          {
+            "fdc": 170001,
+            "desc": "Onions, cooked, boiled, drained, without salt",
+            "g": 50
+          },
+          {
+            "fdc": 170050,
+            "desc": "Tomatoes, red, ripe, cooked",
+            "g": 50
+          },
+          {
+            "fdc": 170428,
+            "desc": "Peppers, sweet, green, cooked, boiled, drained, without salt",
+            "g": 30
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 8
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 6
+          }
+        ],
+        "basis": "tahmin: ev usulü tavuk kavurma; 150 g pişmiş göğüs eti, 50 g soğan, 50 g domates, 30 g biber, 8 g tereyağı ve 6 g ayçiçek yağı"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 171477,
+            "desc": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+            "portion": "cup, chopped or diced"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 171477,
+            "desc": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+            "portion": "cup, chopped or diced"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Kap gramı için pişmiş tavuk göğsünün 'doğranmış 1 cup' ölçüsü kullanıldı."
+    },
+    {
+      "key": "tavuk_jambon",
+      "name": "Tavuk jambon (dilimli)",
+      "aliases": [
+        "tavuk füme",
+        "dilimli tavuk",
+        "tavuk salam"
+      ],
+      "kcal": {
+        "fdc": 172963,
+        "desc": "Chicken breast, oven-roasted, fat-free, sliced"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 172963,
+            "desc": "Chicken breast, oven-roasted, fat-free, sliced",
+            "portion": "serving 2 slices"
+          }
+        },
+        {
+          "unit": "dilim",
+          "estimate": {
+            "name": "chicken_ham_slice",
+            "grams": 21,
+            "why": "bir dilim tavuk jambon yaklaşık 21 g (FDC'nin 2 dilim = 42 g ölçüsünün yarısı); adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Yağsız dilimli fırın tavuk göğsü (hazır ürün, marka içermeyen genel kayıt)."
+    },
+    {
+      "key": "firin_tavuk_gogsu",
+      "name": "Fırın tavuk göğsü (derisiz)",
+      "aliases": [
+        "fırında tavuk göğsü",
+        "kızarmış tavuk göğsü fırın"
+      ],
+      "kcal": {
+        "fdc": 2705956,
+        "desc": "Chicken breast, baked, broiled, or roasted, skin not eaten, from raw"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 2705956,
+            "desc": "Chicken breast, baked, broiled, or roasted, skin not eaten, from raw",
+            "portion": "1 medium breast"
+          }
+        },
+        {
+          "unit": "dilim",
+          "portion": {
+            "fdc": 2705956,
+            "desc": "Chicken breast, baked, broiled, or roasted, skin not eaten, from raw",
+            "portion": "1 medium slice"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2705956,
+            "desc": "Chicken breast, baked, broiled, or roasted, skin not eaten, from raw",
+            "portion": "1 cup, cooked, diced"
+          }
+        }
+      ],
+      "note": "FNDDS 'fırın, ızgara ya da kavrulmuş, derisi yenmeyen, çiğden' kaydı."
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "day": "2026-12-18",
+  "computedAt": "2026-12-19T11:43:46.032Z",
+  "level": "usual",
+  "label": "olağan",
+  "s": -0.1312772112516263,
+  "reason": "usual",
+  "sentence": "Her zamanki gibi.",
+  "dimensions": [
+    {
+      "key": "rest",
+      "title": "Dinlenme",
+      "level": "usual",
+      "label": "olağan",
+      "s": -0.2402210382964746,
+      "arrow": null,
+      "reason": "usual",
+      "sentence": "Her zamanki gibi."
+    },
+    {
+      "key": "rhythm",
+      "title": "Ritim",
+      "level": "usual",
+      "label": "olağan",
+      "s": -0.022333384206778002,
+      "arrow": null,
+      "reason": "usual",
+      "sentence": "Her zamanki gibi."
+    },
+    {
+      "key": "movement",
+      "title": "Hareket",
+      "level": "learning",
+      "label": "öğreniyor",
+      "s": null,
+      "arrow": null,
+      "reason": "learning",
+      "sentence": "Seni tanıyorum: durumu söylemek için 14 günlük kayıt gerekiyor."
+    },
+    {
+      "key": "balance",
+      "title": "Denge",
+      "level": "no_data",
+      "label": "veri yok",
+      "s": null,
+      "arrow": null,
+      "reason": "no_data:no_records",
+      "sentence": "Henüz kayıt yok."
+    }
+  ],
+  "measures": [
+    {
+      "key": "sleep_duration",
+      "dimension": "rest",
+      "state": "learning",
+      "evalDay": "2026-12-18",
+      "s": null,
+      "r": null,
+      "M": null,
+      "S": null,
+      "noData": null
+    },
+    {
+      "key": "waketime",
+      "dimension": "rest",
+      "state": "computed",
+      "evalDay": "2026-12-18",
+      "s": -0.38268979261083447,
+      "r": 456.6666666666667,
+      "M": 430.0,
+      "S": 69.6822,
+      "noData": null
+    },
+    {
+      "key": "bedtime",
+      "dimension": "rest",
+      "state": "computed",
+      "evalDay": "2026-12-18",
+      "s": -0.0977522839821147,
+      "r": 700.6666666666666,
+      "M": 694.0,
+      "S": 68.19959999999999,
+      "noData": null
+    },
+    {
+      "key": "sleep_latency",
+      "dimension": "rest",
+      "state": "no_data",
+      "evalDay": "2026-12-18",
+      "s": null,
+      "r": null,
+      "M": null,
+      "S": null,
+      "noData": "no_records"
+    },
+    {
+      "key": "night_motion",
+      "dimension": "rest",
+      "state": "no_data",
+      "evalDay": "2026-12-18",
+      "s": null,
+      "r": null,
+      "M": null,
+      "S": null,
+      "noData": "no_records"
+    },
+    {
+      "key": "mood_valence",
+      "dimension": "rhythm",
+      "state": "computed",
+      "evalDay": "2026-12-17",
+      "s": 0.0652826709649499,
+      "r": 0.5701924835642179,
+      "M": 0.5557647049427032,
+      "S": 0.22100472312569616,
+      "noData": null
+    },
+    {
+      "key": "mood_arousal",
+      "dimension": "rhythm",
+      "state": "computed",
+      "evalDay": "2026-12-17",
+      "s": -0.1099494393785059,
+      "r": 0.4531884578367074,
+      "M": 0.43256972916424274,
+      "S": 0.18752918422333895,
+      "noData": null
+    },
+    {
+      "key": "steps",
+      "dimension": "movement",
+      "state": "learning",
+      "evalDay": "2026-12-17",
+      "s": null,
+      "r": null,
+      "M": null,
+      "S": null,
+      "noData": null
+    },
+    {
+      "key": "sport_minutes",
+      "dimension": "movement",
+      "state": "no_data",
+      "evalDay": "2026-12-17",
+      "s": null,
+      "r": null,
+      "M": null,
+      "S": null,
+      "noData": "no_records"
+    },
+    {
+      "key": "water",
+      "dimension": "balance",
+      "state": "no_data",
+      "evalDay": "2026-12-17",
+      "s": null,
+      "r": null,
+      "M": null,
+      "S": null,
+      "noData": "no_records"
+    },
+    {
+      "key": "screen_time",
+      "dimension": "balance",
+      "state": "no_data",
+      "evalDay": "2026-12-17",
+      "s": null,
+      "r": null,
+      "M": null,
+      "S": null,
+      "noData": "usage_access"
+    },
+    {
+      "key": "notifications",
+      "dimension": "balance",
+      "state": "no_data",
+      "evalDay": "2026-12-17",
+      "s": null,
+      "r": null,
+      "M": null,
+      "S": null,
+      "noData": "notification_access"
+    }
+  ]
+}

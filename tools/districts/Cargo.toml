@@ -1,0 +1,12 @@
+[package]
+name = "districts"
+version = "1.0.0"
+edition = "2021"
+description = "Builds İz's districts.bin from COD-AB Türkiye admin-2 GeoJSON (architecture/tracking.md section 1, Konum)"
+publish = false
+
+[dependencies]
+serde_json = "1"
+
+[profile.release]
+opt-level = 3

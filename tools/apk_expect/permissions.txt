@@ -1,0 +1,16 @@
+# Permissions of the merged release manifest (claude-bridge.md section 7, release check criterion 1).
+# v0.4's list plus INTERNET. A permission added here is the user's decision.
+android.permission.ACTIVITY_RECOGNITION
+android.permission.FOREGROUND_SERVICE
+android.permission.FOREGROUND_SERVICE_HEALTH
+android.permission.HIGH_SAMPLING_RATE_SENSORS
+android.permission.PACKAGE_USAGE_STATS
+android.permission.POST_NOTIFICATIONS
+android.permission.RECEIVE_BOOT_COMPLETED
+android.permission.SCHEDULE_EXACT_ALARM
+android.permission.VIBRATE
+android.permission.health.READ_HEALTH_DATA_IN_BACKGROUND
+android.permission.health.READ_SLEEP
+android.permission.health.READ_STEPS
+io.github.kaptanlimonata.iz.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+android.permission.INTERNET

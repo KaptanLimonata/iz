@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Test APK only (never in the app): an ordinary app that tries the bridge provider (claude-bridge.md section 1). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.DUMP" />
+    <!-- test data for Health Connect, written by the test APK (never by İz, which only reads) -->
+    <uses-permission android:name="android.permission.health.WRITE_STEPS" />
+    <uses-permission android:name="android.permission.health.WRITE_SLEEP" />
+    <queries>
+        <package android:name="io.github.kaptanlimonata.iz" />
+    </queries>
+    <application>
+        <activity android:name="io.github.kaptanlimonata.iz.BridgeProbeActivity" android:exported="true" />
+        <activity android:name="io.github.kaptanlimonata.iz.HealthWriterActivity" android:exported="true" />
+    </application>
+</manifest>

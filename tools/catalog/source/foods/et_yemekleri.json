@@ -1,0 +1,1336 @@
+{
+  "category": "et_yemekleri",
+  "foods": [
+    {
+      "key": "izgara_kofte",
+      "name": "Izgara köfte",
+      "aliases": [
+        "köfte",
+        "ızgara köfte",
+        "kasap köfte"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 174033,
+            "desc": "Beef, ground, 85% lean meat / 15% fat, patty, cooked, pan-broiled",
+            "g": 800
+          },
+          {
+            "fdc": 174924,
+            "desc": "Bread, white, commercially prepared (includes soft bread crumbs)",
+            "g": 90
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 60
+          },
+          {
+            "fdc": 171287,
+            "desc": "Egg, whole, raw, fresh",
+            "g": 30
+          }
+        ],
+        "basis": "tahmin: ev ve lokanta usulü; 1/2 kg dana kıyma, ekmek içi, rendelenmiş soğan ve yumurta, ızgara; malzemeler (toplam 980 g): 800 g pişmiş dana kıyma, 90 g beyaz ekmek içi, 60 g soğan, 30 g yumurta"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "kofte_porsiyon",
+            "grams": 170,
+            "why": "Lokantada bir porsiyon ızgara köfte yaklaşık 4 adet (170 g)"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 2706499,
+            "desc": "Meat loaf made with beef",
+            "portion": "1 large meatball"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC patatesli dana yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek). Pişmiş kıyma kaydı kullanıldığı için pişme kaybı hesapta. Adet gramı FDC'nin 'Meat loaf made with beef' kaydındaki 1 large meatball ölçüsünden (42 g)."
+    },
+    {
+      "key": "izmir_kofte",
+      "name": "İzmir köfte",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 174033,
+            "desc": "Beef, ground, 85% lean meat / 15% fat, patty, cooked, pan-broiled",
+            "g": 600
+          },
+          {
+            "fdc": 174924,
+            "desc": "Bread, white, commercially prepared (includes soft bread crumbs)",
+            "g": 60
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 171287,
+            "desc": "Egg, whole, raw, fresh",
+            "g": 25
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 250
+          },
+          {
+            "fdc": 170427,
+            "desc": "Peppers, sweet, green, raw",
+            "g": 40
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 100
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 15
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 20
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 150
+          }
+        ],
+        "basis": "tahmin: ev usulü; köfte, patates, biber, domates sosunda fırında pişmiş; malzemeler (toplam 1300 g): 600 g pişmiş dana kıyma, 60 g beyaz ekmek içi, 40 g soğan, 25 g yumurta, 250 g haşlanmış patates, 40 g yeşil biber, 100 g domates, 15 g domates salçası, 20 g ayçiçek yağı, 150 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 2706499,
+            "desc": "Meat loaf made with beef",
+            "portion": "1 large meatball"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC patatesli dana yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek). Adet gramı FDC'nin 'Meat loaf made with beef' kaydındaki 1 large meatball ölçüsünden (köfte yalnız, sos ve patates hariç)."
+    },
+    {
+      "key": "adana_kebap",
+      "name": "Adana kebap",
+      "aliases": [
+        "kıyma kebabı"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172544,
+            "desc": "Lamb, ground, cooked, broiled",
+            "g": 100
+          },
+          {
+            "fdc": 171329,
+            "desc": "Spices, paprika",
+            "g": 1
+          }
+        ],
+        "basis": "tahmin: lokanta usulü; kuzu kıymadan, pul biberle, ızgara şişte; malzemeler (toplam 101 g): 100 g pişmiş kuzu kıyma, 1 g pul biber veya toz biber"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "adana_porsiyon",
+            "grams": 180,
+            "why": "Lokantada bir porsiyon Adana kebap yaklaşık 180 g pişmiş"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "adana_sis",
+            "grams": 90,
+            "why": "1 şiş (yarım porsiyon) yaklaşık 90 g pişmiş"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2706413,
+            "desc": "Lamb or mutton with gravy",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC soslu kuzu eti kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek). Kuyruk yağı eklenmedi; gerçek Adana kebabı biraz daha yağlı olabilir."
+    },
+    {
+      "key": "sis_kebap",
+      "name": "Şiş kebap",
+      "aliases": [
+        "kuzu şiş",
+        "et şiş"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172510,
+            "desc": "Lamb, cubed for stew or kabob (leg and shoulder), separable lean only, trimmed to 1/4\" fat, cooked, broiled",
+            "g": 85
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 5
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 20
+          },
+          {
+            "fdc": 170427,
+            "desc": "Peppers, sweet, green, raw",
+            "g": 15
+          }
+        ],
+        "basis": "tahmin: lokanta usulü; kuzu kuşbaşı ızgara, hafif yağlı marine, yanında közlenmiş domates ve biber; malzemeler (toplam 125 g): 85 g ızgara kuzu kuşbaşı, 5 g zeytinyağı, 20 g domates, 15 g yeşil biber"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "sis_porsiyon",
+            "grams": 180,
+            "why": "Lokantada bir porsiyon şiş kebap yaklaşık 180 g (et ve közlenmiş sebze)"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "sis_adet",
+            "grams": 45,
+            "why": "1 şiş parçası (3-4 et parçası) yaklaşık 45 g"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2706413,
+            "desc": "Lamb or mutton with gravy",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC soslu kuzu eti kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek). Pişmiş kuzu kuşbaşı kaydı yalnız yağsız etten (leg ve shoulder lean); marine yağı eklendi."
+    },
+    {
+      "key": "kuzu_pirzola",
+      "name": "Kuzu pirzola",
+      "aliases": [
+        "pirzola"
+      ],
+      "kcal": {
+        "fdc": 174378,
+        "desc": "Lamb, rib, separable lean and fat, trimmed to 1/8\" fat, choice, cooked, broiled"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "pirzola_porsiyon",
+            "grams": 150,
+            "why": "Bir porsiyon 3-4 pirzola, yenilebilir et yaklaşık 150 g"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "pirzola_adet",
+            "grams": 45,
+            "why": "1 kuzu pirzolanın yenilebilir eti yaklaşık 45 g"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2706413,
+            "desc": "Lamb or mutton with gravy",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Doğrudan FDC kaydı: ızgara kuzu kaburga, kemiksiz yenilebilir kısım (yağlı ve yağsız birlikte). Tabak gramı soslu kuzu eti kaydının cup ölçüsünden."
+    },
+    {
+      "key": "tas_kebabi",
+      "name": "Tas kebabı",
+      "aliases": [
+        "tas kebap"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169444,
+            "desc": "Beef, chuck, under blade pot roast, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, braised",
+            "g": 150
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 100
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 50
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 10
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 10
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 5
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 200
+          }
+        ],
+        "basis": "tahmin: ev usulü; dana kuşbaşı, soğan, domates, patates ve salçalı sos, sulu; malzemeler (toplam 575 g): 150 g haşlanmış veya kavrulmuş dana kuşbaşı, 100 g haşlanmış patates, 50 g soğan, 50 g domates, 10 g domates salçası, 10 g tereyağı, 5 g ayçiçek yağı, 200 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC patatesli dana yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "et_sote",
+      "name": "Et sote",
+      "aliases": [
+        "dana sote",
+        "sebzeli et sote"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170235,
+            "desc": "Beef, round, top round, separable lean only, trimmed to 0\" fat, choice, cooked, braised",
+            "g": 140
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170427,
+            "desc": "Peppers, sweet, green, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 80
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 15
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 10
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 50
+          }
+        ],
+        "basis": "tahmin: ev usulü; dana but kuşbaşı, soğan, biber, domates, tereyağı ve yağda sotelenmiş; malzemeler (toplam 395 g): 140 g pişmiş dana but, 50 g soğan, 50 g yeşil biber, 80 g domates, 15 g ayçiçek yağı, 10 g tereyağı, 50 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC patatesli dana yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "kuzu_tandir",
+      "name": "Kuzu tandır",
+      "aliases": [
+        "tandır",
+        "fırın kuzu"
+      ],
+      "kcal": {
+        "fdc": 172497,
+        "desc": "Lamb, shoulder, whole (arm and blade), separable lean and fat, trimmed to 1/4\" fat, choice, cooked, braised"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "tandir_porsiyon",
+            "grams": 220,
+            "why": "Lokantada bir porsiyon kuzu tandır kemiksiz yaklaşık 220 g"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2706413,
+            "desc": "Lamb or mutton with gravy",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "tandir_parca",
+            "grams": 70,
+            "why": "1 büyük et parçası yaklaşık 70 g"
+          }
+        }
+      ],
+      "note": "Doğrudan FDC kaydı: uzun süre ıslak pişirilmiş kuzu omuz, yağlı ve yağsız (tandır benzeri yumuşak pişirme). Tabak gramı soslu kuzu eti kaydının cup ölçüsünden."
+    },
+    {
+      "key": "kuzu_incik",
+      "name": "Kuzu incik",
+      "aliases": [
+        "incik",
+        "fırında kuzu incik"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172485,
+            "desc": "Lamb, leg, shank half, separable lean and fat, trimmed to 1/4\" fat, choice, cooked, roasted",
+            "g": 250
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170394,
+            "desc": "Carrots, cooked, boiled, drained, without salt",
+            "g": 50
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 50
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 8
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 10
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 150
+          }
+        ],
+        "basis": "tahmin: ev ve lokanta usulü; fırında sebzelerle pişmiş kuzu incik, sulu; malzemeler (toplam 568 g): 250 g pişmiş kuzu incik, 50 g soğan, 50 g haşlanmış havuç, 50 g domates, 8 g domates salçası, 10 g ayçiçek yağı, 150 g su"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "incik_adet",
+            "grams": 300,
+            "why": "1 incik kemiksiz et ve sosuyla yaklaşık 300 g"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2706413,
+            "desc": "Lamb or mutton with gravy",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706413,
+            "desc": "Lamb or mutton with gravy",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC soslu kuzu eti kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "hunkar_begendi",
+      "name": "Hünkar beğendi",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169229,
+            "desc": "Eggplant, cooked, boiled, drained, without salt",
+            "g": 250
+          },
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 100
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 25
+          },
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 15
+          },
+          {
+            "fdc": 169444,
+            "desc": "Beef, chuck, under blade pot roast, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, braised",
+            "g": 120
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 30
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 50
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 5
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 8
+          }
+        ],
+        "basis": "tahmin: restoran usulü; közlenmiş patlıcan püresi (süt, tereyağı ve un ile) üzerinde dana kuşbaşı sos; malzemeler (toplam 603 g): 250 g pişmiş patlıcan, 100 g süt, 25 g tereyağı, 15 g un, 120 g haşlanmış veya kavrulmuş dana kuşbaşı, 30 g soğan, 50 g domates, 5 g domates salçası, 8 g ayçiçek yağı"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC patatesli dana yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek). Kaşar peyniri eklenmedi; peynirli versiyonda kalori daha yüksek olur."
+    },
+    {
+      "key": "orman_kebabi",
+      "name": "Orman kebabı",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169444,
+            "desc": "Beef, chuck, under blade pot roast, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, braised",
+            "g": 120
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 100
+          },
+          {
+            "fdc": 170394,
+            "desc": "Carrots, cooked, boiled, drained, without salt",
+            "g": 50
+          },
+          {
+            "fdc": 170420,
+            "desc": "Peas, green, cooked, boiled, drained, without salt",
+            "g": 40
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 30
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 8
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 10
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 8
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 120
+          }
+        ],
+        "basis": "tahmin: ev usulü; dana kuşbaşı, patates, havuç, bezelye, soğan ve domates, sulu; malzemeler (toplam 526 g): 120 g haşlanmış veya kavrulmuş dana kuşbaşı, 100 g haşlanmış patates, 50 g haşlanmış havuç, 40 g haşlanmış bezelye, 40 g soğan, 30 g domates, 8 g domates salçası, 10 g ayçiçek yağı, 8 g tereyağı, 120 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC patatesli dana yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "kavurma",
+      "name": "Kavurma",
+      "aliases": [
+        "et kavurma",
+        "dana kavurma"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172559,
+            "desc": "Lamb, shoulder, blade, separable lean and fat, trimmed to 1/8\" fat, choice, cooked, roasted",
+            "g": 100
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 4
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 5
+          }
+        ],
+        "basis": "tahmin: ev ve lokanta usulü; kuzu omuz etinin kendi yağında kavrulması, kuyruk yağı eklenmedi; malzemeler 100 g et, 4 g yağ, 5 g soğan; malzemeler (toplam 109 g): 100 g pişmiş kuzu omuz, 4 g ayçiçek yağı, 5 g soğan"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "kavurma_porsiyon",
+            "grams": 150,
+            "why": "Bir porsiyon kavurma yaklaşık 150 g"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2706413,
+            "desc": "Lamb or mutton with gravy",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2706413,
+            "desc": "Lamb or mutton with gravy",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Et olarak kuzu omuz kızartması kaydı. Kap gramları için soslu kuzu eti kaydının cup ölçüsü kullanıldı."
+    },
+    {
+      "key": "ciger_tava",
+      "name": "Ciğer tava",
+      "aliases": [
+        "kuzu ciğeri",
+        "ciğer"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172533,
+            "desc": "Lamb, variety meats and by-products, liver, cooked, pan-fried",
+            "g": 150
+          },
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 8
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 12
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 30
+          },
+          {
+            "fdc": 170416,
+            "desc": "Parsley, fresh",
+            "g": 3
+          }
+        ],
+        "basis": "tahmin: lokanta usulü; una bulanıp yağda tavada kızartılmış kuzu ciğeri, yanında soğan ve maydanoz; malzemeler (toplam 203 g): 150 g kızarmış kuzu ciğeri, 8 g un, 12 g ayçiçek yağı, 30 g soğan, 3 g maydanoz"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "ciger_porsiyon",
+            "grams": 200,
+            "why": "Lokantada bir porsiyon ciğer tava yaklaşık 200 g (yanındaki soğanla)"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2706413,
+            "desc": "Lamb or mutton with gravy",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2706413,
+            "desc": "Lamb or mutton with gravy",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için soslu kuzu eti kaydının cup ölçüsü kullanıldı."
+    },
+    {
+      "key": "patlican_kebabi",
+      "name": "Patlıcan kebabı",
+      "aliases": [
+        "antep patlıcan kebabı"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 2710048,
+            "desc": "Fried eggplant",
+            "g": 200
+          },
+          {
+            "fdc": 174033,
+            "desc": "Beef, ground, 85% lean meat / 15% fat, patty, cooked, pan-broiled",
+            "g": 120
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 60
+          },
+          {
+            "fdc": 170427,
+            "desc": "Peppers, sweet, green, raw",
+            "g": 30
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 8
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 5
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 60
+          }
+        ],
+        "basis": "tahmin: ev usulü; kızartılmış patlıcan dilimleri, köfte ve domates biber sosu; malzemeler (toplam 523 g): 200 g kızarmış patlıcan, 120 g pişmiş dana kıyma, 60 g domates, 30 g yeşil biber, 40 g soğan, 8 g domates salçası, 5 g ayçiçek yağı, 60 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC patatesli dana yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek). Patlıcan olarak FDC'nin kızarmış patlıcan kaydı kullanıldı (yağı içinde)."
+    },
+    {
+      "key": "etli_guvec",
+      "name": "Etli güveç",
+      "aliases": [
+        "sebzeli güveç"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169444,
+            "desc": "Beef, chuck, under blade pot roast, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, braised",
+            "g": 120
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 100
+          },
+          {
+            "fdc": 170394,
+            "desc": "Carrots, cooked, boiled, drained, without salt",
+            "g": 40
+          },
+          {
+            "fdc": 170427,
+            "desc": "Peppers, sweet, green, raw",
+            "g": 30
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 60
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 8
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 8
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 5
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 150
+          }
+        ],
+        "basis": "tahmin: ev usulü; dana kuşbaşı, patates, havuç, biber, domates ve soğan, fırında; malzemeler (toplam 561 g): 120 g haşlanmış veya kavrulmuş dana kuşbaşı, 100 g haşlanmış patates, 40 g haşlanmış havuç, 30 g yeşil biber, 60 g domates, 40 g soğan, 8 g domates salçası, 8 g tereyağı, 5 g ayçiçek yağı, 150 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC patatesli dana yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "alinazik",
+      "name": "Alinazik",
+      "aliases": [
+        "ali nazik"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169229,
+            "desc": "Eggplant, cooked, boiled, drained, without salt",
+            "g": 200
+          },
+          {
+            "fdc": 169444,
+            "desc": "Beef, chuck, under blade pot roast, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, braised",
+            "g": 120
+          },
+          {
+            "fdc": 171284,
+            "desc": "Yogurt, plain, whole milk",
+            "g": 150
+          },
+          {
+            "fdc": 169230,
+            "desc": "Garlic, raw",
+            "g": 5
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 30
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 5
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 15
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 8
+          }
+        ],
+        "basis": "tahmin: restoran usulü; közlenmiş patlıcan, sarımsaklı yoğurt ve tereyağlı dana kuşbaşı; malzemeler (toplam 533 g): 200 g pişmiş patlıcan, 120 g haşlanmış veya kavrulmuş dana kuşbaşı, 150 g yoğurt, 5 g sarımsak, 30 g soğan, 5 g domates salçası, 15 g tereyağı, 8 g ayçiçek yağı"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC patatesli dana yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "kiymali_patates",
+      "name": "Kıymalı patates yemeği",
+      "aliases": [
+        "patatesli kıyma"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 250
+          },
+          {
+            "fdc": 174033,
+            "desc": "Beef, ground, 85% lean meat / 15% fat, patty, cooked, pan-broiled",
+            "g": 100
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 50
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 8
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 10
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 100
+          }
+        ],
+        "basis": "tahmin: ev usulü; patates, kıyma, soğan, domates ve salça; malzemeler (toplam 558 g): 250 g haşlanmış patates, 100 g pişmiş dana kıyma, 40 g soğan, 50 g domates, 8 g domates salçası, 10 g ayçiçek yağı, 100 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC patatesli dana yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "firinda_kofte_patates",
+      "name": "Fırında köfte patates",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 174033,
+            "desc": "Beef, ground, 85% lean meat / 15% fat, patty, cooked, pan-broiled",
+            "g": 400
+          },
+          {
+            "fdc": 174924,
+            "desc": "Bread, white, commercially prepared (includes soft bread crumbs)",
+            "g": 40
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 30
+          },
+          {
+            "fdc": 171287,
+            "desc": "Egg, whole, raw, fresh",
+            "g": 15
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 400
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 100
+          },
+          {
+            "fdc": 170427,
+            "desc": "Peppers, sweet, green, raw",
+            "g": 40
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 25
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 100
+          }
+        ],
+        "basis": "tahmin: ev usulü; köfte ve patatesler domates biber ile fırında; malzemeler (toplam 1150 g): 400 g pişmiş dana kıyma, 40 g beyaz ekmek içi, 30 g soğan, 15 g yumurta, 400 g haşlanmış patates, 100 g domates, 40 g yeşil biber, 25 g ayçiçek yağı, 100 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 2706499,
+            "desc": "Meat loaf made with beef",
+            "portion": "1 large meatball"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC patatesli dana yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek). Adet gramı FDC'nin 'Meat loaf made with beef' kaydındaki 1 large meatball ölçüsünden (köfte yalnız)."
+    },
+    {
+      "key": "dana_haslama",
+      "name": "Dana haşlama",
+      "aliases": [
+        "haşlama et",
+        "sebzeli et haşlama"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169442,
+            "desc": "Beef, shank crosscuts, separable lean only, trimmed to 1/4\" fat, choice, cooked, simmered",
+            "g": 200
+          },
+          {
+            "fdc": 170394,
+            "desc": "Carrots, cooked, boiled, drained, without salt",
+            "g": 60
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 80
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 150
+          }
+        ],
+        "basis": "tahmin: ev usulü; dana incik, havuç, patates ve soğan, sulu haşlama; malzemeler (toplam 530 g): 200 g haşlanmış dana incik, 60 g haşlanmış havuç, 80 g haşlanmış patates, 40 g soğan, 150 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC patatesli dana yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    }
+  ]
+}

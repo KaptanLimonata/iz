@@ -1,0 +1,123 @@
+{
+  "sessions": {
+    "misTapMinutes": 0,
+    "openLimitHours": {
+      "default": 6,
+      "sleep": 20
+    },
+    "alone": [
+      "sleep"
+    ],
+    "exclusive": []
+  },
+  "sleepService": {
+    "heartbeatMinutes": 15,
+    "stepReportLatencySeconds": 60,
+    "stepBucketSeconds": 60
+  },
+  "meal": {
+    "defaultMinutes": 20,
+    "searchResults": 30,
+    "favoriteWindowDays": 90,
+    "favoriteHalfLifeDays": 14,
+    "favoriteCount": 12
+  },
+  "bridge": {
+    "noteMaxChars": 500,
+    "maxRangeDays": 92,
+    "localPort": 47801,
+    "duetPort": 47802,
+    "phonePort": 47803,
+    "servePort": 8443,
+    "syncMaxOps": 50,
+    "syncMaxBytes": 52428800,
+    "syncDays": 7,
+    "syncDebounceSeconds": 120,
+    "foregroundSyncSeconds": 60,
+    "syncIntervalMinutes": 30,
+    "syncRetryMinutes": 5,
+    "syncMaxRounds": 5,
+    "syncConnectTimeoutSeconds": 30,
+    "syncReadTimeoutSeconds": 60,
+    "syncStaleHours": 24,
+    "duetRequestHours": 24,
+    "pairWaitSeconds": 30,
+    "pairPollSeconds": 2,
+    "duetCheckMinutes": 10
+  },
+  "sleep": {
+    "mainSleepMinutes": 180,
+    "recoveryGapHours": 24,
+    "mergeGapMinutes": 30
+  },
+  "mood": {
+    "count": 4,
+    "intervalMinutes": 240,
+    "firstOffsetMinutes": 90,
+    "skipIfRecentMinutes": 60,
+    "wakeWindowHours": 20,
+    "fallbackWakeTime": "07:30"
+  },
+  "water": {
+    "presetsMl": [
+      200,
+      330,
+      500
+    ]
+  },
+  "collection": {
+    "pollIntervalHours": 6,
+    "usageLookbackHours": 48
+  },
+  "health": {
+    "maxLatencyMinutes": 180,
+    "historyDays": 30
+  },
+  "status": {
+    "baselineDays": 28,
+    "minBaselineDays": 14,
+    "windowDays": {
+      "sport_minutes": 7
+    },
+    "minWindowDays": {
+      "sport_minutes": 7
+    },
+    "minSpread": {
+      "sleep_duration": 20,
+      "bedtime": 20,
+      "waketime": 20,
+      "sleep_latency": 5,
+      "night_motion": 0.5,
+      "mood_valence": 0.1,
+      "mood_arousal": 0.1,
+      "steps": 1000,
+      "sport_minutes": 15,
+      "water": 250,
+      "screen_time": 20,
+      "notifications": 10
+    },
+    "zClip": 3,
+    "t1": 0.5,
+    "t2": 1.5,
+    "minDimensions": 2,
+    "reasonThreshold": 1,
+    "roundMinutes": 15,
+    "roundSteps": 500,
+    "roundWaterMl": 100,
+    "roundCount": 5,
+    "minCoverageHours": 20
+  },
+  "location": {
+    "simplifyMeters": 50,
+    "maxSnapMeters": 1500,
+    "stayMergeHours": 6
+  },
+  "relations": {
+    "minGroupNights": 3,
+    "sleepGroupsHours": [
+      6,
+      7
+    ],
+    "screenLookedMinutes": 2
+  }
+}

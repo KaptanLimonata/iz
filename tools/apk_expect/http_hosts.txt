@@ -1,0 +1,5 @@
+# Hosts an http:// address in the APK may name (claude-bridge.md section 7, release check criterion 5): XML namespaces
+# and licence texts, never a connection.
+schemas.android.com
+www.apache.org
+scripts.sil.org  # the SIL Open Font License text inside the bundled fonts (res/*.ttf, UTF-16): a licence URL, not a connection

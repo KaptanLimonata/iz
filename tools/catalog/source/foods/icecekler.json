@@ -1,0 +1,893 @@
+{
+  "category": "icecekler",
+  "foods": [
+    {
+      "key": "cay",
+      "name": "Çay",
+      "aliases": [
+        "siyah çay",
+        "demli çay"
+      ],
+      "kcal": {
+        "fdc": 173227,
+        "desc": "Beverages, tea, black, brewed, prepared with tap water"
+      },
+      "units": [
+        {
+          "unit": "cay_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 173227,
+            "desc": "Beverages, tea, black, brewed, prepared with tap water",
+            "portion": "cup (8 fl oz)"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 173227,
+            "desc": "Beverages, tea, black, brewed, prepared with tap water",
+            "portion": "cup (8 fl oz)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 173227,
+            "desc": "Beverages, tea, black, brewed, prepared with tap water",
+            "portion": "cup (8 fl oz)"
+          }
+        }
+      ],
+      "note": "Şekersiz demli siyah çay (FDC 'tea, black, brewed'). Çay bardağı 100 ml olduğundan yaklaşık 100 g. Şekerli çay için ayrı kayıt var."
+    },
+    {
+      "key": "sekerli_cay",
+      "name": "Şekerli çay",
+      "aliases": [
+        "çay (şekerli)"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 173227,
+            "desc": "Beverages, tea, black, brewed, prepared with tap water",
+            "g": 100
+          },
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 6
+          }
+        ],
+        "basis": "tahmin: bir çay bardağı çaya 2 küp (yaklaşık 3 g'lık kesme şeker) şeker"
+      },
+      "units": [
+        {
+          "unit": "cay_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 173227,
+            "desc": "Beverages, tea, black, brewed, prepared with tap water",
+            "portion": "cup (8 fl oz)"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 173227,
+            "desc": "Beverages, tea, black, brewed, prepared with tap water",
+            "portion": "cup (8 fl oz)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 173227,
+            "desc": "Beverages, tea, black, brewed, prepared with tap water",
+            "portion": "cup (8 fl oz)"
+          }
+        }
+      ],
+      "note": "Bir çay bardağı (100 g) çay ve 2 küp şeker (6 g). Şeker miktarı değiştikçe kalori değişir."
+    },
+    {
+      "key": "bitki_cayi",
+      "name": "Bitki çayı",
+      "aliases": [
+        "ıhlamur",
+        "adaçayı",
+        "kuşburnu çayı",
+        "papatya çayı"
+      ],
+      "kcal": {
+        "fdc": 2710502,
+        "desc": "Tea, hot, herbal"
+      },
+      "units": [
+        {
+          "unit": "cay_bardagi",
+          "container": {
+            "fdc": 2710502,
+            "desc": "Tea, hot, herbal",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 2710502,
+            "desc": "Tea, hot, herbal",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2710502,
+            "desc": "Tea, hot, herbal",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Şekersiz demlenmiş bitki çayı."
+    },
+    {
+      "key": "yesil_cay",
+      "name": "Yeşil çay",
+      "aliases": [],
+      "kcal": {
+        "fdc": 171917,
+        "desc": "Beverages, tea, green, brewed, regular"
+      },
+      "units": [
+        {
+          "unit": "cay_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 171917,
+            "desc": "Beverages, tea, green, brewed, regular",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 171917,
+            "desc": "Beverages, tea, green, brewed, regular",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 171917,
+            "desc": "Beverages, tea, green, brewed, regular",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Şekersiz demlenmiş yeşil çay."
+    },
+    {
+      "key": "turk_kahvesi",
+      "name": "Türk kahvesi",
+      "aliases": [
+        "Türk kahvesi (şekersiz)",
+        "sade kahve"
+      ],
+      "kcal": {
+        "fdc": 171890,
+        "desc": "Beverages, coffee, brewed, prepared with tap water"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "turk_kahvesi_fincani",
+            "grams": 65,
+            "why": "Türk kahvesi fincanı yaklaşık 60-70 ml'dir; çay bardağından (100 ml) küçüktür. Adlandırılmış tahmin, FDC'de fincan ölçüsü yok."
+          }
+        }
+      ],
+      "note": "Şekersiz (sade) kahve. FDC'de şekersiz Türk kahvesi yok; demlenmiş kahve (1 kcal/100 g) alındı; telve içilmediği varsayılır."
+    },
+    {
+      "key": "turk_kahvesi_orta",
+      "name": "Türk kahvesi (orta şekerli)",
+      "aliases": [
+        "orta kahve"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 171890,
+            "desc": "Beverages, coffee, brewed, prepared with tap water",
+            "g": 60
+          },
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 4.2
+          }
+        ],
+        "basis": "tahmin: bir fincan (60 g) kahve ve 1 çay kaşığı (4,2 g) şeker; FDC'nin 'Coffee, Turkish' kaydı (27 kcal/100 g) bununla uyumludur"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "turk_kahvesi_fincani",
+            "grams": 65,
+            "why": "Türk kahvesi fincanı yaklaşık 60-70 ml'dir; çay bardağından (100 ml) küçüktür. Adlandırılmış tahmin."
+          }
+        }
+      ]
+    },
+    {
+      "key": "filtre_kahve",
+      "name": "Filtre kahve",
+      "aliases": [
+        "demleme kahve"
+      ],
+      "kcal": {
+        "fdc": 171890,
+        "desc": "Beverages, coffee, brewed, prepared with tap water"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 171890,
+            "desc": "Beverages, coffee, brewed, prepared with tap water",
+            "portion": "cup (8 fl oz)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 171890,
+            "desc": "Beverages, coffee, brewed, prepared with tap water",
+            "portion": "cup (8 fl oz)"
+          }
+        }
+      ],
+      "note": "Şekersiz, sütsüz filtre kahve. Kase kupa yerine kullanılır."
+    },
+    {
+      "key": "espresso",
+      "name": "Espresso",
+      "aliases": [],
+      "kcal": {
+        "fdc": 171891,
+        "desc": "Beverages, coffee, brewed, espresso, restaurant-prepared"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 171891,
+            "desc": "Beverages, coffee, brewed, espresso, restaurant-prepared",
+            "portion": "fl oz"
+          }
+        }
+      ],
+      "note": "Tek shot = 1 fl oz (29,6 g)."
+    },
+    {
+      "key": "latte",
+      "name": "Latte",
+      "aliases": [
+        "sütlü kahve"
+      ],
+      "kcal": {
+        "fdc": 2710386,
+        "desc": "Coffee, Latte"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 2710386,
+            "desc": "Coffee, Latte",
+            "portion": "1 cup (8 fl oz)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2710386,
+            "desc": "Coffee, Latte",
+            "portion": "1 cup (8 fl oz)"
+          }
+        }
+      ],
+      "note": "FDC'nin latte kaydı (şekersiz)."
+    },
+    {
+      "key": "kapuccino",
+      "name": "Kapuçino",
+      "aliases": [
+        "cappuccino"
+      ],
+      "kcal": {
+        "fdc": 2710472,
+        "desc": "Coffee, Cappuccino"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 2710472,
+            "desc": "Coffee, Cappuccino",
+            "portion": "1 cup (8 fl oz)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2710472,
+            "desc": "Coffee, Cappuccino",
+            "portion": "1 cup (8 fl oz)"
+          }
+        }
+      ],
+      "note": "FDC'nin kapuçino kaydı (şekersiz)."
+    },
+    {
+      "key": "sicak_cikolata",
+      "name": "Sıcak çikolata",
+      "aliases": [],
+      "kcal": {
+        "fdc": 2705473,
+        "desc": "Hot chocolate / cocoa, made with whole or reduced fat (2%) milk"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 2705473,
+            "desc": "Hot chocolate / cocoa, made with whole or reduced fat (2%) milk",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2705473,
+            "desc": "Hot chocolate / cocoa, made with whole or reduced fat (2%) milk",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Sütle yapılmış sıcak çikolata."
+    },
+    {
+      "key": "salep",
+      "name": "Salep",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 200
+          },
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 12
+          },
+          {
+            "fdc": 169698,
+            "desc": "Cornstarch",
+            "g": 4
+          }
+        ],
+        "basis": "tahmin: 200 g süt, 12 g şeker; salep tozu yerine kıvam için 4 g nişasta (salep tozunun kendi kaydı yok)"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Süt, şeker ve kıvam veren nişastayla ev tarifi; salep tozu katılmadı, gerçek salep biraz farklıdır."
+    },
+    {
+      "key": "boza",
+      "name": "Boza",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168871,
+            "desc": "Millet, cooked",
+            "g": 40
+          },
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 8
+          },
+          {
+            "fdc": 174158,
+            "desc": "Water, bottled, generic",
+            "g": 52
+          }
+        ],
+        "basis": "tahmin: boza fermente darıdır; 40 g pişmiş darı, 8 g şeker ve 52 g su ile yaklaşık 78 kcal/100 g (boza yaklaşık 70-90 kcal/100 g)"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 167771,
+            "desc": "Apple juice, canned or bottled, unsweetened, with added ascorbic acid",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 167771,
+            "desc": "Apple juice, canned or bottled, unsweetened, with added ascorbic acid",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Kap gramı, benzer yoğunluktaki elma suyunun 1 cup ağırlığından (boza biraz yoğundur)."
+    },
+    {
+      "key": "salgam",
+      "name": "Şalgam",
+      "aliases": [
+        "şalgam suyu"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170491,
+            "desc": "Carrot juice, canned",
+            "g": 40
+          },
+          {
+            "fdc": 174158,
+            "desc": "Water, bottled, generic",
+            "g": 60
+          }
+        ],
+        "basis": "tahmin: şalgam suyu fermente havuç ve şalgam suyudur; FDC'de yok, 40 g havuç suyu ve 60 g su ile yaklaşık 16 kcal/100 g"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 170491,
+            "desc": "Carrot juice, canned",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 170491,
+            "desc": "Carrot juice, canned",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Kap gramı havuç suyunun 1 cup ağırlığından."
+    },
+    {
+      "key": "elma_suyu",
+      "name": "Elma suyu",
+      "aliases": [
+        "meyve suyu"
+      ],
+      "kcal": {
+        "fdc": 167771,
+        "desc": "Apple juice, canned or bottled, unsweetened, with added ascorbic acid"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 167771,
+            "desc": "Apple juice, canned or bottled, unsweetened, with added ascorbic acid",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 167771,
+            "desc": "Apple juice, canned or bottled, unsweetened, with added ascorbic acid",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Şekersiz, kutu ya da şişe elma suyu."
+    },
+    {
+      "key": "portakal_suyu",
+      "name": "Portakal suyu",
+      "aliases": [],
+      "kcal": {
+        "fdc": 169098,
+        "desc": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 169098,
+            "desc": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 169098,
+            "desc": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Taze sıkılmış portakal suyu."
+    },
+    {
+      "key": "visne_suyu",
+      "name": "Vişne suyu",
+      "aliases": [],
+      "kcal": {
+        "fdc": 167807,
+        "desc": "Cherry juice, tart"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 167807,
+            "desc": "Cherry juice, tart",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 167807,
+            "desc": "Cherry juice, tart",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Ekşi (tart) vişne suyu, şekersiz."
+    },
+    {
+      "key": "nar_suyu",
+      "name": "Nar suyu",
+      "aliases": [],
+      "kcal": {
+        "fdc": 167787,
+        "desc": "Pomegranate juice, bottled"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 167787,
+            "desc": "Pomegranate juice, bottled",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 167787,
+            "desc": "Pomegranate juice, bottled",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Şişe nar suyu."
+    },
+    {
+      "key": "kola",
+      "name": "Kola",
+      "aliases": [
+        "Coca-Cola",
+        "kola gazlı içecek"
+      ],
+      "kcal": {
+        "fdc": 2710541,
+        "desc": "Soft drink, cola"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 2710541,
+            "desc": "Soft drink, cola",
+            "portion": "1 can (12 fl oz)"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 171875,
+            "desc": "Beverages, carbonated, limeade, high caffeine",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Porsiyon, 12 fl oz'luk kutudur (372 g); Türkiye'deki 330 ml kutudan biraz büyük. Su bardağı gramı gazlı bir içecek olan limeade kaydının 1 cup ağırlığından."
+    },
+    {
+      "key": "gazoz",
+      "name": "Gazoz",
+      "aliases": [
+        "limonlu gazlı içecek",
+        "gazlı içecek"
+      ],
+      "kcal": {
+        "fdc": 173205,
+        "desc": "Beverages, carbonated, lemon-lime soda, no caffeine"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 173205,
+            "desc": "Beverages, carbonated, lemon-lime soda, no caffeine",
+            "portion": "drink (12 fl oz)"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 171875,
+            "desc": "Beverages, carbonated, limeade, high caffeine",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Limonlu gazoz için FDC'nin limon-lime gazlı içecek kaydı (Sprite türü). Su bardağı gramı gazlı limeade kaydının 1 cup ağırlığından."
+    },
+    {
+      "key": "maden_suyu",
+      "name": "Maden suyu",
+      "aliases": [
+        "soda",
+        "sade soda"
+      ],
+      "kcal": {
+        "ciqual": 18009,
+        "desc": "Mineral sparkling water, bottled, lightly mineralized (average)"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 174158,
+            "desc": "Water, bottled, generic",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 174158,
+            "desc": "Water, bottled, generic",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Gazlı maden suyu (CIQUAL), pratik olarak 0 kcal. Kap gramı su kaydının 1 cup ağırlığından."
+    },
+    {
+      "key": "limonata",
+      "name": "Limonata",
+      "aliases": [],
+      "kcal": {
+        "fdc": 173217,
+        "desc": "Lemonade, frozen concentrate, white, prepared with water"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 173217,
+            "desc": "Lemonade, frozen concentrate, white, prepared with water",
+            "portion": "cup 8 fl oz"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 173217,
+            "desc": "Lemonade, frozen concentrate, white, prepared with water",
+            "portion": "cup 8 fl oz"
+          }
+        }
+      ],
+      "note": "Şekerli limonata (FDC'nin sulandırılmış konsantre kaydı); ev yapımı limonata şeker miktarına göre değişir."
+    },
+    {
+      "key": "soguk_cay",
+      "name": "Soğuk çay",
+      "aliases": [
+        "ice tea",
+        "şeftalili soğuk çay"
+      ],
+      "kcal": {
+        "fdc": 2710515,
+        "desc": "Tea, iced, brewed, black, pre-sweetened with sugar"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 173217,
+            "desc": "Lemonade, frozen concentrate, white, prepared with water",
+            "portion": "cup 8 fl oz"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 173217,
+            "desc": "Lemonade, frozen concentrate, white, prepared with water",
+            "portion": "cup 8 fl oz"
+          }
+        }
+      ],
+      "note": "Şekerli soğuk çay (FDC). Kap gramı benzer yoğunlukta limonata kaydının 1 cup ağırlığından."
+    },
+    {
+      "key": "enerji_icecegi",
+      "name": "Enerji içeceği",
+      "aliases": [
+        "Monster",
+        "Red Bull"
+      ],
+      "kcal": {
+        "fdc": 171935,
+        "desc": "Beverages, Energy Drink, Monster, fortified with vitamins C, B2, B3, B6, B12"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 171935,
+            "desc": "Beverages, Energy Drink, Monster, fortified with vitamins C, B2, B3, B6, B12",
+            "portion": "serving"
+          }
+        }
+      ],
+      "note": "Şekerli enerji içeceği; porsiyon FDC'nin 240 g'lık tek ölçüsüdür (Türkiye'de 250 ml'lik kutu)."
+    },
+    {
+      "key": "bira",
+      "name": "Bira",
+      "aliases": [],
+      "kcal": {
+        "fdc": 168746,
+        "desc": "Alcoholic beverage, beer, regular, all"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 168746,
+            "desc": "Alcoholic beverage, beer, regular, all",
+            "portion": "can"
+          }
+        }
+      ],
+      "note": "Normal bira; porsiyon 12 fl oz'luk kutudur (356 g), Türkiye'deki 330-500 ml'lik şişe ve kutudan farklı olabilir."
+    },
+    {
+      "key": "kirmizi_sarap",
+      "name": "Kırmızı şarap",
+      "aliases": [
+        "şarap"
+      ],
+      "kcal": {
+        "fdc": 173190,
+        "desc": "Alcoholic beverage, wine, table, red"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 173190,
+            "desc": "Alcoholic beverage, wine, table, red",
+            "portion": "serving (5 fl oz)"
+          }
+        }
+      ],
+      "note": "Porsiyon bir kadeh (5 fl oz = 147 g)."
+    },
+    {
+      "key": "beyaz_sarap",
+      "name": "Beyaz şarap",
+      "aliases": [
+        "şarap"
+      ],
+      "kcal": {
+        "fdc": 174837,
+        "desc": "Alcoholic beverage, wine, table, white"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 174837,
+            "desc": "Alcoholic beverage, wine, table, white",
+            "portion": "serving (5 fl oz)"
+          }
+        }
+      ],
+      "note": "Porsiyon bir kadeh (5 fl oz = 147 g)."
+    },
+    {
+      "key": "raki",
+      "name": "Rakı",
+      "aliases": [],
+      "kcal": {
+        "fdc": 174815,
+        "desc": "Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "raki_tek",
+            "grams": 47,
+            "why": "Bir tek rakı yaklaşık 50 ml; yoğunluk yaklaşık 0,94 g/ml olduğundan yaklaşık 47 g. Adlandırılmış tahmin."
+          }
+        }
+      ],
+      "note": "FDC'de rakı yok; yüzde 40 alkollü (80 proof) damıtık içki kaydı alındı. Rakı genelde yüzde 45 alkollüdür; gerçek enerji yaklaşık yüzde 12 daha yüksektir (yaklaşık 260 kcal/100 g)."
+    }
+  ]
+}

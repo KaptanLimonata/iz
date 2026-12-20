@@ -1,0 +1,740 @@
+<title>İz Stil Önizlemeleri</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&family=Nunito:wght@400;600;700&family=Archivo:wdth,wght@62..125,400;62..125,500;62..125,600;62..125,700;62..125,800&display=swap">
+<style>/* ---------- page (container) tokens: light, system-dark, forced-dark ---------- */
+:root{--pg-bg:#F1F2F4;--pg-ink:#1B1D22;--pg-ink2:#5F636B;--pg-ink3:#8B9097;--pg-line:#D9DCE1;--pg-card:#FFFFFF}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--pg-bg:#121417;--pg-ink:#E7E9ED;--pg-ink2:#9AA0AA;--pg-ink3:#6C727C;--pg-line:#2A2E35;--pg-card:#1A1D22}}
+:root[data-theme="dark"]{--pg-bg:#121417;--pg-ink:#E7E9ED;--pg-ink2:#9AA0AA;--pg-ink3:#6C727C;--pg-line:#2A2E35;--pg-card:#1A1D22}
+*{box-sizing:border-box}
+body{margin:0;background:var(--pg-bg);color:var(--pg-ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--pg-ink);outline-offset:2px}
+.page{max-width:1240px;margin:0 auto;padding:40px 24px 64px}
+.intro{display:flex;flex-direction:column;gap:14px;padding-bottom:36px}
+.intro-brand{display:flex;align-items:center;gap:12px}
+.intro-ic{width:38px;height:38px;fill:var(--pg-ink)}
+.intro h1{margin:0;font-size:40px;font-weight:600;letter-spacing:-.02em;line-height:1}
+.lede{margin:0;max-width:65ch;color:var(--pg-ink2)}
+.jump{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px}
+.jump a{text-decoration:none;color:var(--pg-ink2);border-bottom:1px solid var(--pg-line);padding-bottom:2px}
+.jump a:hover{color:var(--pg-ink);border-color:var(--pg-ink)}
+.style{display:grid;grid-template-columns:290px minmax(0,1fr);gap:36px;padding:44px 0;border-top:1px solid var(--pg-line)}
+.sinfo{position:sticky;top:24px;align-self:start;display:flex;flex-direction:column;gap:10px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--pg-ink3)}
+.sinfo h2{margin:0;font-size:32px;font-weight:600;letter-spacing:-.02em;line-height:1.1;text-wrap:balance}
+.tag{margin:0;font-size:15px;color:var(--pg-ink2);font-style:italic}
+.desc{margin:4px 0 0;font-size:14px;color:var(--pg-ink2);max-width:40ch}
+.fonts{font-size:12px;color:var(--pg-ink3);padding-top:4px}
+.swatches{display:flex;flex-wrap:wrap;gap:8px 12px;padding-top:4px}
+.sw{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--pg-ink2)}
+.sw i{width:16px;height:16px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.icons{display:flex;gap:16px;padding-top:12px}
+.appicon-wrap{margin:0;display:flex;flex-direction:column;align-items:center;gap:6px}
+.appicon{width:64px;height:64px;border-radius:24%;box-shadow:0 0 0 1px rgba(0,0,0,.08),0 8px 18px -10px rgba(0,0,0,.4)}
+.appicon-wrap figcaption{font-size:11px;color:var(--pg-ink3)}
+.ic-outline{fill:none !important;stroke:var(--icon-fg);stroke-width:4.5;stroke-linejoin:round}
+.phones{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:flex-start}
+.outro{margin-top:40px;padding-top:20px;border-top:1px solid var(--pg-line);font-size:13px;color:var(--pg-ink3);max-width:70ch}
+@media (max-width:960px){.style{grid-template-columns:1fr}.sinfo{position:static}}
+
+/* ---------- phone frame ---------- */
+.phone{width:360px;height:780px;flex:none;position:relative;border-radius:34px;overflow:hidden;
+  background:var(--bg);color:var(--ink);font-family:var(--f-body);
+  box-shadow:0 0 0 1px rgba(0,0,0,.14),0 34px 60px -34px rgba(0,0,0,.55)}
+.phone::before{content:"";position:absolute;top:9px;left:50%;width:9px;height:9px;border-radius:50%;background:#000;box-shadow:0 0 0 1.5px rgba(128,128,128,.35);transform:translateX(-50%);z-index:3}
+.screen{position:absolute;inset:0;display:flex;flex-direction:column;overflow:hidden}
+.statusbar{display:flex;justify-content:space-between;padding:7px 24px 0;font-size:11.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.sb{font-size:9px;letter-spacing:.06em}
+.glyph{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ibtn{background:transparent;border:0;color:var(--ink);width:36px;height:36px;display:grid;place-items:center;border-radius:50%;padding:0}
+.apphead{display:grid;grid-template-columns:1fr auto;align-items:center;padding:10px 20px 12px;column-gap:8px}
+.apphead .ibtn{grid-column:2;grid-row:1/3;justify-self:end}
+.brand{display:flex;align-items:flex-end;gap:8px}
+.brand-ic{width:20px;height:20px;fill:var(--ink);margin-bottom:2px}
+.wordmark{font-family:var(--f-display);font-size:28px;line-height:1;font-weight:600}
+.hdate{grid-column:1;font-size:13px;color:var(--ink2);padding-top:2px}
+.apphead.sub{display:flex;justify-content:space-between;align-items:center;padding:6px 12px 4px}
+.htitle{font-family:var(--f-display);font-size:18px;font-weight:600}
+.cards{display:grid;grid-template-columns:1fr;gap:12px;padding:0 16px 16px;flex:1;overflow:hidden;align-content:start}
+.card{background:var(--surface);border-radius:var(--radius);padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card.sleep{--c:var(--c-sleep)}.card.location{--c:var(--c-loc)}.card.number{--c:var(--c-num)}
+.card.habit{--c:var(--c-habit)}.card.rating{--c:var(--c-rating)}.card.duration{--c:var(--c-dur)}
+.chead{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.ctitle{font-size:14px;font-weight:600;color:var(--c)}
+.cmeta{font-size:12px;color:var(--ink3)}
+.crow{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.cval{font-family:var(--f-num);font-size:32px;line-height:1;font-weight:500;letter-spacing:-.01em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cval small{font-size:13px;font-weight:500;color:var(--ink2);margin-left:2px;letter-spacing:0}
+.cval.text{font-size:26px}
+.cside{font-size:12px;color:var(--ink2);padding-bottom:3px}
+.spark{width:120px;height:34px;flex:none;overflow:visible}
+.sp{fill:var(--c);opacity:.5;rx:var(--spark-rx)}.sp.last{opacity:1}.sp-gap{fill:var(--line)}
+.sp-line{fill:none;stroke:var(--c);stroke-width:1.6;stroke-linejoin:round}.sp-area{fill:var(--c);opacity:.14}.sp-dot{fill:var(--c)}
+.cfoot{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ink2);min-height:22px}
+.quick{font:600 12px var(--f-body);color:var(--c);background:transparent;border:1px solid var(--c);border-radius:999px;padding:3px 11px}
+.ribbon{width:100%;height:14px;display:block;border-radius:var(--spark-rx)}
+.rb{fill:var(--c)}.rb-rest{fill:var(--line)}.rb-tick{stroke:var(--bg);stroke-width:1}
+.dots{display:flex;justify-content:space-between;padding:2px 0}
+.dot{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:10px;color:var(--ink3)}
+.dot i{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--line);display:block}
+.dot.on i{background:var(--c);border-color:var(--c)}
+.dot.today{color:var(--ink);font-weight:600}
+.fab{position:absolute;right:20px;bottom:22px;width:54px;height:54px;border:0;border-radius:var(--radius);background:var(--accent);color:var(--on-accent);font:300 30px/1 var(--f-body);display:grid;place-items:center;box-shadow:0 12px 24px -10px rgba(0,0,0,.5);z-index:2}
+/* detail */
+.hero{padding:8px 20px 12px;display:flex;flex-direction:column;gap:6px}
+.hlabel{font-size:12px;color:var(--ink2)}
+.hval{font-family:var(--f-num);font-size:46px;line-height:1;font-weight:500;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.hval small{font-size:15px;font-weight:500;color:var(--ink2);margin-left:2px;letter-spacing:0}
+.hsub{font-size:13px;color:var(--ink2)}
+.segmented{margin:0 20px 8px;display:flex;background:var(--surface);border-radius:var(--radius);padding:3px}
+.segmented span{flex:1;text-align:center;font-size:12px;padding:6px 4px;border-radius:calc(var(--radius) - 3px);color:var(--ink2)}
+.segmented .on{background:var(--bg);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12);font-weight:600}
+.chart{padding:0 16px}
+.sleepchart{width:100%;height:auto;display:block}
+.grid{stroke:var(--line);stroke-width:1}
+.ylab,.xlab{font-family:var(--f-body);font-size:9.5px;fill:var(--ink3)}
+.bar{fill:var(--c-sleep);opacity:.72;rx:var(--bar-rx)}.bar.last{opacity:1}
+.gap{fill:var(--ink3);font-size:11px}
+.kpis{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:10px 20px 6px}
+.kpis div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.kpis b{font-family:var(--f-num);font-weight:500;font-size:17px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.kpis span{font-size:11px;color:var(--ink2)}
+.slist{padding:2px 20px 0}
+.srow{display:flex;align-items:baseline;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:13px}
+.sd{width:46px;color:var(--ink2);flex:none}
+.st{flex:1;font-variant-numeric:tabular-nums;color:var(--ink)}
+.sv{font-family:var(--f-num);font-weight:500;white-space:nowrap}
+.actions{margin-top:auto;display:flex;gap:10px;padding:12px 20px 22px}
+.btn{flex:1;padding:13px 10px;border:0;border-radius:var(--radius);font:600 14px var(--f-body);cursor:default}
+.btn.primary{background:var(--accent);color:var(--on-accent)}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+
+/* ================= STİL 1 · EDİTORYAL ================= */
+.phone[data-style="editoryal"],.style[data-style="editoryal"]{
+  --bg:#F2F3EE;--surface:#F2F3EE;--surface2:#E6E8E1;--ink:#1C211E;--ink2:#5B625D;--ink3:#8E948F;--line:#CDD1C7;
+  --accent:#1C211E;--on-accent:#F2F3EE;
+  --c-sleep:#3F4A7E;--c-loc:#8A5A2B;--c-num:#5D6E37;--c-habit:#A34A3A;--c-rating:#7D5A86;--c-dur:#2E6B6A;
+  --radius:0px;--bar-rx:0px;--spark-rx:0px;
+  --f-display:"Newsreader",Georgia,"Times New Roman",serif;--f-body:"Public Sans",system-ui,sans-serif;--f-num:"Newsreader",Georgia,serif;
+  --icon-bg:#F2F3EE;--icon-fg:#1C211E}
+.phone[data-style="editoryal"] .wordmark{font-weight:500;font-size:30px;letter-spacing:-.01em}
+.phone[data-style="editoryal"] .hdate{font-family:var(--f-display);font-style:italic;font-size:14px}
+.phone[data-style="editoryal"] .cards{gap:0;padding:0 20px 16px}
+.phone[data-style="editoryal"] .card{background:transparent;border-top:1px solid var(--line);padding:13px 0 14px}
+.phone[data-style="editoryal"] .card:first-child{border-top:0;padding-top:4px}
+.phone[data-style="editoryal"] .ctitle{font-family:var(--f-display);font-style:italic;font-weight:400;font-size:16px;color:var(--ink)}
+.phone[data-style="editoryal"] .cmeta{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase}
+.phone[data-style="editoryal"] .cval{font-size:34px;font-weight:500}
+.phone[data-style="editoryal"] .cval small{font-family:var(--f-body);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.phone[data-style="editoryal"] .quick{font-family:var(--f-display);font-style:italic;font-weight:400;font-size:13px;border-color:var(--ink);color:var(--ink)}
+.phone[data-style="editoryal"] .fab{border-radius:50%;font-family:var(--f-display);font-weight:400}
+.phone[data-style="editoryal"] .segmented{background:transparent;border-radius:0;padding:0;border-bottom:1px solid var(--line);margin-bottom:12px}
+.phone[data-style="editoryal"] .segmented span{border-radius:0;padding:8px 4px;font-family:var(--f-display);font-style:italic;font-size:14px}
+.phone[data-style="editoryal"] .segmented .on{background:transparent;box-shadow:none;border-bottom:2px solid var(--ink);margin-bottom:-1px;font-weight:500}
+.phone[data-style="editoryal"] .hval{font-size:50px}
+.phone[data-style="editoryal"] .hval small{font-family:var(--f-body);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.phone[data-style="editoryal"] .hlabel{font-family:var(--f-display);font-style:italic;font-size:14px}
+.phone[data-style="editoryal"] .kpis b{font-size:21px}
+.phone[data-style="editoryal"] .kpis span{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+.phone[data-style="editoryal"] .btn{border-radius:999px;font-family:var(--f-display);font-style:italic;font-weight:400;font-size:16px}
+.phone[data-style="editoryal"] .btn.ghost{border-color:var(--ink)}
+.phone[data-style="editoryal"] .ylab,.phone[data-style="editoryal"] .xlab{font-family:var(--f-display);font-size:10.5px}
+.phone[data-style="editoryal"] .bar{opacity:.85}
+.phone[data-style="editoryal"] .ribbon{height:10px}
+
+/* ================= STİL 2 · GECE ================= */
+.phone[data-style="gece"],.style[data-style="gece"]{
+  --bg:#0C0F15;--surface:#141822;--surface2:#1C2130;--ink:#E8EAF0;--ink2:#8A91A3;--ink3:#5B6275;--line:rgba(255,255,255,.09);
+  --accent:#B4A0FF;--on-accent:#0C0F15;
+  --c-sleep:#B4A0FF;--c-loc:#5EEAD4;--c-num:#F9A8D4;--c-habit:#FDBA74;--c-rating:#FDE68A;--c-dur:#93C5FD;
+  --radius:18px;--bar-rx:3px;--spark-rx:1.5px;
+  --f-display:"IBM Plex Sans",system-ui,sans-serif;--f-body:"IBM Plex Sans",system-ui,sans-serif;--f-num:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --icon-bg:#0C0F15;--icon-fg:#B4A0FF}
+.phone[data-style="gece"]{box-shadow:0 0 0 1px rgba(255,255,255,.12),0 34px 60px -34px rgba(0,0,0,.9)}
+.phone[data-style="gece"] .wordmark{font-weight:300;font-size:30px;letter-spacing:.02em}
+.phone[data-style="gece"] .hdate{font-family:var(--f-num);font-size:12px;color:var(--ink3)}
+.phone[data-style="gece"] .card{border:1px solid var(--line)}
+.phone[data-style="gece"] .ctitle{color:var(--ink);font-weight:500}
+.phone[data-style="gece"] .cmeta{font-family:var(--f-num);font-size:11px}
+.phone[data-style="gece"] .cval{color:var(--c);text-shadow:0 0 18px color-mix(in srgb,var(--c) 40%,transparent);font-size:30px}
+.phone[data-style="gece"] .cval.text{font-family:var(--f-body);font-weight:500}
+.phone[data-style="gece"] .spark,.phone[data-style="gece"] .ribbon{filter:drop-shadow(0 0 5px color-mix(in srgb,var(--c) 55%,transparent))}
+.phone[data-style="gece"] .sp{opacity:.4}.phone[data-style="gece"] .sp.last{opacity:1}
+.phone[data-style="gece"] .dot.on i{box-shadow:0 0 10px color-mix(in srgb,var(--c) 70%,transparent)}
+.phone[data-style="gece"] .fab{box-shadow:0 0 26px color-mix(in srgb,var(--accent) 45%,transparent)}
+.phone[data-style="gece"] .segmented{border:1px solid var(--line)}
+.phone[data-style="gece"] .segmented .on{background:var(--surface2);box-shadow:none}
+.phone[data-style="gece"] .hval{color:var(--c-sleep);text-shadow:0 0 24px rgba(180,160,255,.45);font-weight:400}
+.phone[data-style="gece"] .ylab,.phone[data-style="gece"] .xlab{font-family:var(--f-num)}
+.phone[data-style="gece"] .bar{opacity:.55}.phone[data-style="gece"] .bar.last{opacity:1;filter:drop-shadow(0 0 6px rgba(180,160,255,.8))}
+.phone[data-style="gece"] .kpis b{color:var(--ink);font-weight:400}
+.phone[data-style="gece"] .btn.ghost{border-color:rgba(255,255,255,.16)}
+.phone[data-style="gece"] .sv{color:var(--c-sleep)}
+.style[data-style="gece"] .ic-fg{filter:drop-shadow(0 0 5px rgba(180,160,255,.75))}
+.style[data-style="gece"] .appicon{box-shadow:0 0 0 1px rgba(255,255,255,.14),0 8px 18px -10px rgba(0,0,0,.8)}
+
+/* ================= STİL 3 · YUMUŞAK ================= */
+.phone[data-style="yumusak"],.style[data-style="yumusak"]{
+  --bg:#F8F6F2;--surface:#FFFFFF;--surface2:#F0EDE8;--ink:#2A2735;--ink2:#7A7690;--ink3:#A9A6B8;--line:#E9E5DF;
+  --accent:#5B4B8A;--on-accent:#FFFFFF;
+  --c-sleep:#6E5BB7;--c-loc:#3E9A7A;--c-num:#E07A5F;--c-habit:#D9A441;--c-rating:#D3618F;--c-dur:#4C8FD0;
+  --t-sleep:#E8E4F7;--t-loc:#DDEFE6;--t-num:#FCE8DF;--t-habit:#FFF0D2;--t-rating:#F8E1EA;--t-dur:#DEEBF7;
+  --radius:26px;--bar-rx:6px;--spark-rx:3px;
+  --f-display:"Outfit",system-ui,sans-serif;--f-body:"Nunito",system-ui,sans-serif;--f-num:"Outfit",system-ui,sans-serif;
+  --icon-bg:#E8E4F7;--icon-fg:#5B4B8A}
+.phone[data-style="yumusak"] .wordmark{font-weight:700;font-size:30px;letter-spacing:-.02em}
+.phone[data-style="yumusak"] .hdate{font-weight:600}
+.phone[data-style="yumusak"] .cards{grid-template-columns:1fr 1fr;gap:12px}
+.phone[data-style="yumusak"] .card{padding:16px 18px;gap:10px}
+.phone[data-style="yumusak"] .card.sleep,.phone[data-style="yumusak"] .card.location{grid-column:1/-1}
+.phone[data-style="yumusak"] .card.sleep{background:var(--t-sleep)}.phone[data-style="yumusak"] .card.location{background:var(--t-loc)}
+.phone[data-style="yumusak"] .card.number{background:var(--t-num)}.phone[data-style="yumusak"] .card.habit{background:var(--t-habit)}
+.phone[data-style="yumusak"] .card.rating{background:var(--t-rating)}.phone[data-style="yumusak"] .card.duration{background:var(--t-dur)}
+.phone[data-style="yumusak"] .card:not(.sleep):not(.location) .crow{flex-direction:column;align-items:flex-start;gap:8px}
+.phone[data-style="yumusak"] .card:not(.sleep):not(.location) .spark{width:100%;height:26px}
+.phone[data-style="yumusak"] .card:not(.sleep):not(.location) .cval{font-size:28px}
+.phone[data-style="yumusak"] .ctitle{font-family:var(--f-display);font-weight:600;color:var(--ink);font-size:15px}
+.phone[data-style="yumusak"] .cmeta{color:var(--ink2);font-weight:600;font-size:11px}
+.phone[data-style="yumusak"] .cval{font-weight:600}
+.phone[data-style="yumusak"] .cfoot{font-weight:600}
+.phone[data-style="yumusak"] .quick{background:var(--accent);color:#fff;border:0;padding:5px 13px}
+.phone[data-style="yumusak"] .dots{padding:0}
+.phone[data-style="yumusak"] .dot i{width:13px;height:13px;border-width:1.5px}
+.phone[data-style="yumusak"] .dot{font-size:8px;gap:4px;letter-spacing:-.02em}
+.phone[data-style="yumusak"] .card.habit{padding-left:13px;padding-right:13px}
+.phone[data-style="yumusak"] .rb-rest{fill:#FFFFFF}
+.phone[data-style="yumusak"] .fab{border-radius:50%;width:58px;height:58px;box-shadow:0 14px 26px -10px rgba(91,75,138,.6)}
+.phone[data-style="yumusak"] .segmented{background:#FFFFFF;border-radius:999px;padding:4px}
+.phone[data-style="yumusak"] .segmented span{border-radius:999px;font-weight:700;padding:7px 4px}
+.phone[data-style="yumusak"] .segmented .on{background:var(--accent);color:#fff;box-shadow:none}
+.phone[data-style="yumusak"] .hval{font-weight:700}
+.phone[data-style="yumusak"] .hlabel,.phone[data-style="yumusak"] .hsub{font-weight:600}
+.phone[data-style="yumusak"] .kpis{padding-top:12px}
+.phone[data-style="yumusak"] .kpis div{background:#FFFFFF;border-radius:18px;padding:10px 12px}
+.phone[data-style="yumusak"] .kpis b{font-weight:700}
+.phone[data-style="yumusak"] .kpis span{font-weight:600}
+.phone[data-style="yumusak"] .srow{border-top-color:var(--line)}
+.phone[data-style="yumusak"] .btn{border-radius:999px;font-weight:700;font-size:15px}
+.phone[data-style="yumusak"] .btn.ghost{background:#FFFFFF;border-color:#FFFFFF}
+.phone[data-style="yumusak"] .bar{opacity:.8}
+.phone[data-style="yumusak"] .ylab,.phone[data-style="yumusak"] .xlab{font-weight:600}
+
+/* ================= STİL 4 · MONO ================= */
+.phone[data-style="mono"],.style[data-style="mono"]{
+  --bg:#FFFFFF;--surface:#FFFFFF;--surface2:#F3F4F6;--ink:#111111;--ink2:#6B6E73;--ink3:#A0A3A8;--line:#DADCE0;
+  --accent:#FF4A1A;--on-accent:#FFFFFF;
+  --c-sleep:#111111;--c-loc:#111111;--c-num:#111111;--c-habit:#111111;--c-rating:#111111;--c-dur:#111111;
+  --radius:0px;--bar-rx:0px;--spark-rx:0px;
+  --f-display:"Archivo",system-ui,sans-serif;--f-body:"Archivo",system-ui,sans-serif;--f-num:"Archivo",system-ui,sans-serif;
+  --icon-bg:#111111;--icon-fg:#FF4A1A}
+.phone[data-style="mono"] .wordmark{font-weight:800;font-stretch:75%;font-size:34px;letter-spacing:-.01em}
+.phone[data-style="mono"] .hdate{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.phone[data-style="mono"] .cards{gap:0;padding:0 20px 16px}
+.phone[data-style="mono"] .card{background:transparent;border-top:1px solid var(--ink);padding:12px 0 14px;gap:6px}
+.phone[data-style="mono"] .ctitle{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);font-weight:600}
+.phone[data-style="mono"] .cmeta{font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.phone[data-style="mono"] .cval{font-weight:700;font-stretch:75%;font-size:40px;letter-spacing:-.01em}
+.phone[data-style="mono"] .cval.text{font-size:34px}
+.phone[data-style="mono"] .cval small{font-stretch:100%;font-weight:600;font-size:10px;letter-spacing:.1em;text-transform:uppercase;margin-left:4px}
+.phone[data-style="mono"] .sp{opacity:.25}.phone[data-style="mono"] .sp.last{opacity:1}.phone[data-style="mono"] .sp.last,.phone[data-style="mono"] .sp-dot{fill:var(--accent)}
+.phone[data-style="mono"] .sp-area{opacity:.06}
+.phone[data-style="mono"] .rb-tick{stroke:#FFFFFF}
+.phone[data-style="mono"] .dot i{border-radius:0;border-color:var(--ink)}
+.phone[data-style="mono"] .dot.today i{outline:2px solid var(--accent);outline-offset:2px}
+.phone[data-style="mono"] .dot{text-transform:uppercase;font-size:9px;letter-spacing:.06em}
+.phone[data-style="mono"] .quick{border-radius:0;border-color:var(--ink);color:var(--ink);text-transform:uppercase;letter-spacing:.1em;font-size:10px;padding:5px 10px}
+.phone[data-style="mono"] .fab{background:var(--ink);font-weight:400}
+.phone[data-style="mono"] .segmented{background:transparent;border:1px solid var(--ink);padding:0}
+.phone[data-style="mono"] .segmented span{border-radius:0;text-transform:uppercase;letter-spacing:.1em;font-size:10px;padding:8px 4px;font-weight:600}
+.phone[data-style="mono"] .segmented .on{background:var(--ink);color:#FFFFFF;box-shadow:none}
+.phone[data-style="mono"] .hlabel{text-transform:uppercase;letter-spacing:.12em;font-size:10px;color:var(--ink)}
+.phone[data-style="mono"] .hval{font-weight:800;font-stretch:75%;font-size:58px}
+.phone[data-style="mono"] .hval small{font-stretch:100%;font-weight:600;font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin-left:4px}
+.phone[data-style="mono"] .grid{stroke-dasharray:2 3}
+.phone[data-style="mono"] .bar{opacity:1}.phone[data-style="mono"] .bar.last{fill:var(--accent)}
+.phone[data-style="mono"] .ylab,.phone[data-style="mono"] .xlab{fill:var(--ink2);font-size:9px;letter-spacing:.04em}
+.phone[data-style="mono"] .kpis b{font-weight:700;font-stretch:80%;font-size:20px}
+.phone[data-style="mono"] .kpis span{text-transform:uppercase;letter-spacing:.1em;font-size:9.5px}
+.phone[data-style="mono"] .srow{border-top-color:var(--ink)}
+.phone[data-style="mono"] .sv{font-weight:700;font-stretch:80%}
+.phone[data-style="mono"] .btn{text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:700}
+.phone[data-style="mono"] .btn.primary{background:var(--ink)}
+.phone[data-style="mono"] .btn.ghost{border-color:var(--ink)}
+
+/* icon colours per style */
+.style .ic-bg{fill:var(--icon-bg)}.style .ic-fg{fill:var(--icon-fg)}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="foot" viewBox="0 0 100 100"><path d="M50 30 C60 30 68 36 69 44 C70 52 63 56 62 62 C61 68 61 72 60 78 C59 86 54 90 48 90 C42 90 37 86 36 78 C35 70 34 66 34 60 C33 54 31 50 31 44 C32 36 40 30 50 30 Z"/><circle cx="62" cy="19" r="6.5"/><circle cx="51.5" cy="15.5" r="4.4"/><circle cx="42.5" cy="16.5" r="3.9"/><circle cx="35" cy="20" r="3.5"/><circle cx="29.5" cy="25.5" r="3.1"/></symbol></svg>
+<div class="page">
+  <header class="intro">
+    <div class="intro-brand"><svg class="intro-ic" viewBox="0 0 100 100"><use href="#foot" transform="rotate(-14 50 50)"/></svg><h1>İz</h1></div>
+    <p class="lede">Dört stil, aynı iki ekran: <b>ana ekran</b> ve <b>uyku detayı</b>. Uyku ve konum sayıları senin verinden (10 Eylül'e kadar); Kilo, Spor, Ruh hali ve Okuma örnek veridir. Her stilin altında üç ikon varyantı var: A dolu, B çift iz, C çizgi.</p>
+    <nav class="jump"><a href="#stil-1">Stil 1 · Editoryal</a> <a href="#stil-2">Stil 2 · Gece</a> <a href="#stil-3">Stil 3 · Yumuşak</a> <a href="#stil-4">Stil 4 · Mono</a></nav>
+  </header>
+  
+<section class="style" id="stil-1" data-style="editoryal">
+  <div class="sinfo">
+    <div class="eyebrow">Stil 1</div>
+    <h2>Editoryal</h2>
+    <p class="tag">Dizgili bir defter</p>
+    <p class="desc">Kart yok; ince çizgilerle ayrılmış satırlar ve serif rakamlar. Kağıt hissi, ama krem-sarı değil: hafif yeşilimsi, soğuk bir fildişi. Vurgu renkleri baskı mürekkebi gibi kısık. Açık ve koyu (mürekkep zemin) temaları olur.</p>
+    <div class="fonts">Newsreader (başlık, rakam) + Public Sans (metin)</div>
+    <div class="swatches"><span class="sw"><i style="background:#F2F3EE"></i>zemin</span><span class="sw"><i style="background:#1C211E"></i>mürekkep</span><span class="sw"><i style="background:#3F4A7E"></i>uyku</span><span class="sw"><i style="background:#8A5A2B"></i>konum</span><span class="sw"><i style="background:#5D6E37"></i>sayı</span><span class="sw"><i style="background:#2E6B6A"></i>süre</span></div>
+    <div class="icons"><figure class="appicon-wrap"><svg class="appicon" viewBox="0 0 100 100" aria-label="İkon A"><rect class="ic-bg" x="0" y="0" width="100" height="100" rx="24"/><use href="#foot" class="ic-fg" x="16" y="15" width="68" height="68" transform="rotate(-14 50 50)"/></svg><figcaption>İkon A</figcaption></figure><figure class="appicon-wrap"><svg class="appicon" viewBox="0 0 100 100" aria-label="İkon B"><rect class="ic-bg" x="0" y="0" width="100" height="100" rx="24"/><use href="#foot" class="ic-fg" x="10" y="34" width="46" height="46" transform="rotate(-18 33 57)"/><g transform="translate(100 0) scale(-1 1)"><use href="#foot" class="ic-fg" x="10" y="12" width="46" height="46" transform="rotate(-18 33 35)"/></g></svg><figcaption>İkon B</figcaption></figure><figure class="appicon-wrap"><svg class="appicon" viewBox="0 0 100 100" aria-label="İkon C"><rect class="ic-bg" x="0" y="0" width="100" height="100" rx="24"/><use href="#foot" class="ic-fg ic-outline" x="16" y="15" width="68" height="68" transform="rotate(-14 50 50)"/></svg><figcaption>İkon C</figcaption></figure></div>
+  </div>
+  <div class="phones">
+    <div class="phone" data-style="editoryal">
+<div class="screen home">
+  <div class="statusbar"><span>12:41</span><span class="sb">●●● ▮</span></div>
+  <header class="apphead">
+    <div class="brand"><svg class="brand-ic" viewBox="0 0 100 100"><use href="#foot" transform="rotate(-14 50 50)"/></svg><span class="wordmark">İz</span></div>
+    <div class="hdate">11 Eylül 2026, Cuma</div>
+    <button class="ibtn" aria-label="Ayarlar"><svg viewBox="0 0 24 24" class="glyph"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></button>
+  </header>
+  <main class="cards">
+    <article class="card sleep">
+      <div class="chead"><span class="ctitle">Uyku</span><span class="cmeta">Dün gece</span></div>
+      <div class="crow"><div class="cval">7<small>sa</small> 45<small>dk</small></div><svg class="spark" viewBox="0 0 120 34" preserveAspectRatio="none"><rect class="sp" x="0.0" y="4.2" width="5.8" height="29.8"/><rect class="sp" x="8.8" y="6.4" width="5.8" height="27.6"/><rect class="sp-gap" x="17.6" y="31" width="5.8" height="3"/><rect class="sp" x="26.4" y="3.7" width="5.8" height="30.3"/><rect class="sp" x="35.1" y="5.1" width="5.8" height="28.9"/><rect class="sp" x="43.9" y="5.6" width="5.8" height="28.4"/><rect class="sp" x="52.7" y="7.8" width="5.8" height="26.2"/><rect class="sp" x="61.5" y="2.7" width="5.8" height="31.3"/><rect class="sp" x="70.3" y="1.8" width="5.8" height="32.2"/><rect class="sp" x="79.1" y="0.0" width="5.8" height="34.0"/><rect class="sp" x="87.9" y="7.4" width="5.8" height="26.6"/><rect class="sp" x="96.6" y="12.2" width="5.8" height="21.8"/><rect class="sp" x="105.4" y="7.7" width="5.8" height="26.3"/><rect class="sp last" x="114.2" y="10.6" width="5.8" height="23.4"/></svg></div>
+      <div class="cfoot"><span>Ort. 7 sa 52 dk · 30 gün</span><button class="quick">Yattım</button></div>
+    </article>
+    <article class="card location">
+      <div class="chead"><span class="ctitle">Konum</span><span class="cmeta">10. gün</span></div>
+      <div class="crow"><div class="cval text">Kayseri</div><div class="cside">2 Eylül'den beri</div></div>
+      <svg class="ribbon" viewBox="0 0 328 14" preserveAspectRatio="none"><rect class="rb-rest" x="0" y="0" width="328" height="14"/><rect class="rb" x="0.00" y="0" width="1.80" height="14" style="opacity:0.55"/><rect class="rb" x="1.80" y="0" width="16.18" height="14" style="opacity:1.0"/><rect class="rb" x="17.97" y="0" width="4.49" height="14" style="opacity:0.55"/><rect class="rb" x="22.47" y="0" width="103.34" height="14" style="opacity:1.0"/><rect class="rb" x="125.81" y="0" width="7.19" height="14" style="opacity:0.55"/><rect class="rb" x="133.00" y="0" width="13.48" height="14" style="opacity:1.0"/><rect class="rb" x="146.48" y="0" width="8.99" height="14" style="opacity:0.55"/><rect class="rb" x="155.46" y="0" width="24.26" height="14" style="opacity:1.0"/><rect class="rb" x="179.73" y="0" width="3.59" height="14" style="opacity:0.3"/><rect class="rb" x="183.32" y="0" width="33.25" height="14" style="opacity:1.0"/><rect class="rb" x="216.57" y="0" width="11.68" height="14" style="opacity:0.55"/><line class="rb-tick" x1="2.25" x2="2.25" y1="0" y2="14"/><line class="rb-tick" x1="18.42" x2="18.42" y1="0" y2="14"/><line class="rb-tick" x1="22.92" x2="22.92" y1="0" y2="14"/><line class="rb-tick" x1="126.26" x2="126.26" y1="0" y2="14"/><line class="rb-tick" x1="133.45" x2="133.45" y1="0" y2="14"/><line class="rb-tick" x1="146.93" x2="146.93" y1="0" y2="14"/><line class="rb-tick" x1="155.91" x2="155.91" y1="0" y2="14"/><line class="rb-tick" x1="180.18" x2="180.18" y1="0" y2="14"/><line class="rb-tick" x1="183.77" x2="183.77" y1="0" y2="14"/><line class="rb-tick" x1="217.02" x2="217.02" y1="0" y2="14"/></svg>
+      <div class="cfoot"><span>Kayseri 190 · Kayseri 41 · Muğla 6 gün</span></div>
+    </article>
+    <article class="card number">
+      <div class="chead"><span class="ctitle">Kilo</span><span class="cmeta">Bugün</span></div>
+      <div class="crow"><div class="cval">71,6<small>kg</small></div><svg class="spark" viewBox="0 0 120 34" preserveAspectRatio="none"><path class="sp-area" d="M0.0 5.7 L4.1 7.5 L8.3 4.0 L12.4 9.2 L16.6 10.9 L20.7 9.2 L24.8 14.4 L29.0 16.1 L33.1 12.7 L37.2 17.9 L41.4 19.6 L45.5 17.9 L49.7 21.3 L53.8 19.6 L57.9 23.1 L62.1 21.3 L66.2 24.8 L70.3 23.1 L74.5 26.5 L78.6 24.8 L82.8 28.3 L86.9 26.5 L91.0 23.1 L95.2 26.5 L99.3 28.3 L103.4 24.8 L107.6 26.5 L111.7 30.0 L115.9 28.3 L120.0 26.5 L120 34 L0 34 Z"/><path class="sp-line" d="M0.0 5.7 L4.1 7.5 L8.3 4.0 L12.4 9.2 L16.6 10.9 L20.7 9.2 L24.8 14.4 L29.0 16.1 L33.1 12.7 L37.2 17.9 L41.4 19.6 L45.5 17.9 L49.7 21.3 L53.8 19.6 L57.9 23.1 L62.1 21.3 L66.2 24.8 L70.3 23.1 L74.5 26.5 L78.6 24.8 L82.8 28.3 L86.9 26.5 L91.0 23.1 L95.2 26.5 L99.3 28.3 L103.4 24.8 L107.6 26.5 L111.7 30.0 L115.9 28.3 L120.0 26.5" vector-effect="non-scaling-stroke"/><circle class="sp-dot" cx="120.0" cy="26.5" r="2.6"/></svg></div>
+      <div class="cfoot"><span>−0,6 kg bu ay</span></div>
+    </article>
+    <article class="card habit">
+      <div class="chead"><span class="ctitle">Spor</span><span class="cmeta">Bu hafta</span></div>
+      <div class="dots"><span class="dot on"><i></i>Pzt</span><span class="dot on"><i></i>Sal</span><span class="dot on"><i></i>Çar</span><span class="dot on"><i></i>Per</span><span class="dot on today"><i></i>Cum</span><span class="dot"><i></i>Cmt</span><span class="dot"><i></i>Paz</span></div>
+      <div class="cfoot"><span>5 gün seri · Eylül 9/11</span></div>
+    </article>
+    <article class="card rating">
+      <div class="chead"><span class="ctitle">Ruh hali</span><span class="cmeta">Bugün</span></div>
+      <div class="crow"><div class="cval">7<small>/10</small></div><svg class="spark" viewBox="0 0 90 34" preserveAspectRatio="none"><rect class="sp" x="0.0" y="8.5" width="10.3" height="25.5"/><rect class="sp" x="13.3" y="4.2" width="10.3" height="29.8"/><rect class="sp" x="26.6" y="0.0" width="10.3" height="34.0"/><rect class="sp" x="39.9" y="8.5" width="10.3" height="25.5"/><rect class="sp" x="53.1" y="4.2" width="10.3" height="29.8"/><rect class="sp" x="66.4" y="0.0" width="10.3" height="34.0"/><rect class="sp last" x="79.7" y="4.2" width="10.3" height="29.8"/></svg></div>
+      <div class="cfoot"><span>Ort. 7,0 bu hafta</span></div>
+    </article>
+    <article class="card duration">
+      <div class="chead"><span class="ctitle">Okuma</span><span class="cmeta">Bugün</span></div>
+      <div class="crow"><div class="cval">42<small>dk</small></div><svg class="spark" viewBox="0 0 90 34" preserveAspectRatio="none"><rect class="sp" x="0.0" y="18.5" width="10.3" height="15.5"/><rect class="sp" x="13.3" y="9.3" width="10.3" height="24.7"/><rect class="sp" x="26.6" y="31.0" width="10.3" height="3.0"/><rect class="sp" x="39.9" y="0.0" width="10.3" height="34.0"/><rect class="sp" x="53.1" y="15.5" width="10.3" height="18.5"/><rect class="sp" x="66.4" y="12.4" width="10.3" height="21.6"/><rect class="sp last" x="79.7" y="8.0" width="10.3" height="26.0"/></svg></div>
+      <div class="cfoot"><span>3 sa 47 dk bu hafta</span></div>
+    </article>
+  </main>
+  <button class="fab" aria-label="Kayıt ekle">+</button>
+</div></div>
+    <div class="phone" data-style="editoryal">
+<div class="screen detail">
+  <div class="statusbar"><span>12:41</span><span class="sb">●●● ▮</span></div>
+  <header class="apphead sub"><button class="ibtn" aria-label="Geri"><svg viewBox="0 0 24 24" class="glyph"><path d="M15 5l-7 7 7 7"/></svg></button><span class="htitle">Uyku</span><button class="ibtn" aria-label="Düzenle"><svg viewBox="0 0 24 24" class="glyph"><path d="M4 20h4l10-10-4-4L4 16v4zM13 7l4 4"/></svg></button></header>
+  <section class="hero">
+    <div class="hlabel">Dün gece · 10 Eylül</div>
+    <div class="hval">7<small>sa</small> 45<small>dk</small></div>
+    <div class="hsub">23:40 yattım · 07:25 kalktım</div>
+  </section>
+  <div class="segmented"><span class="on">14 gün</span><span>30 gün</span><span>Yıl</span></div>
+  <section class="chart"><svg class="sleepchart" viewBox="0 0 328 176" role="img" aria-label="Son 14 gün uyku çubukları">
+<line class="grid" x1="36" x2="322" y1="8.0" y2="8.0"/>
+<text class="ylab" x="30" y="11.5" text-anchor="end">20:00</text>
+<line class="grid" x1="36" x2="322" y1="37.2" y2="37.2"/>
+<text class="ylab" x="30" y="40.7" text-anchor="end">00:00</text>
+<line class="grid" x1="36" x2="322" y1="66.4" y2="66.4"/>
+<text class="ylab" x="30" y="69.9" text-anchor="end">04:00</text>
+<line class="grid" x1="36" x2="322" y1="95.6" y2="95.6"/>
+<text class="ylab" x="30" y="99.1" text-anchor="end">08:00</text>
+<line class="grid" x1="36" x2="322" y1="124.8" y2="124.8"/>
+<text class="ylab" x="30" y="128.3" text-anchor="end">12:00</text>
+<line class="grid" x1="36" x2="322" y1="154.0" y2="154.0"/>
+<text class="ylab" x="30" y="157.5" text-anchor="end">16:00</text>
+<rect class="bar" x="40.2" y="33.5" width="12" height="56.6"/>
+<text class="xlab" x="46.2" y="170" text-anchor="middle">28</text>
+<rect class="bar" x="60.6" y="36.0" width="12" height="56.0"/>
+<text class="xlab" x="66.6" y="170" text-anchor="middle">29</text>
+<text class="gap" x="87.1" y="81.0" text-anchor="middle">—</text>
+<text class="xlab" x="87.1" y="170" text-anchor="middle">30</text>
+<rect class="bar" x="101.5" y="39.0" width="12" height="54.7"/>
+<text class="xlab" x="107.5" y="170" text-anchor="middle">31</text>
+<rect class="bar" x="121.9" y="34.8" width="12" height="53.5"/>
+<text class="xlab" x="127.9" y="170" text-anchor="middle">Eyl</text>
+<rect class="bar" x="142.4" y="31.7" width="12" height="56.0"/>
+<text class="xlab" x="148.4" y="170" text-anchor="middle">2</text>
+<rect class="bar" x="162.8" y="37.2" width="12" height="58.4"/>
+<text class="xlab" x="168.8" y="170" text-anchor="middle">3</text>
+<rect class="bar" x="183.2" y="36.6" width="12" height="56.6"/>
+<text class="xlab" x="189.2" y="170" text-anchor="middle">4</text>
+<rect class="bar" x="203.6" y="40.3" width="12" height="57.7"/>
+<text class="xlab" x="209.6" y="170" text-anchor="middle">5</text>
+<rect class="bar" x="224.1" y="40.9" width="12" height="59.6"/>
+<text class="xlab" x="230.1" y="170" text-anchor="middle">6</text>
+<rect class="bar" x="244.5" y="36.6" width="12" height="60.2"/>
+<text class="xlab" x="250.5" y="170" text-anchor="middle">7</text>
+<rect class="bar" x="264.9" y="30.5" width="12" height="57.2"/>
+<text class="xlab" x="270.9" y="170" text-anchor="middle">8</text>
+<rect class="bar" x="285.4" y="39.0" width="12" height="55.3"/>
+<text class="xlab" x="291.4" y="170" text-anchor="middle">9</text>
+<rect class="bar last" x="305.8" y="34.8" width="12" height="56.6"/>
+<text class="xlab" x="311.8" y="170" text-anchor="middle">10</text>
+</svg></section>
+  <section class="kpis">
+    <div><b>23:52</b><span>Ort. yatış</span></div>
+    <div><b>07:41</b><span>Ort. kalkış</span></div>
+    <div><b>9 sa 20 dk</b><span>En uzun</span></div>
+  </section>
+  <section class="slist"><div class="srow"><span class="sd">10 Eyl</span><span class="st">23:40 → 07:25</span><span class="sv">7 sa 45 dk</span></div><div class="srow"><span class="sd">9 Eyl</span><span class="st">00:15 → 07:50</span><span class="sv">7 sa 35 dk</span></div><div class="srow"><span class="sd">8 Eyl</span><span class="st">23:05 → 06:55</span><span class="sv">7 sa 50 dk</span></div><div class="srow"><span class="sd">7 Eyl</span><span class="st">23:55 → 08:10</span><span class="sv">8 sa 15 dk</span></div><div class="srow"><span class="sd">6 Eyl</span><span class="st">00:30 → 08:40</span><span class="sv">8 sa 10 dk</span></div></section>
+  <div class="actions"><button class="btn primary">Yattım</button><button class="btn ghost">Kalktım</button></div>
+</div></div>
+  </div>
+</section>
+<section class="style" id="stil-2" data-style="gece">
+  <div class="sinfo">
+    <div class="eyebrow">Stil 2</div>
+    <h2>Gece</h2>
+    <p class="tag">Gece paneli</p>
+    <p class="desc">Lacivert-siyah zemin, hafif ışıldayan tek vurgu (ay ışığı leylak), eş aralıklı (monospace) rakamlar. Bir gözlem aletinin ekranı gibi: sessiz, hassas, karanlıkta okunur. Tek tema (koyu); OLED ekranda pil dostu.</p>
+    <div class="fonts">IBM Plex Sans (metin) + IBM Plex Mono (rakam)</div>
+    <div class="swatches"><span class="sw"><i style="background:#0C0F15"></i>zemin</span><span class="sw"><i style="background:#E8EAF0"></i>metin</span><span class="sw"><i style="background:#B4A0FF"></i>uyku</span><span class="sw"><i style="background:#5EEAD4"></i>konum</span><span class="sw"><i style="background:#F9A8D4"></i>sayı</span><span class="sw"><i style="background:#93C5FD"></i>süre</span></div>
+    <div class="icons"><figure class="appicon-wrap"><svg class="appicon" viewBox="0 0 100 100" aria-label="İkon A"><rect class="ic-bg" x="0" y="0" width="100" height="100" rx="24"/><use href="#foot" class="ic-fg" x="16" y="15" width="68" height="68" transform="rotate(-14 50 50)"/></svg><figcaption>İkon A</figcaption></figure><figure class="appicon-wrap"><svg class="appicon" viewBox="0 0 100 100" aria-label="İkon B"><rect class="ic-bg" x="0" y="0" width="100" height="100" rx="24"/><use href="#foot" class="ic-fg" x="10" y="34" width="46" height="46" transform="rotate(-18 33 57)"/><g transform="translate(100 0) scale(-1 1)"><use href="#foot" class="ic-fg" x="10" y="12" width="46" height="46" transform="rotate(-18 33 35)"/></g></svg><figcaption>İkon B</figcaption></figure><figure class="appicon-wrap"><svg class="appicon" viewBox="0 0 100 100" aria-label="İkon C"><rect class="ic-bg" x="0" y="0" width="100" height="100" rx="24"/><use href="#foot" class="ic-fg ic-outline" x="16" y="15" width="68" height="68" transform="rotate(-14 50 50)"/></svg><figcaption>İkon C</figcaption></figure></div>
+  </div>
+  <div class="phones">
+    <div class="phone" data-style="gece">
+<div class="screen home">
+  <div class="statusbar"><span>12:41</span><span class="sb">●●● ▮</span></div>
+  <header class="apphead">
+    <div class="brand"><svg class="brand-ic" viewBox="0 0 100 100"><use href="#foot" transform="rotate(-14 50 50)"/></svg><span class="wordmark">İz</span></div>
+    <div class="hdate">11 Eylül 2026, Cuma</div>
+    <button class="ibtn" aria-label="Ayarlar"><svg viewBox="0 0 24 24" class="glyph"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></button>
+  </header>
+  <main class="cards">
+    <article class="card sleep">
+      <div class="chead"><span class="ctitle">Uyku</span><span class="cmeta">Dün gece</span></div>
+      <div class="crow"><div class="cval">7<small>sa</small> 45<small>dk</small></div><svg class="spark" viewBox="0 0 120 34" preserveAspectRatio="none"><rect class="sp" x="0.0" y="4.2" width="5.8" height="29.8"/><rect class="sp" x="8.8" y="6.4" width="5.8" height="27.6"/><rect class="sp-gap" x="17.6" y="31" width="5.8" height="3"/><rect class="sp" x="26.4" y="3.7" width="5.8" height="30.3"/><rect class="sp" x="35.1" y="5.1" width="5.8" height="28.9"/><rect class="sp" x="43.9" y="5.6" width="5.8" height="28.4"/><rect class="sp" x="52.7" y="7.8" width="5.8" height="26.2"/><rect class="sp" x="61.5" y="2.7" width="5.8" height="31.3"/><rect class="sp" x="70.3" y="1.8" width="5.8" height="32.2"/><rect class="sp" x="79.1" y="0.0" width="5.8" height="34.0"/><rect class="sp" x="87.9" y="7.4" width="5.8" height="26.6"/><rect class="sp" x="96.6" y="12.2" width="5.8" height="21.8"/><rect class="sp" x="105.4" y="7.7" width="5.8" height="26.3"/><rect class="sp last" x="114.2" y="10.6" width="5.8" height="23.4"/></svg></div>
+      <div class="cfoot"><span>Ort. 7 sa 52 dk · 30 gün</span><button class="quick">Yattım</button></div>
+    </article>
+    <article class="card location">
+      <div class="chead"><span class="ctitle">Konum</span><span class="cmeta">10. gün</span></div>
+      <div class="crow"><div class="cval text">Kayseri</div><div class="cside">2 Eylül'den beri</div></div>
+      <svg class="ribbon" viewBox="0 0 328 14" preserveAspectRatio="none"><rect class="rb-rest" x="0" y="0" width="328" height="14"/><rect class="rb" x="0.00" y="0" width="1.80" height="14" style="opacity:0.55"/><rect class="rb" x="1.80" y="0" width="16.18" height="14" style="opacity:1.0"/><rect class="rb" x="17.97" y="0" width="4.49" height="14" style="opacity:0.55"/><rect class="rb" x="22.47" y="0" width="103.34" height="14" style="opacity:1.0"/><rect class="rb" x="125.81" y="0" width="7.19" height="14" style="opacity:0.55"/><rect class="rb" x="133.00" y="0" width="13.48" height="14" style="opacity:1.0"/><rect class="rb" x="146.48" y="0" width="8.99" height="14" style="opacity:0.55"/><rect class="rb" x="155.46" y="0" width="24.26" height="14" style="opacity:1.0"/><rect class="rb" x="179.73" y="0" width="3.59" height="14" style="opacity:0.3"/><rect class="rb" x="183.32" y="0" width="33.25" height="14" style="opacity:1.0"/><rect class="rb" x="216.57" y="0" width="11.68" height="14" style="opacity:0.55"/><line class="rb-tick" x1="2.25" x2="2.25" y1="0" y2="14"/><line class="rb-tick" x1="18.42" x2="18.42" y1="0" y2="14"/><line class="rb-tick" x1="22.92" x2="22.92" y1="0" y2="14"/><line class="rb-tick" x1="126.26" x2="126.26" y1="0" y2="14"/><line class="rb-tick" x1="133.45" x2="133.45" y1="0" y2="14"/><line class="rb-tick" x1="146.93" x2="146.93" y1="0" y2="14"/><line class="rb-tick" x1="155.91" x2="155.91" y1="0" y2="14"/><line class="rb-tick" x1="180.18" x2="180.18" y1="0" y2="14"/><line class="rb-tick" x1="183.77" x2="183.77" y1="0" y2="14"/><line class="rb-tick" x1="217.02" x2="217.02" y1="0" y2="14"/></svg>
+      <div class="cfoot"><span>Kayseri 190 · Kayseri 41 · Muğla 6 gün</span></div>
+    </article>
+    <article class="card number">
+      <div class="chead"><span class="ctitle">Kilo</span><span class="cmeta">Bugün</span></div>
+      <div class="crow"><div class="cval">71,6<small>kg</small></div><svg class="spark" viewBox="0 0 120 34" preserveAspectRatio="none"><path class="sp-area" d="M0.0 5.7 L4.1 7.5 L8.3 4.0 L12.4 9.2 L16.6 10.9 L20.7 9.2 L24.8 14.4 L29.0 16.1 L33.1 12.7 L37.2 17.9 L41.4 19.6 L45.5 17.9 L49.7 21.3 L53.8 19.6 L57.9 23.1 L62.1 21.3 L66.2 24.8 L70.3 23.1 L74.5 26.5 L78.6 24.8 L82.8 28.3 L86.9 26.5 L91.0 23.1 L95.2 26.5 L99.3 28.3 L103.4 24.8 L107.6 26.5 L111.7 30.0 L115.9 28.3 L120.0 26.5 L120 34 L0 34 Z"/><path class="sp-line" d="M0.0 5.7 L4.1 7.5 L8.3 4.0 L12.4 9.2 L16.6 10.9 L20.7 9.2 L24.8 14.4 L29.0 16.1 L33.1 12.7 L37.2 17.9 L41.4 19.6 L45.5 17.9 L49.7 21.3 L53.8 19.6 L57.9 23.1 L62.1 21.3 L66.2 24.8 L70.3 23.1 L74.5 26.5 L78.6 24.8 L82.8 28.3 L86.9 26.5 L91.0 23.1 L95.2 26.5 L99.3 28.3 L103.4 24.8 L107.6 26.5 L111.7 30.0 L115.9 28.3 L120.0 26.5" vector-effect="non-scaling-stroke"/><circle class="sp-dot" cx="120.0" cy="26.5" r="2.6"/></svg></div>
+      <div class="cfoot"><span>−0,6 kg bu ay</span></div>
+    </article>
+    <article class="card habit">
+      <div class="chead"><span class="ctitle">Spor</span><span class="cmeta">Bu hafta</span></div>
+      <div class="dots"><span class="dot on"><i></i>Pzt</span><span class="dot on"><i></i>Sal</span><span class="dot on"><i></i>Çar</span><span class="dot on"><i></i>Per</span><span class="dot on today"><i></i>Cum</span><span class="dot"><i></i>Cmt</span><span class="dot"><i></i>Paz</span></div>
+      <div class="cfoot"><span>5 gün seri · Eylül 9/11</span></div>
+    </article>
+    <article class="card rating">
+      <div class="chead"><span class="ctitle">Ruh hali</span><span class="cmeta">Bugün</span></div>
+      <div class="crow"><div class="cval">7<small>/10</small></div><svg class="spark" viewBox="0 0 90 34" preserveAspectRatio="none"><rect class="sp" x="0.0" y="8.5" width="10.3" height="25.5"/><rect class="sp" x="13.3" y="4.2" width="10.3" height="29.8"/><rect class="sp" x="26.6" y="0.0" width="10.3" height="34.0"/><rect class="sp" x="39.9" y="8.5" width="10.3" height="25.5"/><rect class="sp" x="53.1" y="4.2" width="10.3" height="29.8"/><rect class="sp" x="66.4" y="0.0" width="10.3" height="34.0"/><rect class="sp last" x="79.7" y="4.2" width="10.3" height="29.8"/></svg></div>
+      <div class="cfoot"><span>Ort. 7,0 bu hafta</span></div>
+    </article>
+    <article class="card duration">
+      <div class="chead"><span class="ctitle">Okuma</span><span class="cmeta">Bugün</span></div>
+      <div class="crow"><div class="cval">42<small>dk</small></div><svg class="spark" viewBox="0 0 90 34" preserveAspectRatio="none"><rect class="sp" x="0.0" y="18.5" width="10.3" height="15.5"/><rect class="sp" x="13.3" y="9.3" width="10.3" height="24.7"/><rect class="sp" x="26.6" y="31.0" width="10.3" height="3.0"/><rect class="sp" x="39.9" y="0.0" width="10.3" height="34.0"/><rect class="sp" x="53.1" y="15.5" width="10.3" height="18.5"/><rect class="sp" x="66.4" y="12.4" width="10.3" height="21.6"/><rect class="sp last" x="79.7" y="8.0" width="10.3" height="26.0"/></svg></div>
+      <div class="cfoot"><span>3 sa 47 dk bu hafta</span></div>
+    </article>
+  </main>
+  <button class="fab" aria-label="Kayıt ekle">+</button>
+</div></div>
+    <div class="phone" data-style="gece">
+<div class="screen detail">
+  <div class="statusbar"><span>12:41</span><span class="sb">●●● ▮</span></div>
+  <header class="apphead sub"><button class="ibtn" aria-label="Geri"><svg viewBox="0 0 24 24" class="glyph"><path d="M15 5l-7 7 7 7"/></svg></button><span class="htitle">Uyku</span><button class="ibtn" aria-label="Düzenle"><svg viewBox="0 0 24 24" class="glyph"><path d="M4 20h4l10-10-4-4L4 16v4zM13 7l4 4"/></svg></button></header>
+  <section class="hero">
+    <div class="hlabel">Dün gece · 10 Eylül</div>
+    <div class="hval">7<small>sa</small> 45<small>dk</small></div>
+    <div class="hsub">23:40 yattım · 07:25 kalktım</div>
+  </section>
+  <div class="segmented"><span class="on">14 gün</span><span>30 gün</span><span>Yıl</span></div>
+  <section class="chart"><svg class="sleepchart" viewBox="0 0 328 176" role="img" aria-label="Son 14 gün uyku çubukları">
+<line class="grid" x1="36" x2="322" y1="8.0" y2="8.0"/>
+<text class="ylab" x="30" y="11.5" text-anchor="end">20:00</text>
+<line class="grid" x1="36" x2="322" y1="37.2" y2="37.2"/>
+<text class="ylab" x="30" y="40.7" text-anchor="end">00:00</text>
+<line class="grid" x1="36" x2="322" y1="66.4" y2="66.4"/>
+<text class="ylab" x="30" y="69.9" text-anchor="end">04:00</text>
+<line class="grid" x1="36" x2="322" y1="95.6" y2="95.6"/>
+<text class="ylab" x="30" y="99.1" text-anchor="end">08:00</text>
+<line class="grid" x1="36" x2="322" y1="124.8" y2="124.8"/>
+<text class="ylab" x="30" y="128.3" text-anchor="end">12:00</text>
+<line class="grid" x1="36" x2="322" y1="154.0" y2="154.0"/>
+<text class="ylab" x="30" y="157.5" text-anchor="end">16:00</text>
+<rect class="bar" x="40.2" y="33.5" width="12" height="56.6"/>
+<text class="xlab" x="46.2" y="170" text-anchor="middle">28</text>
+<rect class="bar" x="60.6" y="36.0" width="12" height="56.0"/>
+<text class="xlab" x="66.6" y="170" text-anchor="middle">29</text>
+<text class="gap" x="87.1" y="81.0" text-anchor="middle">—</text>
+<text class="xlab" x="87.1" y="170" text-anchor="middle">30</text>
+<rect class="bar" x="101.5" y="39.0" width="12" height="54.7"/>
+<text class="xlab" x="107.5" y="170" text-anchor="middle">31</text>
+<rect class="bar" x="121.9" y="34.8" width="12" height="53.5"/>
+<text class="xlab" x="127.9" y="170" text-anchor="middle">Eyl</text>
+<rect class="bar" x="142.4" y="31.7" width="12" height="56.0"/>
+<text class="xlab" x="148.4" y="170" text-anchor="middle">2</text>
+<rect class="bar" x="162.8" y="37.2" width="12" height="58.4"/>
+<text class="xlab" x="168.8" y="170" text-anchor="middle">3</text>
+<rect class="bar" x="183.2" y="36.6" width="12" height="56.6"/>
+<text class="xlab" x="189.2" y="170" text-anchor="middle">4</text>
+<rect class="bar" x="203.6" y="40.3" width="12" height="57.7"/>
+<text class="xlab" x="209.6" y="170" text-anchor="middle">5</text>
+<rect class="bar" x="224.1" y="40.9" width="12" height="59.6"/>
+<text class="xlab" x="230.1" y="170" text-anchor="middle">6</text>
+<rect class="bar" x="244.5" y="36.6" width="12" height="60.2"/>
+<text class="xlab" x="250.5" y="170" text-anchor="middle">7</text>
+<rect class="bar" x="264.9" y="30.5" width="12" height="57.2"/>
+<text class="xlab" x="270.9" y="170" text-anchor="middle">8</text>
+<rect class="bar" x="285.4" y="39.0" width="12" height="55.3"/>
+<text class="xlab" x="291.4" y="170" text-anchor="middle">9</text>
+<rect class="bar last" x="305.8" y="34.8" width="12" height="56.6"/>
+<text class="xlab" x="311.8" y="170" text-anchor="middle">10</text>
+</svg></section>
+  <section class="kpis">
+    <div><b>23:52</b><span>Ort. yatış</span></div>
+    <div><b>07:41</b><span>Ort. kalkış</span></div>
+    <div><b>9 sa 20 dk</b><span>En uzun</span></div>
+  </section>
+  <section class="slist"><div class="srow"><span class="sd">10 Eyl</span><span class="st">23:40 → 07:25</span><span class="sv">7 sa 45 dk</span></div><div class="srow"><span class="sd">9 Eyl</span><span class="st">00:15 → 07:50</span><span class="sv">7 sa 35 dk</span></div><div class="srow"><span class="sd">8 Eyl</span><span class="st">23:05 → 06:55</span><span class="sv">7 sa 50 dk</span></div><div class="srow"><span class="sd">7 Eyl</span><span class="st">23:55 → 08:10</span><span class="sv">8 sa 15 dk</span></div><div class="srow"><span class="sd">6 Eyl</span><span class="st">00:30 → 08:40</span><span class="sv">8 sa 10 dk</span></div></section>
+  <div class="actions"><button class="btn primary">Yattım</button><button class="btn ghost">Kalktım</button></div>
+</div></div>
+  </div>
+</section>
+<section class="style" id="stil-3" data-style="yumusak">
+  <div class="sinfo">
+    <div class="eyebrow">Stil 3</div>
+    <h2>Yumuşak</h2>
+    <p class="tag">Renk tonlu kutular</p>
+    <p class="desc">Her istatistiğin kendi pastel tonunda, geniş yuvarlatılmış kutusu var; ana ekran iki sütun. Yuvarlak uçlu yazı, yastık gibi çubuklar. Samimi ve sıcak, ama şekerleme değil: koyu erik rengi düğmeler ciddiyeti korur. Açık tema öncelikli, koyu türevi mümkün.</p>
+    <div class="fonts">Outfit (başlık, rakam) + Nunito (metin)</div>
+    <div class="swatches"><span class="sw"><i style="background:#F8F6F2"></i>zemin</span><span class="sw"><i style="background:#2A2735"></i>metin</span><span class="sw"><i style="background:#E8E4F7"></i>uyku tonu</span><span class="sw"><i style="background:#DDEFE6"></i>konum tonu</span><span class="sw"><i style="background:#FCE8DF"></i>sayı tonu</span><span class="sw"><i style="background:#5B4B8A"></i>düğme</span></div>
+    <div class="icons"><figure class="appicon-wrap"><svg class="appicon" viewBox="0 0 100 100" aria-label="İkon A"><rect class="ic-bg" x="0" y="0" width="100" height="100" rx="24"/><use href="#foot" class="ic-fg" x="16" y="15" width="68" height="68" transform="rotate(-14 50 50)"/></svg><figcaption>İkon A</figcaption></figure><figure class="appicon-wrap"><svg class="appicon" viewBox="0 0 100 100" aria-label="İkon B"><rect class="ic-bg" x="0" y="0" width="100" height="100" rx="24"/><use href="#foot" class="ic-fg" x="10" y="34" width="46" height="46" transform="rotate(-18 33 57)"/><g transform="translate(100 0) scale(-1 1)"><use href="#foot" class="ic-fg" x="10" y="12" width="46" height="46" transform="rotate(-18 33 35)"/></g></svg><figcaption>İkon B</figcaption></figure><figure class="appicon-wrap"><svg class="appicon" viewBox="0 0 100 100" aria-label="İkon C"><rect class="ic-bg" x="0" y="0" width="100" height="100" rx="24"/><use href="#foot" class="ic-fg ic-outline" x="16" y="15" width="68" height="68" transform="rotate(-14 50 50)"/></svg><figcaption>İkon C</figcaption></figure></div>
+  </div>
+  <div class="phones">
+    <div class="phone" data-style="yumusak">
+<div class="screen home">
+  <div class="statusbar"><span>12:41</span><span class="sb">●●● ▮</span></div>
+  <header class="apphead">
+    <div class="brand"><svg class="brand-ic" viewBox="0 0 100 100"><use href="#foot" transform="rotate(-14 50 50)"/></svg><span class="wordmark">İz</span></div>
+    <div class="hdate">11 Eylül 2026, Cuma</div>
+    <button class="ibtn" aria-label="Ayarlar"><svg viewBox="0 0 24 24" class="glyph"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></button>
+  </header>
+  <main class="cards">
+    <article class="card sleep">
+      <div class="chead"><span class="ctitle">Uyku</span><span class="cmeta">Dün gece</span></div>
+      <div class="crow"><div class="cval">7<small>sa</small> 45<small>dk</small></div><svg class="spark" viewBox="0 0 120 34" preserveAspectRatio="none"><rect class="sp" x="0.0" y="4.2" width="5.8" height="29.8"/><rect class="sp" x="8.8" y="6.4" width="5.8" height="27.6"/><rect class="sp-gap" x="17.6" y="31" width="5.8" height="3"/><rect class="sp" x="26.4" y="3.7" width="5.8" height="30.3"/><rect class="sp" x="35.1" y="5.1" width="5.8" height="28.9"/><rect class="sp" x="43.9" y="5.6" width="5.8" height="28.4"/><rect class="sp" x="52.7" y="7.8" width="5.8" height="26.2"/><rect class="sp" x="61.5" y="2.7" width="5.8" height="31.3"/><rect class="sp" x="70.3" y="1.8" width="5.8" height="32.2"/><rect class="sp" x="79.1" y="0.0" width="5.8" height="34.0"/><rect class="sp" x="87.9" y="7.4" width="5.8" height="26.6"/><rect class="sp" x="96.6" y="12.2" width="5.8" height="21.8"/><rect class="sp" x="105.4" y="7.7" width="5.8" height="26.3"/><rect class="sp last" x="114.2" y="10.6" width="5.8" height="23.4"/></svg></div>
+      <div class="cfoot"><span>Ort. 7 sa 52 dk · 30 gün</span><button class="quick">Yattım</button></div>
+    </article>
+    <article class="card location">
+      <div class="chead"><span class="ctitle">Konum</span><span class="cmeta">10. gün</span></div>
+      <div class="crow"><div class="cval text">Kayseri</div><div class="cside">2 Eylül'den beri</div></div>
+      <svg class="ribbon" viewBox="0 0 328 14" preserveAspectRatio="none"><rect class="rb-rest" x="0" y="0" width="328" height="14"/><rect class="rb" x="0.00" y="0" width="1.80" height="14" style="opacity:0.55"/><rect class="rb" x="1.80" y="0" width="16.18" height="14" style="opacity:1.0"/><rect class="rb" x="17.97" y="0" width="4.49" height="14" style="opacity:0.55"/><rect class="rb" x="22.47" y="0" width="103.34" height="14" style="opacity:1.0"/><rect class="rb" x="125.81" y="0" width="7.19" height="14" style="opacity:0.55"/><rect class="rb" x="133.00" y="0" width="13.48" height="14" style="opacity:1.0"/><rect class="rb" x="146.48" y="0" width="8.99" height="14" style="opacity:0.55"/><rect class="rb" x="155.46" y="0" width="24.26" height="14" style="opacity:1.0"/><rect class="rb" x="179.73" y="0" width="3.59" height="14" style="opacity:0.3"/><rect class="rb" x="183.32" y="0" width="33.25" height="14" style="opacity:1.0"/><rect class="rb" x="216.57" y="0" width="11.68" height="14" style="opacity:0.55"/><line class="rb-tick" x1="2.25" x2="2.25" y1="0" y2="14"/><line class="rb-tick" x1="18.42" x2="18.42" y1="0" y2="14"/><line class="rb-tick" x1="22.92" x2="22.92" y1="0" y2="14"/><line class="rb-tick" x1="126.26" x2="126.26" y1="0" y2="14"/><line class="rb-tick" x1="133.45" x2="133.45" y1="0" y2="14"/><line class="rb-tick" x1="146.93" x2="146.93" y1="0" y2="14"/><line class="rb-tick" x1="155.91" x2="155.91" y1="0" y2="14"/><line class="rb-tick" x1="180.18" x2="180.18" y1="0" y2="14"/><line class="rb-tick" x1="183.77" x2="183.77" y1="0" y2="14"/><line class="rb-tick" x1="217.02" x2="217.02" y1="0" y2="14"/></svg>
+      <div class="cfoot"><span>Kayseri 190 · Kayseri 41 · Muğla 6 gün</span></div>
+    </article>
+    <article class="card number">
+      <div class="chead"><span class="ctitle">Kilo</span><span class="cmeta">Bugün</span></div>
+      <div class="crow"><div class="cval">71,6<small>kg</small></div><svg class="spark" viewBox="0 0 120 34" preserveAspectRatio="none"><path class="sp-area" d="M0.0 5.7 L4.1 7.5 L8.3 4.0 L12.4 9.2 L16.6 10.9 L20.7 9.2 L24.8 14.4 L29.0 16.1 L33.1 12.7 L37.2 17.9 L41.4 19.6 L45.5 17.9 L49.7 21.3 L53.8 19.6 L57.9 23.1 L62.1 21.3 L66.2 24.8 L70.3 23.1 L74.5 26.5 L78.6 24.8 L82.8 28.3 L86.9 26.5 L91.0 23.1 L95.2 26.5 L99.3 28.3 L103.4 24.8 L107.6 26.5 L111.7 30.0 L115.9 28.3 L120.0 26.5 L120 34 L0 34 Z"/><path class="sp-line" d="M0.0 5.7 L4.1 7.5 L8.3 4.0 L12.4 9.2 L16.6 10.9 L20.7 9.2 L24.8 14.4 L29.0 16.1 L33.1 12.7 L37.2 17.9 L41.4 19.6 L45.5 17.9 L49.7 21.3 L53.8 19.6 L57.9 23.1 L62.1 21.3 L66.2 24.8 L70.3 23.1 L74.5 26.5 L78.6 24.8 L82.8 28.3 L86.9 26.5 L91.0 23.1 L95.2 26.5 L99.3 28.3 L103.4 24.8 L107.6 26.5 L111.7 30.0 L115.9 28.3 L120.0 26.5" vector-effect="non-scaling-stroke"/><circle class="sp-dot" cx="120.0" cy="26.5" r="2.6"/></svg></div>
+      <div class="cfoot"><span>−0,6 kg bu ay</span></div>
+    </article>
+    <article class="card habit">
+      <div class="chead"><span class="ctitle">Spor</span><span class="cmeta">Bu hafta</span></div>
+      <div class="dots"><span class="dot on"><i></i>Pzt</span><span class="dot on"><i></i>Sal</span><span class="dot on"><i></i>Çar</span><span class="dot on"><i></i>Per</span><span class="dot on today"><i></i>Cum</span><span class="dot"><i></i>Cmt</span><span class="dot"><i></i>Paz</span></div>
+      <div class="cfoot"><span>5 gün seri · Eylül 9/11</span></div>
+    </article>
+    <article class="card rating">
+      <div class="chead"><span class="ctitle">Ruh hali</span><span class="cmeta">Bugün</span></div>
+      <div class="crow"><div class="cval">7<small>/10</small></div><svg class="spark" viewBox="0 0 90 34" preserveAspectRatio="none"><rect class="sp" x="0.0" y="8.5" width="10.3" height="25.5"/><rect class="sp" x="13.3" y="4.2" width="10.3" height="29.8"/><rect class="sp" x="26.6" y="0.0" width="10.3" height="34.0"/><rect class="sp" x="39.9" y="8.5" width="10.3" height="25.5"/><rect class="sp" x="53.1" y="4.2" width="10.3" height="29.8"/><rect class="sp" x="66.4" y="0.0" width="10.3" height="34.0"/><rect class="sp last" x="79.7" y="4.2" width="10.3" height="29.8"/></svg></div>
+      <div class="cfoot"><span>Ort. 7,0 bu hafta</span></div>
+    </article>
+    <article class="card duration">
+      <div class="chead"><span class="ctitle">Okuma</span><span class="cmeta">Bugün</span></div>
+      <div class="crow"><div class="cval">42<small>dk</small></div><svg class="spark" viewBox="0 0 90 34" preserveAspectRatio="none"><rect class="sp" x="0.0" y="18.5" width="10.3" height="15.5"/><rect class="sp" x="13.3" y="9.3" width="10.3" height="24.7"/><rect class="sp" x="26.6" y="31.0" width="10.3" height="3.0"/><rect class="sp" x="39.9" y="0.0" width="10.3" height="34.0"/><rect class="sp" x="53.1" y="15.5" width="10.3" height="18.5"/><rect class="sp" x="66.4" y="12.4" width="10.3" height="21.6"/><rect class="sp last" x="79.7" y="8.0" width="10.3" height="26.0"/></svg></div>
+      <div class="cfoot"><span>3 sa 47 dk bu hafta</span></div>
+    </article>
+  </main>
+  <button class="fab" aria-label="Kayıt ekle">+</button>
+</div></div>
+    <div class="phone" data-style="yumusak">
+<div class="screen detail">
+  <div class="statusbar"><span>12:41</span><span class="sb">●●● ▮</span></div>
+  <header class="apphead sub"><button class="ibtn" aria-label="Geri"><svg viewBox="0 0 24 24" class="glyph"><path d="M15 5l-7 7 7 7"/></svg></button><span class="htitle">Uyku</span><button class="ibtn" aria-label="Düzenle"><svg viewBox="0 0 24 24" class="glyph"><path d="M4 20h4l10-10-4-4L4 16v4zM13 7l4 4"/></svg></button></header>
+  <section class="hero">
+    <div class="hlabel">Dün gece · 10 Eylül</div>
+    <div class="hval">7<small>sa</small> 45<small>dk</small></div>
+    <div class="hsub">23:40 yattım · 07:25 kalktım</div>
+  </section>
+  <div class="segmented"><span class="on">14 gün</span><span>30 gün</span><span>Yıl</span></div>
+  <section class="chart"><svg class="sleepchart" viewBox="0 0 328 176" role="img" aria-label="Son 14 gün uyku çubukları">
+<line class="grid" x1="36" x2="322" y1="8.0" y2="8.0"/>
+<text class="ylab" x="30" y="11.5" text-anchor="end">20:00</text>
+<line class="grid" x1="36" x2="322" y1="37.2" y2="37.2"/>
+<text class="ylab" x="30" y="40.7" text-anchor="end">00:00</text>
+<line class="grid" x1="36" x2="322" y1="66.4" y2="66.4"/>
+<text class="ylab" x="30" y="69.9" text-anchor="end">04:00</text>
+<line class="grid" x1="36" x2="322" y1="95.6" y2="95.6"/>
+<text class="ylab" x="30" y="99.1" text-anchor="end">08:00</text>
+<line class="grid" x1="36" x2="322" y1="124.8" y2="124.8"/>
+<text class="ylab" x="30" y="128.3" text-anchor="end">12:00</text>
+<line class="grid" x1="36" x2="322" y1="154.0" y2="154.0"/>
+<text class="ylab" x="30" y="157.5" text-anchor="end">16:00</text>
+<rect class="bar" x="40.2" y="33.5" width="12" height="56.6"/>
+<text class="xlab" x="46.2" y="170" text-anchor="middle">28</text>
+<rect class="bar" x="60.6" y="36.0" width="12" height="56.0"/>
+<text class="xlab" x="66.6" y="170" text-anchor="middle">29</text>
+<text class="gap" x="87.1" y="81.0" text-anchor="middle">—</text>
+<text class="xlab" x="87.1" y="170" text-anchor="middle">30</text>
+<rect class="bar" x="101.5" y="39.0" width="12" height="54.7"/>
+<text class="xlab" x="107.5" y="170" text-anchor="middle">31</text>
+<rect class="bar" x="121.9" y="34.8" width="12" height="53.5"/>
+<text class="xlab" x="127.9" y="170" text-anchor="middle">Eyl</text>
+<rect class="bar" x="142.4" y="31.7" width="12" height="56.0"/>
+<text class="xlab" x="148.4" y="170" text-anchor="middle">2</text>
+<rect class="bar" x="162.8" y="37.2" width="12" height="58.4"/>
+<text class="xlab" x="168.8" y="170" text-anchor="middle">3</text>
+<rect class="bar" x="183.2" y="36.6" width="12" height="56.6"/>
+<text class="xlab" x="189.2" y="170" text-anchor="middle">4</text>
+<rect class="bar" x="203.6" y="40.3" width="12" height="57.7"/>
+<text class="xlab" x="209.6" y="170" text-anchor="middle">5</text>
+<rect class="bar" x="224.1" y="40.9" width="12" height="59.6"/>
+<text class="xlab" x="230.1" y="170" text-anchor="middle">6</text>
+<rect class="bar" x="244.5" y="36.6" width="12" height="60.2"/>
+<text class="xlab" x="250.5" y="170" text-anchor="middle">7</text>
+<rect class="bar" x="264.9" y="30.5" width="12" height="57.2"/>
+<text class="xlab" x="270.9" y="170" text-anchor="middle">8</text>
+<rect class="bar" x="285.4" y="39.0" width="12" height="55.3"/>
+<text class="xlab" x="291.4" y="170" text-anchor="middle">9</text>
+<rect class="bar last" x="305.8" y="34.8" width="12" height="56.6"/>
+<text class="xlab" x="311.8" y="170" text-anchor="middle">10</text>
+</svg></section>
+  <section class="kpis">
+    <div><b>23:52</b><span>Ort. yatış</span></div>
+    <div><b>07:41</b><span>Ort. kalkış</span></div>
+    <div><b>9 sa 20 dk</b><span>En uzun</span></div>
+  </section>
+  <section class="slist"><div class="srow"><span class="sd">10 Eyl</span><span class="st">23:40 → 07:25</span><span class="sv">7 sa 45 dk</span></div><div class="srow"><span class="sd">9 Eyl</span><span class="st">00:15 → 07:50</span><span class="sv">7 sa 35 dk</span></div><div class="srow"><span class="sd">8 Eyl</span><span class="st">23:05 → 06:55</span><span class="sv">7 sa 50 dk</span></div><div class="srow"><span class="sd">7 Eyl</span><span class="st">23:55 → 08:10</span><span class="sv">8 sa 15 dk</span></div><div class="srow"><span class="sd">6 Eyl</span><span class="st">00:30 → 08:40</span><span class="sv">8 sa 10 dk</span></div></section>
+  <div class="actions"><button class="btn primary">Yattım</button><button class="btn ghost">Kalktım</button></div>
+</div></div>
+  </div>
+</section>
+<section class="style" id="stil-4" data-style="mono">
+  <div class="sinfo">
+    <div class="eyebrow">Stil 4</div>
+    <h2>Mono</h2>
+    <p class="tag">İsviçre ızgarası</p>
+    <p class="desc">Beyaz, siyah, soğuk gri; tek turuncu vurgu yalnızca 'şu an' olanı işaretler. Dar kesilmiş büyük rakamlar, harf aralıklı küçük başlıklar, keskin köşeler. En az süs, en çok bilgi. Açık ve koyu (ters çevrilmiş) temaları olur.</p>
+    <div class="fonts">Archivo (tek aile; rakamlar dar kesim)</div>
+    <div class="swatches"><span class="sw"><i style="background:#FFFFFF"></i>zemin</span><span class="sw"><i style="background:#111111"></i>mürekkep</span><span class="sw"><i style="background:#FF4A1A"></i>vurgu</span><span class="sw"><i style="background:#6B6E73"></i>ikincil</span><span class="sw"><i style="background:#DADCE0"></i>çizgi</span><span class="sw"><i style="background:#111111"></i>uyku</span></div>
+    <div class="icons"><figure class="appicon-wrap"><svg class="appicon" viewBox="0 0 100 100" aria-label="İkon A"><rect class="ic-bg" x="0" y="0" width="100" height="100" rx="24"/><use href="#foot" class="ic-fg" x="16" y="15" width="68" height="68" transform="rotate(-14 50 50)"/></svg><figcaption>İkon A</figcaption></figure><figure class="appicon-wrap"><svg class="appicon" viewBox="0 0 100 100" aria-label="İkon B"><rect class="ic-bg" x="0" y="0" width="100" height="100" rx="24"/><use href="#foot" class="ic-fg" x="10" y="34" width="46" height="46" transform="rotate(-18 33 57)"/><g transform="translate(100 0) scale(-1 1)"><use href="#foot" class="ic-fg" x="10" y="12" width="46" height="46" transform="rotate(-18 33 35)"/></g></svg><figcaption>İkon B</figcaption></figure><figure class="appicon-wrap"><svg class="appicon" viewBox="0 0 100 100" aria-label="İkon C"><rect class="ic-bg" x="0" y="0" width="100" height="100" rx="24"/><use href="#foot" class="ic-fg ic-outline" x="16" y="15" width="68" height="68" transform="rotate(-14 50 50)"/></svg><figcaption>İkon C</figcaption></figure></div>
+  </div>
+  <div class="phones">
+    <div class="phone" data-style="mono">
+<div class="screen home">
+  <div class="statusbar"><span>12:41</span><span class="sb">●●● ▮</span></div>
+  <header class="apphead">
+    <div class="brand"><svg class="brand-ic" viewBox="0 0 100 100"><use href="#foot" transform="rotate(-14 50 50)"/></svg><span class="wordmark">İz</span></div>
+    <div class="hdate">11 Eylül 2026, Cuma</div>
+    <button class="ibtn" aria-label="Ayarlar"><svg viewBox="0 0 24 24" class="glyph"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></button>
+  </header>
+  <main class="cards">
+    <article class="card sleep">
+      <div class="chead"><span class="ctitle">Uyku</span><span class="cmeta">Dün gece</span></div>
+      <div class="crow"><div class="cval">7<small>sa</small> 45<small>dk</small></div><svg class="spark" viewBox="0 0 120 34" preserveAspectRatio="none"><rect class="sp" x="0.0" y="4.2" width="5.8" height="29.8"/><rect class="sp" x="8.8" y="6.4" width="5.8" height="27.6"/><rect class="sp-gap" x="17.6" y="31" width="5.8" height="3"/><rect class="sp" x="26.4" y="3.7" width="5.8" height="30.3"/><rect class="sp" x="35.1" y="5.1" width="5.8" height="28.9"/><rect class="sp" x="43.9" y="5.6" width="5.8" height="28.4"/><rect class="sp" x="52.7" y="7.8" width="5.8" height="26.2"/><rect class="sp" x="61.5" y="2.7" width="5.8" height="31.3"/><rect class="sp" x="70.3" y="1.8" width="5.8" height="32.2"/><rect class="sp" x="79.1" y="0.0" width="5.8" height="34.0"/><rect class="sp" x="87.9" y="7.4" width="5.8" height="26.6"/><rect class="sp" x="96.6" y="12.2" width="5.8" height="21.8"/><rect class="sp" x="105.4" y="7.7" width="5.8" height="26.3"/><rect class="sp last" x="114.2" y="10.6" width="5.8" height="23.4"/></svg></div>
+      <div class="cfoot"><span>Ort. 7 sa 52 dk · 30 gün</span><button class="quick">Yattım</button></div>
+    </article>
+    <article class="card location">
+      <div class="chead"><span class="ctitle">Konum</span><span class="cmeta">10. gün</span></div>
+      <div class="crow"><div class="cval text">Kayseri</div><div class="cside">2 Eylül'den beri</div></div>
+      <svg class="ribbon" viewBox="0 0 328 14" preserveAspectRatio="none"><rect class="rb-rest" x="0" y="0" width="328" height="14"/><rect class="rb" x="0.00" y="0" width="1.80" height="14" style="opacity:0.55"/><rect class="rb" x="1.80" y="0" width="16.18" height="14" style="opacity:1.0"/><rect class="rb" x="17.97" y="0" width="4.49" height="14" style="opacity:0.55"/><rect class="rb" x="22.47" y="0" width="103.34" height="14" style="opacity:1.0"/><rect class="rb" x="125.81" y="0" width="7.19" height="14" style="opacity:0.55"/><rect class="rb" x="133.00" y="0" width="13.48" height="14" style="opacity:1.0"/><rect class="rb" x="146.48" y="0" width="8.99" height="14" style="opacity:0.55"/><rect class="rb" x="155.46" y="0" width="24.26" height="14" style="opacity:1.0"/><rect class="rb" x="179.73" y="0" width="3.59" height="14" style="opacity:0.3"/><rect class="rb" x="183.32" y="0" width="33.25" height="14" style="opacity:1.0"/><rect class="rb" x="216.57" y="0" width="11.68" height="14" style="opacity:0.55"/><line class="rb-tick" x1="2.25" x2="2.25" y1="0" y2="14"/><line class="rb-tick" x1="18.42" x2="18.42" y1="0" y2="14"/><line class="rb-tick" x1="22.92" x2="22.92" y1="0" y2="14"/><line class="rb-tick" x1="126.26" x2="126.26" y1="0" y2="14"/><line class="rb-tick" x1="133.45" x2="133.45" y1="0" y2="14"/><line class="rb-tick" x1="146.93" x2="146.93" y1="0" y2="14"/><line class="rb-tick" x1="155.91" x2="155.91" y1="0" y2="14"/><line class="rb-tick" x1="180.18" x2="180.18" y1="0" y2="14"/><line class="rb-tick" x1="183.77" x2="183.77" y1="0" y2="14"/><line class="rb-tick" x1="217.02" x2="217.02" y1="0" y2="14"/></svg>
+      <div class="cfoot"><span>Kayseri 190 · Kayseri 41 · Muğla 6 gün</span></div>
+    </article>
+    <article class="card number">
+      <div class="chead"><span class="ctitle">Kilo</span><span class="cmeta">Bugün</span></div>
+      <div class="crow"><div class="cval">71,6<small>kg</small></div><svg class="spark" viewBox="0 0 120 34" preserveAspectRatio="none"><path class="sp-area" d="M0.0 5.7 L4.1 7.5 L8.3 4.0 L12.4 9.2 L16.6 10.9 L20.7 9.2 L24.8 14.4 L29.0 16.1 L33.1 12.7 L37.2 17.9 L41.4 19.6 L45.5 17.9 L49.7 21.3 L53.8 19.6 L57.9 23.1 L62.1 21.3 L66.2 24.8 L70.3 23.1 L74.5 26.5 L78.6 24.8 L82.8 28.3 L86.9 26.5 L91.0 23.1 L95.2 26.5 L99.3 28.3 L103.4 24.8 L107.6 26.5 L111.7 30.0 L115.9 28.3 L120.0 26.5 L120 34 L0 34 Z"/><path class="sp-line" d="M0.0 5.7 L4.1 7.5 L8.3 4.0 L12.4 9.2 L16.6 10.9 L20.7 9.2 L24.8 14.4 L29.0 16.1 L33.1 12.7 L37.2 17.9 L41.4 19.6 L45.5 17.9 L49.7 21.3 L53.8 19.6 L57.9 23.1 L62.1 21.3 L66.2 24.8 L70.3 23.1 L74.5 26.5 L78.6 24.8 L82.8 28.3 L86.9 26.5 L91.0 23.1 L95.2 26.5 L99.3 28.3 L103.4 24.8 L107.6 26.5 L111.7 30.0 L115.9 28.3 L120.0 26.5" vector-effect="non-scaling-stroke"/><circle class="sp-dot" cx="120.0" cy="26.5" r="2.6"/></svg></div>
+      <div class="cfoot"><span>−0,6 kg bu ay</span></div>
+    </article>
+    <article class="card habit">
+      <div class="chead"><span class="ctitle">Spor</span><span class="cmeta">Bu hafta</span></div>
+      <div class="dots"><span class="dot on"><i></i>Pzt</span><span class="dot on"><i></i>Sal</span><span class="dot on"><i></i>Çar</span><span class="dot on"><i></i>Per</span><span class="dot on today"><i></i>Cum</span><span class="dot"><i></i>Cmt</span><span class="dot"><i></i>Paz</span></div>
+      <div class="cfoot"><span>5 gün seri · Eylül 9/11</span></div>
+    </article>
+    <article class="card rating">
+      <div class="chead"><span class="ctitle">Ruh hali</span><span class="cmeta">Bugün</span></div>
+      <div class="crow"><div class="cval">7<small>/10</small></div><svg class="spark" viewBox="0 0 90 34" preserveAspectRatio="none"><rect class="sp" x="0.0" y="8.5" width="10.3" height="25.5"/><rect class="sp" x="13.3" y="4.2" width="10.3" height="29.8"/><rect class="sp" x="26.6" y="0.0" width="10.3" height="34.0"/><rect class="sp" x="39.9" y="8.5" width="10.3" height="25.5"/><rect class="sp" x="53.1" y="4.2" width="10.3" height="29.8"/><rect class="sp" x="66.4" y="0.0" width="10.3" height="34.0"/><rect class="sp last" x="79.7" y="4.2" width="10.3" height="29.8"/></svg></div>
+      <div class="cfoot"><span>Ort. 7,0 bu hafta</span></div>
+    </article>
+    <article class="card duration">
+      <div class="chead"><span class="ctitle">Okuma</span><span class="cmeta">Bugün</span></div>
+      <div class="crow"><div class="cval">42<small>dk</small></div><svg class="spark" viewBox="0 0 90 34" preserveAspectRatio="none"><rect class="sp" x="0.0" y="18.5" width="10.3" height="15.5"/><rect class="sp" x="13.3" y="9.3" width="10.3" height="24.7"/><rect class="sp" x="26.6" y="31.0" width="10.3" height="3.0"/><rect class="sp" x="39.9" y="0.0" width="10.3" height="34.0"/><rect class="sp" x="53.1" y="15.5" width="10.3" height="18.5"/><rect class="sp" x="66.4" y="12.4" width="10.3" height="21.6"/><rect class="sp last" x="79.7" y="8.0" width="10.3" height="26.0"/></svg></div>
+      <div class="cfoot"><span>3 sa 47 dk bu hafta</span></div>
+    </article>
+  </main>
+  <button class="fab" aria-label="Kayıt ekle">+</button>
+</div></div>
+    <div class="phone" data-style="mono">
+<div class="screen detail">
+  <div class="statusbar"><span>12:41</span><span class="sb">●●● ▮</span></div>
+  <header class="apphead sub"><button class="ibtn" aria-label="Geri"><svg viewBox="0 0 24 24" class="glyph"><path d="M15 5l-7 7 7 7"/></svg></button><span class="htitle">Uyku</span><button class="ibtn" aria-label="Düzenle"><svg viewBox="0 0 24 24" class="glyph"><path d="M4 20h4l10-10-4-4L4 16v4zM13 7l4 4"/></svg></button></header>
+  <section class="hero">
+    <div class="hlabel">Dün gece · 10 Eylül</div>
+    <div class="hval">7<small>sa</small> 45<small>dk</small></div>
+    <div class="hsub">23:40 yattım · 07:25 kalktım</div>
+  </section>
+  <div class="segmented"><span class="on">14 gün</span><span>30 gün</span><span>Yıl</span></div>
+  <section class="chart"><svg class="sleepchart" viewBox="0 0 328 176" role="img" aria-label="Son 14 gün uyku çubukları">
+<line class="grid" x1="36" x2="322" y1="8.0" y2="8.0"/>
+<text class="ylab" x="30" y="11.5" text-anchor="end">20:00</text>
+<line class="grid" x1="36" x2="322" y1="37.2" y2="37.2"/>
+<text class="ylab" x="30" y="40.7" text-anchor="end">00:00</text>
+<line class="grid" x1="36" x2="322" y1="66.4" y2="66.4"/>
+<text class="ylab" x="30" y="69.9" text-anchor="end">04:00</text>
+<line class="grid" x1="36" x2="322" y1="95.6" y2="95.6"/>
+<text class="ylab" x="30" y="99.1" text-anchor="end">08:00</text>
+<line class="grid" x1="36" x2="322" y1="124.8" y2="124.8"/>
+<text class="ylab" x="30" y="128.3" text-anchor="end">12:00</text>
+<line class="grid" x1="36" x2="322" y1="154.0" y2="154.0"/>
+<text class="ylab" x="30" y="157.5" text-anchor="end">16:00</text>
+<rect class="bar" x="40.2" y="33.5" width="12" height="56.6"/>
+<text class="xlab" x="46.2" y="170" text-anchor="middle">28</text>
+<rect class="bar" x="60.6" y="36.0" width="12" height="56.0"/>
+<text class="xlab" x="66.6" y="170" text-anchor="middle">29</text>
+<text class="gap" x="87.1" y="81.0" text-anchor="middle">—</text>
+<text class="xlab" x="87.1" y="170" text-anchor="middle">30</text>
+<rect class="bar" x="101.5" y="39.0" width="12" height="54.7"/>
+<text class="xlab" x="107.5" y="170" text-anchor="middle">31</text>
+<rect class="bar" x="121.9" y="34.8" width="12" height="53.5"/>
+<text class="xlab" x="127.9" y="170" text-anchor="middle">Eyl</text>
+<rect class="bar" x="142.4" y="31.7" width="12" height="56.0"/>
+<text class="xlab" x="148.4" y="170" text-anchor="middle">2</text>
+<rect class="bar" x="162.8" y="37.2" width="12" height="58.4"/>
+<text class="xlab" x="168.8" y="170" text-anchor="middle">3</text>
+<rect class="bar" x="183.2" y="36.6" width="12" height="56.6"/>
+<text class="xlab" x="189.2" y="170" text-anchor="middle">4</text>
+<rect class="bar" x="203.6" y="40.3" width="12" height="57.7"/>
+<text class="xlab" x="209.6" y="170" text-anchor="middle">5</text>
+<rect class="bar" x="224.1" y="40.9" width="12" height="59.6"/>
+<text class="xlab" x="230.1" y="170" text-anchor="middle">6</text>
+<rect class="bar" x="244.5" y="36.6" width="12" height="60.2"/>
+<text class="xlab" x="250.5" y="170" text-anchor="middle">7</text>
+<rect class="bar" x="264.9" y="30.5" width="12" height="57.2"/>
+<text class="xlab" x="270.9" y="170" text-anchor="middle">8</text>
+<rect class="bar" x="285.4" y="39.0" width="12" height="55.3"/>
+<text class="xlab" x="291.4" y="170" text-anchor="middle">9</text>
+<rect class="bar last" x="305.8" y="34.8" width="12" height="56.6"/>
+<text class="xlab" x="311.8" y="170" text-anchor="middle">10</text>
+</svg></section>
+  <section class="kpis">
+    <div><b>23:52</b><span>Ort. yatış</span></div>
+    <div><b>07:41</b><span>Ort. kalkış</span></div>
+    <div><b>9 sa 20 dk</b><span>En uzun</span></div>
+  </section>
+  <section class="slist"><div class="srow"><span class="sd">10 Eyl</span><span class="st">23:40 → 07:25</span><span class="sv">7 sa 45 dk</span></div><div class="srow"><span class="sd">9 Eyl</span><span class="st">00:15 → 07:50</span><span class="sv">7 sa 35 dk</span></div><div class="srow"><span class="sd">8 Eyl</span><span class="st">23:05 → 06:55</span><span class="sv">7 sa 50 dk</span></div><div class="srow"><span class="sd">7 Eyl</span><span class="st">23:55 → 08:10</span><span class="sv">8 sa 15 dk</span></div><div class="srow"><span class="sd">6 Eyl</span><span class="st">00:30 → 08:40</span><span class="sv">8 sa 10 dk</span></div></section>
+  <div class="actions"><button class="btn primary">Yattım</button><button class="btn ghost">Kalktım</button></div>
+</div></div>
+  </div>
+</section>
+  <footer class="outro">Ekranlar 360×780 dp ölçeğinde, gerçek telefon boyutuna yakın. Sayılar: son gece 7 sa 45 dk, 30 günlük ortalama 7 sa 52 dk, ort. yatış 23:52, ort. kalkış 07:41; şu an Kayseri, 10. gün. Bütün değerler uydurmadır.</footer>
+</div>

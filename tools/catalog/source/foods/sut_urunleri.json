@@ -1,0 +1,641 @@
+{
+  "category": "sut_urunleri",
+  "foods": [
+    {
+      "key": "sut_tam_yagli",
+      "name": "Süt (tam yağlı)",
+      "aliases": [
+        "süt",
+        "tam yağlı süt"
+      ],
+      "kcal": {
+        "fdc": 171265,
+        "desc": "Milk, whole, 3.25% milkfat, with added vitamin D"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "cay_bardagi",
+          "container": {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "FDC'nin tam yağlı (yüzde 3,25) süt kaydı."
+    },
+    {
+      "key": "sut_yarim_yagli",
+      "name": "Süt (yarım yağlı)",
+      "aliases": [
+        "yarım yağlı süt"
+      ],
+      "kcal": {
+        "fdc": 171267,
+        "desc": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 171267,
+            "desc": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 171267,
+            "desc": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "cay_bardagi",
+          "container": {
+            "fdc": 171267,
+            "desc": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "FDC'nin yüzde 2 yağlı süt kaydı; Türkiye'deki yarım yağlı süt yüzde 1,5 civarındadır."
+    },
+    {
+      "key": "sut_yagsiz",
+      "name": "Süt (yağsız)",
+      "aliases": [
+        "yağsız süt",
+        "light süt"
+      ],
+      "kcal": {
+        "fdc": 169868,
+        "desc": "Milk, fluid, nonfat, calcium fortified (fat free or skim)"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 169868,
+            "desc": "Milk, fluid, nonfat, calcium fortified (fat free or skim)",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 169868,
+            "desc": "Milk, fluid, nonfat, calcium fortified (fat free or skim)",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "cay_bardagi",
+          "container": {
+            "fdc": 169868,
+            "desc": "Milk, fluid, nonfat, calcium fortified (fat free or skim)",
+            "portion": "cup"
+          }
+        }
+      ]
+    },
+    {
+      "key": "yogurt_tam_yagli",
+      "name": "Yoğurt",
+      "aliases": [
+        "tam yağlı yoğurt",
+        "süt yoğurdu"
+      ],
+      "kcal": {
+        "fdc": 171284,
+        "desc": "Yogurt, plain, whole milk"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 171284,
+            "desc": "Yogurt, plain, whole milk",
+            "portion": "cup (8 fl oz)"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 171284,
+            "desc": "Yogurt, plain, whole milk",
+            "portion": "cup (8 fl oz)"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 171284,
+            "desc": "Yogurt, plain, whole milk",
+            "portion": "cup (8 fl oz)"
+          }
+        }
+      ],
+      "note": "FDC'nin sade, tam yağlı süt yoğurdu kaydı (kase ve kaşık yoğurdun cup ağırlığından)."
+    },
+    {
+      "key": "yogurt_yarim_yagli",
+      "name": "Yoğurt (yarım yağlı)",
+      "aliases": [
+        "az yağlı yoğurt",
+        "light yoğurt"
+      ],
+      "kcal": {
+        "fdc": 170886,
+        "desc": "Yogurt, plain, low fat"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 170886,
+            "desc": "Yogurt, plain, low fat",
+            "portion": "cup (8 fl oz)"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 170886,
+            "desc": "Yogurt, plain, low fat",
+            "portion": "cup (8 fl oz)"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 170886,
+            "desc": "Yogurt, plain, low fat",
+            "portion": "cup (8 fl oz)"
+          }
+        }
+      ],
+      "note": "FDC'nin sade, az yağlı yoğurt kaydı."
+    },
+    {
+      "key": "suzme_yogurt",
+      "name": "Süzme yoğurt",
+      "aliases": [
+        "Yunan yoğurdu"
+      ],
+      "kcal": {
+        "fdc": 2705422,
+        "desc": "Yogurt, Greek, whole milk, plain"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2705422,
+            "desc": "Yogurt, Greek, whole milk, plain",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2705422,
+            "desc": "Yogurt, Greek, whole milk, plain",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2705422,
+            "desc": "Yogurt, Greek, whole milk, plain",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "FDC'nin Yunan tipi, tam yağlı sade yoğurt kaydı (süzme yoğurda en yakın karşılık)."
+    },
+    {
+      "key": "ayran",
+      "name": "Ayran",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 171284,
+            "desc": "Yogurt, plain, whole milk",
+            "g": 100
+          },
+          {
+            "fdc": 174158,
+            "desc": "Water, bottled, generic",
+            "g": 100
+          }
+        ],
+        "basis": "tahmin: ayran, 1 ölçü yoğurda 1 ölçü su katılarak yapılır (tuz enerji katmaz); yüzde 30 civarı ticari ayranlarla uyumlu bir ev tarifi"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 167697,
+            "desc": "Milk, buttermilk, fluid, cultured, reduced fat",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 167697,
+            "desc": "Milk, buttermilk, fluid, cultured, reduced fat",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "cay_bardagi",
+          "container": {
+            "fdc": 167697,
+            "desc": "Milk, buttermilk, fluid, cultured, reduced fat",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Kap gramı, benzer sıvı kıvamlı ayran yerine FDC'nin ayran benzeri 'buttermilk' kaydının 1 cup ağırlığından (245 g)."
+    },
+    {
+      "key": "kefir",
+      "name": "Kefir",
+      "aliases": [],
+      "kcal": {
+        "fdc": 2705394,
+        "desc": "Kefir"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 2705394,
+            "desc": "Kefir",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2705394,
+            "desc": "Kefir",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "cay_bardagi",
+          "container": {
+            "fdc": 2705394,
+            "desc": "Kefir",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "FDC'nin süt kefiri kaydı."
+    },
+    {
+      "key": "krem_peynir",
+      "name": "Krem peynir",
+      "aliases": [
+        "labne",
+        "sürülebilir peynir"
+      ],
+      "kcal": {
+        "fdc": 173418,
+        "desc": "Cheese, cream"
+      },
+      "units": [
+        {
+          "unit": "yemek_kasigi",
+          "default": true,
+          "container": {
+            "fdc": 173418,
+            "desc": "Cheese, cream",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "tatli_kasigi",
+          "container": {
+            "fdc": 173418,
+            "desc": "Cheese, cream",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 173418,
+            "desc": "Cheese, cream",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Tam yağlı krem peynir (cream cheese). Labne için ayrı kayıt bulunamadı; krem peynire yakın ama daha az yağlıdır."
+    },
+    {
+      "key": "lor_peyniri",
+      "name": "Lor peyniri",
+      "aliases": [
+        "lor"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 171248,
+            "desc": "Cheese, ricotta, part skim milk",
+            "g": 100
+          }
+        ],
+        "basis": "tahmin: lor, peynir altı suyundan yapılan taze peynirdir; FDC'de lor yok, peynir altı suyu peyniri olan yarım yağlı ricotta kaydının enerjisi alındı"
+      },
+      "units": [
+        {
+          "unit": "yemek_kasigi",
+          "default": true,
+          "container": {
+            "fdc": 168114,
+            "desc": "Cheese, cottage, lowfat, 1% milkfat, no sodium added",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 168114,
+            "desc": "Cheese, cottage, lowfat, 1% milkfat, no sodium added",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 168114,
+            "desc": "Cheese, cottage, lowfat, 1% milkfat, no sodium added",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Kap gramı süzme peynir (cottage) kaydının 1 cup ağırlığından (ricotta kaydında 'cup' ölçüsü iki kez geçtiği için seçilemez)."
+    },
+    {
+      "key": "meyveli_yogurt",
+      "name": "Meyveli yoğurt",
+      "aliases": [
+        "aromalı yoğurt",
+        "tatlı yoğurt"
+      ],
+      "kcal": {
+        "fdc": 170889,
+        "desc": "Yogurt, fruit, low fat,9 g protein/8 oz"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 170889,
+            "desc": "Yogurt, fruit, low fat,9 g protein/8 oz",
+            "portion": "container (6 oz)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 170889,
+            "desc": "Yogurt, fruit, low fat,9 g protein/8 oz",
+            "portion": "cup (8 fl oz)"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 170889,
+            "desc": "Yogurt, fruit, low fat,9 g protein/8 oz",
+            "portion": "cup (8 fl oz)"
+          }
+        }
+      ],
+      "note": "FDC'nin az yağlı meyveli yoğurt kaydı; porsiyon 6 oz'luk (170 g) tek kullanımlık kaptır."
+    },
+    {
+      "key": "kakaolu_sut",
+      "name": "Kakaolu süt",
+      "aliases": [
+        "çikolatalı süt"
+      ],
+      "kcal": {
+        "fdc": 170879,
+        "desc": "Milk, chocolate, fluid, commercial, whole, with added vitamin A and vitamin D"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 170879,
+            "desc": "Milk, chocolate, fluid, commercial, whole, with added vitamin A and vitamin D",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 170879,
+            "desc": "Milk, chocolate, fluid, commercial, whole, with added vitamin A and vitamin D",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "cay_bardagi",
+          "container": {
+            "fdc": 170879,
+            "desc": "Milk, chocolate, fluid, commercial, whole, with added vitamin A and vitamin D",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "FDC'nin tam yağlı çikolatalı süt kaydı."
+    },
+    {
+      "key": "soya_sutu",
+      "name": "Soya sütü",
+      "aliases": [],
+      "kcal": {
+        "fdc": 2705405,
+        "desc": "Soy milk, unsweetened"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 2705405,
+            "desc": "Soy milk, unsweetened",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2705405,
+            "desc": "Soy milk, unsweetened",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "cay_bardagi",
+          "container": {
+            "fdc": 2705405,
+            "desc": "Soy milk, unsweetened",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Şekersiz soya sütü."
+    },
+    {
+      "key": "badem_sutu",
+      "name": "Badem sütü",
+      "aliases": [],
+      "kcal": {
+        "fdc": 174832,
+        "desc": "Beverages, almond milk, unsweetened, shelf stable"
+      },
+      "units": [
+        {
+          "unit": "su_bardagi",
+          "default": true,
+          "container": {
+            "fdc": 174832,
+            "desc": "Beverages, almond milk, unsweetened, shelf stable",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 174832,
+            "desc": "Beverages, almond milk, unsweetened, shelf stable",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "cay_bardagi",
+          "container": {
+            "fdc": 174832,
+            "desc": "Beverages, almond milk, unsweetened, shelf stable",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Şekersiz, raf ömürlü badem sütü."
+    },
+    {
+      "key": "krema_sivi",
+      "name": "Krema (sıvı)",
+      "aliases": [
+        "süt kreması",
+        "krema"
+      ],
+      "kcal": {
+        "fdc": 170859,
+        "desc": "Cream, fluid, heavy whipping"
+      },
+      "units": [
+        {
+          "unit": "yemek_kasigi",
+          "default": true,
+          "container": {
+            "fdc": 170859,
+            "desc": "Cream, fluid, heavy whipping",
+            "portion": "cup, fluid (yields 2 cups whipped)"
+          }
+        },
+        {
+          "unit": "tatli_kasigi",
+          "container": {
+            "fdc": 170859,
+            "desc": "Cream, fluid, heavy whipping",
+            "portion": "cup, fluid (yields 2 cups whipped)"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 170859,
+            "desc": "Cream, fluid, heavy whipping",
+            "portion": "cup, fluid (yields 2 cups whipped)"
+          }
+        }
+      ],
+      "note": "Sıvı (çırpılmamış) yağlı krema; enerji yoğundur."
+    },
+    {
+      "key": "eksi_krema",
+      "name": "Ekşi krema",
+      "aliases": [],
+      "kcal": {
+        "fdc": 171257,
+        "desc": "Cream, sour, cultured"
+      },
+      "units": [
+        {
+          "unit": "yemek_kasigi",
+          "default": true,
+          "container": {
+            "fdc": 171257,
+            "desc": "Cream, sour, cultured",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 171257,
+            "desc": "Cream, sour, cultured",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "tatli_kasigi",
+          "container": {
+            "fdc": 171257,
+            "desc": "Cream, sour, cultured",
+            "portion": "cup"
+          }
+        }
+      ]
+    }
+  ]
+}

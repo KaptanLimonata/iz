@@ -1,0 +1,1439 @@
+{
+  "category": "zeytinyaglilar",
+  "foods": [
+    {
+      "key": "taze_fasulye",
+      "name": "Taze fasulye (zeytinyağlı)",
+      "aliases": [
+        "zeytinyağlı taze fasulye"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169141,
+            "desc": "Beans, snap, green, cooked, boiled, drained, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 60
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 8
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 20
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 40
+          }
+        ],
+        "basis": "tahmin: ev usulü zeytinyağlı; 1/2 kg fasulye, 1 soğan, 1 domates, 1 tatlı kaşığı salça, 3 yemek kaşığı zeytinyağı bölünmüş; malzemeler (toplam 468 g): 300 g haşlanmış taze fasulye, 40 g soğan, 60 g domates, 8 g domates salçası, 20 g zeytinyağı, 40 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC ratatouille kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "ispanak_yemegi",
+      "name": "Ispanak yemeği",
+      "aliases": [
+        "zeytinyağlı ıspanak",
+        "ıspanak yemeği"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168463,
+            "desc": "Spinach, cooked, boiled, drained, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 60
+          },
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 40
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 8
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 20
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 30
+          }
+        ],
+        "basis": "tahmin: ev usulü; ıspanak, soğan, az pirinç, salça ve zeytinyağı; malzemeler (toplam 458 g): 300 g haşlanmış ıspanak, 60 g soğan, 40 g pişmiş pirinç, 8 g domates salçası, 20 g zeytinyağı, 30 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC ratatouille kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "enginar",
+      "name": "Zeytinyağlı enginar",
+      "aliases": [
+        "enginar"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168386,
+            "desc": "Artichokes, (globe or french), cooked, boiled, drained, without salt",
+            "g": 250
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 50
+          },
+          {
+            "fdc": 170394,
+            "desc": "Carrots, cooked, boiled, drained, without salt",
+            "g": 40
+          },
+          {
+            "fdc": 170420,
+            "desc": "Peas, green, cooked, boiled, drained, without salt",
+            "g": 30
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 30
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 25
+          },
+          {
+            "fdc": 167747,
+            "desc": "Lemon juice, raw",
+            "g": 10
+          },
+          {
+            "fdc": 172233,
+            "desc": "Dill weed, fresh",
+            "g": 3
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 80
+          }
+        ],
+        "basis": "tahmin: ev usulü zeytinyağlı; enginar tabanı, patates, havuç, bezelye, soğan, zeytinyağı, limon ve dereotu; malzemeler (toplam 518 g): 250 g haşlanmış enginar, 50 g haşlanmış patates, 40 g haşlanmış havuç, 30 g haşlanmış bezelye, 30 g soğan, 25 g zeytinyağı, 10 g limon suyu, 3 g dereotu, 80 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "enginar_adet",
+            "grams": 120,
+            "why": "1 zeytinyağlı enginar kalbi, sebze ve sosuyla yaklaşık 120 g"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC ratatouille kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "kereviz_yemegi",
+      "name": "Zeytinyağlı kereviz",
+      "aliases": [
+        "kereviz yemeği"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169987,
+            "desc": "Celeriac, cooked, boiled, drained, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 170394,
+            "desc": "Carrots, cooked, boiled, drained, without salt",
+            "g": 50
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 40
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 25
+          },
+          {
+            "fdc": 167747,
+            "desc": "Lemon juice, raw",
+            "g": 10
+          },
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 20
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 60
+          }
+        ],
+        "basis": "tahmin: ev usulü zeytinyağlı; kereviz, havuç, patates, pirinç, zeytinyağı ve limon; malzemeler (toplam 505 g): 300 g haşlanmış kereviz, 50 g haşlanmış havuç, 40 g haşlanmış patates, 25 g zeytinyağı, 10 g limon suyu, 20 g pişmiş pirinç, 60 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC ratatouille kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "pirasa_yemegi",
+      "name": "Zeytinyağlı pırasa",
+      "aliases": [
+        "pırasa yemeği"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168426,
+            "desc": "Leeks, (bulb and lower leaf-portion), cooked, boiled, drained, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 170394,
+            "desc": "Carrots, cooked, boiled, drained, without salt",
+            "g": 50
+          },
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 30
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 22
+          },
+          {
+            "fdc": 167747,
+            "desc": "Lemon juice, raw",
+            "g": 8
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 60
+          }
+        ],
+        "basis": "tahmin: ev usulü zeytinyağlı; pırasa, havuç, pirinç, zeytinyağı ve limon; malzemeler (toplam 470 g): 300 g haşlanmış pırasa, 50 g haşlanmış havuç, 30 g pişmiş pirinç, 22 g zeytinyağı, 8 g limon suyu, 60 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC ratatouille kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "imam_bayildi",
+      "name": "İmam bayıldı",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 2710048,
+            "desc": "Fried eggplant",
+            "g": 250
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 100
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 80
+          },
+          {
+            "fdc": 169230,
+            "desc": "Garlic, raw",
+            "g": 5
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 20
+          },
+          {
+            "fdc": 170416,
+            "desc": "Parsley, fresh",
+            "g": 5
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 30
+          }
+        ],
+        "basis": "tahmin: ev usulü; kızartılmış patlıcan, soğan, domates, sarımsak ve zeytinyağı ile doldurulup pişirilmiş; malzemeler (toplam 490 g): 250 g kızarmış patlıcan, 100 g soğan, 80 g domates, 5 g sarımsak, 20 g zeytinyağı, 5 g maydanoz, 30 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "imam_bayildi_adet",
+            "grams": 150,
+            "why": "1 doldurulmuş patlıcan yarısı yaklaşık 150 g"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC ratatouille kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek). Patlıcan olarak FDC'nin kızarmış patlıcan kaydı kullanıldı (yağı içinde)."
+    },
+    {
+      "key": "karniyarik",
+      "name": "Karnıyarık",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 2710048,
+            "desc": "Fried eggplant",
+            "g": 250
+          },
+          {
+            "fdc": 174033,
+            "desc": "Beef, ground, 85% lean meat / 15% fat, patty, cooked, pan-broiled",
+            "g": 100
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 60
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 60
+          },
+          {
+            "fdc": 170427,
+            "desc": "Peppers, sweet, green, raw",
+            "g": 30
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 10
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 5
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 50
+          }
+        ],
+        "basis": "tahmin: ev usulü; kızartılmış patlıcan, kıymalı soğanlı domatesli iç harç ve biber; malzemeler (toplam 565 g): 250 g kızarmış patlıcan, 100 g pişmiş dana kıyma, 60 g soğan, 60 g domates, 30 g yeşil biber, 10 g domates salçası, 5 g ayçiçek yağı, 50 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "karniyarik_adet",
+            "grams": 200,
+            "why": "1 karnıyarık (bir patlıcan, iç harcıyla) yaklaşık 200 g"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC patatesli dana yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek). Patlıcan olarak FDC'nin kızarmış patlıcan kaydı kullanıldı (yağı içinde)."
+    },
+    {
+      "key": "musakka",
+      "name": "Musakka",
+      "aliases": [
+        "patlıcanlı musakka"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 2710048,
+            "desc": "Fried eggplant",
+            "g": 250
+          },
+          {
+            "fdc": 174033,
+            "desc": "Beef, ground, 85% lean meat / 15% fat, patty, cooked, pan-broiled",
+            "g": 100
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 100
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 10
+          },
+          {
+            "fdc": 170427,
+            "desc": "Peppers, sweet, green, raw",
+            "g": 20
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 40
+          }
+        ],
+        "basis": "tahmin: ev usulü; kızartılmış patlıcan, kıymalı domatesli sos (Türk usulü, beşamelsiz); malzemeler (toplam 570 g): 250 g kızarmış patlıcan, 100 g pişmiş dana kıyma, 50 g soğan, 100 g domates, 10 g domates salçası, 20 g yeşil biber, 40 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2706503,
+            "desc": "Beef stew with potatoes, Puerto Rican style",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC patatesli dana yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek). CIQUAL'daki hazır musakka beşamel soslu olduğu için kullanılmadı."
+    },
+    {
+      "key": "turlu",
+      "name": "Türlü",
+      "aliases": [
+        "sebze türlüsü",
+        "türlü yemeği"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169229,
+            "desc": "Eggplant, cooked, boiled, drained, without salt",
+            "g": 100
+          },
+          {
+            "fdc": 169292,
+            "desc": "Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt",
+            "g": 100
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 80
+          },
+          {
+            "fdc": 169141,
+            "desc": "Beans, snap, green, cooked, boiled, drained, without salt",
+            "g": 60
+          },
+          {
+            "fdc": 170427,
+            "desc": "Peppers, sweet, green, raw",
+            "g": 40
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 80
+          },
+          {
+            "fdc": 170394,
+            "desc": "Carrots, cooked, boiled, drained, without salt",
+            "g": 40
+          },
+          {
+            "fdc": 169261,
+            "desc": "Okra, cooked, boiled, drained, without salt",
+            "g": 40
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 25
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 8
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 100
+          }
+        ],
+        "basis": "tahmin: ev usulü zeytinyağlı; patlıcan, kabak, patates, fasulye, biber, domates, havuç, bamya ve soğan; malzemeler (toplam 713 g): 100 g pişmiş patlıcan, 100 g haşlanmış kabak, 80 g haşlanmış patates, 60 g haşlanmış taze fasulye, 40 g yeşil biber, 80 g domates, 40 g haşlanmış havuç, 40 g haşlanmış bamya, 40 g soğan, 25 g zeytinyağı, 8 g domates salçası, 100 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC ratatouille kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "bamya_yemegi",
+      "name": "Bamya yemeği",
+      "aliases": [
+        "zeytinyağlı bamya",
+        "bamya"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169261,
+            "desc": "Okra, cooked, boiled, drained, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 80
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 20
+          },
+          {
+            "fdc": 167747,
+            "desc": "Lemon juice, raw",
+            "g": 10
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 40
+          }
+        ],
+        "basis": "tahmin: ev usulü zeytinyağlı; bamya, domates, soğan, zeytinyağı ve limon; malzemeler (toplam 490 g): 300 g haşlanmış bamya, 80 g domates, 40 g soğan, 20 g zeytinyağı, 10 g limon suyu, 40 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC ratatouille kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "biber_dolmasi",
+      "name": "Zeytinyağlı biber dolması",
+      "aliases": [
+        "biber dolması",
+        "zeytinyağlı dolma"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170427,
+            "desc": "Peppers, sweet, green, raw",
+            "g": 150
+          },
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 130
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 30
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 25
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 5
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 30
+          }
+        ],
+        "basis": "tahmin: ev usulü zeytinyağlı; yeşil biber, pirinç, soğan, domates ve zeytinyağlı iç harç; malzemeler (toplam 420 g): 150 g yeşil biber, 130 g pişmiş pirinç, 50 g soğan, 30 g domates, 25 g zeytinyağı, 5 g domates salçası, 30 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2709073,
+            "desc": "Stuffed pepper, with rice and meat",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "biber_dolmasi_adet",
+            "grams": 90,
+            "why": "1 orta boy dolma biber yaklaşık 90 g"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2709073,
+            "desc": "Stuffed pepper, with rice and meat",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC etli pirinçli dolma biber kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "etli_biber_dolmasi",
+      "name": "Etli biber dolması",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170427,
+            "desc": "Peppers, sweet, green, raw",
+            "g": 150
+          },
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 90
+          },
+          {
+            "fdc": 174033,
+            "desc": "Beef, ground, 85% lean meat / 15% fat, patty, cooked, pan-broiled",
+            "g": 70
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 30
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 8
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 10
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 40
+          }
+        ],
+        "basis": "tahmin: ev usulü; yeşil biber, pirinç, kıyma, soğan, domates, salça ve yağlı iç harç; malzemeler (toplam 438 g): 150 g yeşil biber, 90 g pişmiş pirinç, 70 g pişmiş dana kıyma, 40 g soğan, 30 g domates, 8 g domates salçası, 10 g ayçiçek yağı, 40 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2709073,
+            "desc": "Stuffed pepper, with rice and meat",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "etli_biber_dolmasi_adet",
+            "grams": 110,
+            "why": "1 orta boy etli dolma biber yaklaşık 110 g"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2709073,
+            "desc": "Stuffed pepper, with rice and meat",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC etli pirinçli dolma biber kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "yaprak_sarma",
+      "name": "Zeytinyağlı yaprak sarma",
+      "aliases": [
+        "yaprak sarması",
+        "asma yaprağı sarması",
+        "sarma"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169393,
+            "desc": "Grape leaves, canned",
+            "g": 80
+          },
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 170
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 80
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 35
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 5
+          },
+          {
+            "fdc": 167747,
+            "desc": "Lemon juice, raw",
+            "g": 10
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 30
+          }
+        ],
+        "basis": "tahmin: ev usulü zeytinyağlı; asma yaprağı, pirinç, soğan, zeytinyağı, salça ve limon; malzemeler (toplam 410 g): 80 g salamura asma yaprağı, 170 g pişmiş pirinç, 80 g soğan, 35 g zeytinyağı, 5 g domates salçası, 10 g limon suyu, 30 g su"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 2706621,
+            "desc": "Stuffed grape leaves with beef and rice",
+            "portion": "1 roll"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2706621,
+            "desc": "Stuffed grape leaves with beef and rice",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2706621,
+            "desc": "Stuffed grape leaves with beef and rice",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC yaprak sarma kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek). Adet gramı FDC'nin 'Stuffed grape leaves with beef and rice' kaydındaki 1 roll ölçüsünden (21 g, ince Türk sarması)."
+    },
+    {
+      "key": "lahana_sarmasi",
+      "name": "Etli lahana sarması",
+      "aliases": [
+        "lahana sarması"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169976,
+            "desc": "Cabbage, cooked, boiled, drained, without salt",
+            "g": 150
+          },
+          {
+            "fdc": 174033,
+            "desc": "Beef, ground, 85% lean meat / 15% fat, patty, cooked, pan-broiled",
+            "g": 80
+          },
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 70
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 30
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 10
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 8
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 150
+          }
+        ],
+        "basis": "tahmin: ev usulü; haşlanmış lahana yaprağı, kıymalı pirinçli iç harç, salça ve tereyağı; malzemeler (toplam 498 g): 150 g haşlanmış lahana, 80 g pişmiş dana kıyma, 70 g pişmiş pirinç, 30 g soğan, 10 g domates salçası, 8 g tereyağı, 150 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706620,
+            "desc": "Stuffed cabbage rolls with beef and rice",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "lahana_sarmasi_adet",
+            "grams": 55,
+            "why": "1 orta boy lahana sarması yaklaşık 55 g (ABD kaydındaki 103 g'lık sarma Türk sarmasından büyük)"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2706620,
+            "desc": "Stuffed cabbage rolls with beef and rice",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC etli lahana sarması kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "domates_dolmasi",
+      "name": "Domates dolması",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 200
+          },
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 80
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 30
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 15
+          },
+          {
+            "fdc": 170416,
+            "desc": "Parsley, fresh",
+            "g": 3
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 5
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 30
+          }
+        ],
+        "basis": "tahmin: ev usulü zeytinyağlı; domates, pirinç, soğan, zeytinyağı ve maydanoz; malzemeler (toplam 363 g): 200 g domates, 80 g pişmiş pirinç, 30 g soğan, 15 g zeytinyağı, 3 g maydanoz, 5 g domates salçası, 30 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2709073,
+            "desc": "Stuffed pepper, with rice and meat",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "domates_dolmasi_adet",
+            "grams": 120,
+            "why": "1 orta boy domates dolması yaklaşık 120 g"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2709073,
+            "desc": "Stuffed pepper, with rice and meat",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC etli pirinçli dolma biber kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "kabak_dolmasi",
+      "name": "Kabak dolması",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169292,
+            "desc": "Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt",
+            "g": 200
+          },
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 70
+          },
+          {
+            "fdc": 174033,
+            "desc": "Beef, ground, 85% lean meat / 15% fat, patty, cooked, pan-broiled",
+            "g": 50
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 30
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 8
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 8
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 60
+          }
+        ],
+        "basis": "tahmin: ev usulü; kabak, pirinç, az kıyma, soğan, salça ve zeytinyağı; malzemeler (toplam 426 g): 200 g haşlanmış kabak, 70 g pişmiş pirinç, 50 g pişmiş dana kıyma, 30 g soğan, 8 g domates salçası, 8 g zeytinyağı, 60 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2709073,
+            "desc": "Stuffed pepper, with rice and meat",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "kabak_dolmasi_adet",
+            "grams": 75,
+            "why": "1 küçük kabak dolması yaklaşık 75 g"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2709073,
+            "desc": "Stuffed pepper, with rice and meat",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC etli pirinçli dolma biber kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "bezelye_yemegi",
+      "name": "Zeytinyağlı bezelye",
+      "aliases": [
+        "bezelye yemeği"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170420,
+            "desc": "Peas, green, cooked, boiled, drained, without salt",
+            "g": 250
+          },
+          {
+            "fdc": 170394,
+            "desc": "Carrots, cooked, boiled, drained, without salt",
+            "g": 50
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 50
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 20
+          },
+          {
+            "fdc": 172233,
+            "desc": "Dill weed, fresh",
+            "g": 3
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 60
+          }
+        ],
+        "basis": "tahmin: ev usulü zeytinyağlı; bezelye, havuç, patates, soğan, zeytinyağı ve dereotu; malzemeler (toplam 473 g): 250 g haşlanmış bezelye, 50 g haşlanmış havuç, 50 g haşlanmış patates, 40 g soğan, 20 g zeytinyağı, 3 g dereotu, 60 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC ratatouille kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "karnabahar_yemegi",
+      "name": "Karnabahar yemeği",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170397,
+            "desc": "Cauliflower, cooked, boiled, drained, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 60
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 30
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 6
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 20
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 60
+          }
+        ],
+        "basis": "tahmin: ev usulü; karnabahar, domates, soğan, salça ve zeytinyağı; malzemeler (toplam 476 g): 300 g haşlanmış karnabahar, 60 g domates, 30 g soğan, 6 g domates salçası, 20 g zeytinyağı, 60 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC ratatouille kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "patates_yemegi",
+      "name": "Patates yemeği",
+      "aliases": [
+        "domatesli patates yemeği"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 50
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 8
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 14
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 100
+          }
+        ],
+        "basis": "tahmin: ev usulü; patates, soğan, domates, salça ve ayçiçek yağı; malzemeler (toplam 512 g): 300 g haşlanmış patates, 40 g soğan, 50 g domates, 8 g domates salçası, 14 g ayçiçek yağı, 100 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 2710028,
+            "desc": "Ratatouille",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC ratatouille kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    }
+  ]
+}

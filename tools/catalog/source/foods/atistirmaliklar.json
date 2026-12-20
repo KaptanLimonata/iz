@@ -1,0 +1,429 @@
+{
+  "category": "atistirmaliklar",
+  "foods": [
+    {
+      "key": "cips",
+      "name": "Cips",
+      "aliases": [
+        "patates cipsi"
+      ],
+      "kcal": {
+        "fdc": 169677,
+        "desc": "Snacks, potato chips, plain, salted"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "cips_1oz_porsiyon",
+            "grams": 28,
+            "why": "FDC'nin 'oz' ölçüsü bu kayıtta iki kez geçtiği için etiketle seçilemez; ABD'nin 1 oz'luk (28 g) tek porsiyonu alındı. Türkiye'de küçük boy paket yaklaşık 40-50 g'dır."
+          }
+        }
+      ],
+      "note": "Sade tuzlu patates cipsi."
+    },
+    {
+      "key": "misir_cipsi",
+      "name": "Mısır cipsi",
+      "aliases": [
+        "tortilla cipsi"
+      ],
+      "kcal": {
+        "fdc": 167558,
+        "desc": "Snacks, tortilla chips, plain, white corn, salted"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 167558,
+            "desc": "Snacks, tortilla chips, plain, white corn, salted",
+            "portion": "oz"
+          }
+        }
+      ],
+      "note": "Beyaz mısırdan sade tuzlu tortilla cipsi; porsiyon 1 oz (28,35 g)."
+    },
+    {
+      "key": "tuzlu_kraker",
+      "name": "Kraker",
+      "aliases": [
+        "tuzlu kraker"
+      ],
+      "kcal": {
+        "fdc": 172746,
+        "desc": "Crackers, saltines (includes oyster, soda, soup)"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 172746,
+            "desc": "Crackers, saltines (includes oyster, soda, soup)",
+            "portion": "cracker, rectangle"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "portion": {
+            "fdc": 172746,
+            "desc": "Crackers, saltines (includes oyster, soda, soup)",
+            "portion": "oz"
+          }
+        }
+      ],
+      "note": "Tuzlu sade kraker (saltine tipi). Adet küçük dikdörtgen kraker (6 g); porsiyon 1 oz."
+    },
+    {
+      "key": "biskuvi",
+      "name": "Bisküvi",
+      "aliases": [
+        "petibör",
+        "sade bisküvi"
+      ],
+      "kcal": {
+        "fdc": 168014,
+        "desc": "Cookies, animal crackers (includes arrowroot, tea biscuits)"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 168014,
+            "desc": "Cookies, animal crackers (includes arrowroot, tea biscuits)",
+            "portion": "Arrowroot biscuit (include Arrowroot cookie)"
+          }
+        }
+      ],
+      "note": "Arrowroot (petibör türü) bisküvi; adet 4,9 g, Türk bisküvisi biraz daha iri olabilir."
+    },
+    {
+      "key": "kremali_biskuvi",
+      "name": "Kremalı bisküvi",
+      "aliases": [
+        "çikolatalı sandviç bisküvi"
+      ],
+      "kcal": {
+        "fdc": 172718,
+        "desc": "Cookies, chocolate sandwich, with creme filling, regular"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 172718,
+            "desc": "Cookies, chocolate sandwich, with creme filling, regular",
+            "portion": "cookie"
+          }
+        }
+      ],
+      "note": "Kremalı çikolatalı sandviç bisküvi; adet FDC'nin 3 bisküvi = 36 g ölçüsünün üçte biri (12 g)."
+    },
+    {
+      "key": "kremali_gofret",
+      "name": "Kremalı gofret",
+      "aliases": [
+        "gofret"
+      ],
+      "kcal": {
+        "fdc": 172736,
+        "desc": "Cookies, sugar wafers with creme filling, regular"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 172736,
+            "desc": "Cookies, sugar wafers with creme filling, regular",
+            "portion": "cookie"
+          }
+        }
+      ],
+      "note": "Kremalı şeker gofreti; adet FDC'nin tek küçük gofret ölçüsü (10 g), büyük paket gofret bundan ağırdır."
+    },
+    {
+      "key": "cikolatali_gofret",
+      "name": "Çikolatalı gofret",
+      "aliases": [
+        "Kit Kat",
+        "çikolatalı gofret bar"
+      ],
+      "kcal": {
+        "fdc": 167992,
+        "desc": "Candies, KIT KAT Wafer Bar"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 167992,
+            "desc": "Candies, KIT KAT Wafer Bar",
+            "portion": "bar (1.5 oz)"
+          }
+        }
+      ],
+      "note": "Çikolata kaplı gofret bar (4 parmaklı, 42 g)."
+    },
+    {
+      "key": "cikolatali_bar",
+      "name": "Çikolatalı bar",
+      "aliases": [
+        "Snickers",
+        "karamelli fıstıklı bar"
+      ],
+      "kcal": {
+        "fdc": 169589,
+        "desc": "Candies, MARS SNACKFOOD US, SNICKERS Bar"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 169589,
+            "desc": "Candies, MARS SNACKFOOD US, SNICKERS Bar",
+            "portion": "bar (2 oz)"
+          }
+        }
+      ],
+      "note": "Karamel ve fıstıklı çikolata kaplı bar (Snickers; ürün dünyada benzerdir), adet 57 g."
+    },
+    {
+      "key": "granola_bar",
+      "name": "Granola bar",
+      "aliases": [
+        "tahıl bar"
+      ],
+      "kcal": {
+        "fdc": 167542,
+        "desc": "Snacks, granola bars, hard, plain"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 167542,
+            "desc": "Snacks, granola bars, hard, plain",
+            "portion": "bar (1 oz)"
+          }
+        }
+      ],
+      "note": "Sert, sade granola bar (28 g)."
+    },
+    {
+      "key": "patlamis_misir",
+      "name": "Patlamış mısır",
+      "aliases": [
+        "mısır patlağı",
+        "sinema patlamış mısır"
+      ],
+      "kcal": {
+        "fdc": 170247,
+        "desc": "Snacks, popcorn, oil-popped, white popcorn, salt added"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 170247,
+            "desc": "Snacks, popcorn, oil-popped, white popcorn, salt added",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 170247,
+            "desc": "Snacks, popcorn, oil-popped, white popcorn, salt added",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Yağda patlatılmış tuzlu patlamış mısır; kap gramı çok hafiftir (1 cup 11 g)."
+    },
+    {
+      "key": "patlamis_misir_yagsiz",
+      "name": "Patlamış mısır (yağsız)",
+      "aliases": [
+        "havada patlamış mısır"
+      ],
+      "kcal": {
+        "fdc": 167959,
+        "desc": "Snacks, popcorn, air-popped"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 167959,
+            "desc": "Snacks, popcorn, air-popped",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 167959,
+            "desc": "Snacks, popcorn, air-popped",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Havada (yağsız) patlatılmış sade mısır."
+    },
+    {
+      "key": "cubuk_kraker",
+      "name": "Çubuk kraker",
+      "aliases": [
+        "gevrek",
+        "pretzel"
+      ],
+      "kcal": {
+        "fdc": 167555,
+        "desc": "Snacks, pretzels, hard, plain, salted"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 167555,
+            "desc": "Snacks, pretzels, hard, plain, salted",
+            "portion": "twists"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "portion": {
+            "fdc": 167555,
+            "desc": "Snacks, pretzels, hard, plain, salted",
+            "portion": "oz"
+          }
+        }
+      ],
+      "note": "Tuzlu sert pretzel; adet FDC'nin 10 burgu = 60 g ölçüsünün onda biri."
+    },
+    {
+      "key": "pirinc_patlagi",
+      "name": "Pirinç patlağı",
+      "aliases": [
+        "pirinç galetası"
+      ],
+      "kcal": {
+        "fdc": 167557,
+        "desc": "Snacks, rice cakes, brown rice, sesame seed"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 167557,
+            "desc": "Snacks, rice cakes, brown rice, sesame seed",
+            "portion": "cake"
+          }
+        }
+      ],
+      "note": "Susamlı esmer pirinç patlağı (9 g)."
+    },
+    {
+      "key": "jelibon",
+      "name": "Jelibon",
+      "aliases": [
+        "sakız şeker",
+        "jöle şeker"
+      ],
+      "kcal": {
+        "fdc": 2710359,
+        "desc": "Candy, gummy"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 2710359,
+            "desc": "Candy, gummy",
+            "portion": "1 snack size/pouch/regular size"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 2710359,
+            "desc": "Candy, gummy",
+            "portion": "1 piece"
+          }
+        }
+      ],
+      "note": "Jelatinli şeker; porsiyon bir poşet (60 g), adet tek tanedir (2 g)."
+    },
+    {
+      "key": "sert_seker",
+      "name": "Sert şeker",
+      "aliases": [
+        "bonbon",
+        "şeker"
+      ],
+      "kcal": {
+        "fdc": 167990,
+        "desc": "Candies, hard"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 167990,
+            "desc": "Candies, hard",
+            "portion": "piece"
+          }
+        }
+      ],
+      "note": "Sert şekerleme; adet tek şekerdir (6 g)."
+    },
+    {
+      "key": "kuruyemis_karisimi",
+      "name": "Kuruyemiş ve kuru meyve karışımı",
+      "aliases": [
+        "trail mix",
+        "karışık atıştırmalık"
+      ],
+      "kcal": {
+        "fdc": 167561,
+        "desc": "Snacks, trail mix, regular"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_karisim",
+            "grams": 30,
+            "why": "Bir avuç karışım yaklaşık 30 g (FDC'nin 1 oz ölçüsüne yakın); adlandırılmış tahmin."
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 167561,
+            "desc": "Snacks, trail mix, regular",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Kuruyemiş, kuru meyve ve çekirdek karışımı (FDC 'trail mix')."
+    }
+  ]
+}

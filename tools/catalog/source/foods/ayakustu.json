@@ -1,0 +1,888 @@
+{
+  "category": "ayakustu",
+  "foods": [
+    {
+      "key": "durum_doner",
+      "name": "Dürüm döner",
+      "aliases": [
+        "et döner dürüm",
+        "döner dürüm",
+        "lavaş döner"
+      ],
+      "kcal": {
+        "ciqual": 25428,
+        "desc": "Sandwich, pita bread, kebab and raw vegetables"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "doner_wrap",
+            "grams": 250,
+            "why": "bir dürüm döner yaklaşık 250 g (lavaş, et ve salata); adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "CIQUAL'in pide ekmeği içinde kebap (döner) ve çiğ sebze sandviçi kaydı; dürümün karşılığı olarak en yakın hazır kayıt."
+    },
+    {
+      "key": "ekmek_arasi_doner",
+      "name": "Ekmek arası döner",
+      "aliases": [
+        "döner sandviç",
+        "döner ekmek",
+        "yarım ekmek döner"
+      ],
+      "kcal": {
+        "ciqual": 25429,
+        "desc": "Sandwich, baguette, kebab and raw vegetables"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "doner_sandwich",
+            "grams": 230,
+            "why": "bir ekmek arası döner (yarım somun) yaklaşık 230 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "CIQUAL'in baget içinde kebap (döner) ve çiğ sebze sandviçi kaydı."
+    },
+    {
+      "key": "tavuk_doner_durum",
+      "name": "Tavuk döner dürüm",
+      "aliases": [
+        "tavuk dürüm",
+        "tavuk döner"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 174915,
+            "desc": "Bread, pita, white, enriched",
+            "g": 80
+          },
+          {
+            "fdc": 173625,
+            "desc": "Chicken, broilers or fryers, thigh, meat and skin, cooked, roasted",
+            "g": 110
+          },
+          {
+            "fdc": 169249,
+            "desc": "Lettuce, green leaf, raw",
+            "g": 20
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 40
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 15
+          },
+          {
+            "fdc": 171284,
+            "desc": "Yogurt, plain, whole milk",
+            "g": 20
+          }
+        ],
+        "basis": "tahmin: tavuk döner dürüm; 80 g lavaş (beyaz pide ekmeği kaydı), 110 g derili fırın tavuk but eti, 20 g marul, 40 g domates, 15 g soğan ve 20 g yoğurt sos"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "chicken_doner_wrap",
+            "grams": 285,
+            "why": "bir tavuk döner dürüm yaklaşık 285 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Dönerin FDC karşılığı yok; fırında pişmiş derili but eti kullanıldı. Lavaş yerine FDC beyaz pide ekmeği."
+    },
+    {
+      "key": "hamburger",
+      "name": "Hamburger",
+      "aliases": [
+        "burger",
+        "köfte burger",
+        "hamburger (tek köfteli)"
+      ],
+      "kcal": {
+        "fdc": 2706934,
+        "desc": "Hamburger, on white bun, 1 large patty"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 2706934,
+            "desc": "Hamburger, on white bun, 1 large patty",
+            "portion": "1 hamburger"
+          }
+        }
+      ],
+      "note": "FNDDS 'beyaz ekmekte, büyük köfteli hamburger' kaydı (marka içermez)."
+    },
+    {
+      "key": "cheeseburger",
+      "name": "Cheeseburger",
+      "aliases": [
+        "peynirli hamburger",
+        "çizburger"
+      ],
+      "kcal": {
+        "fdc": 2706903,
+        "desc": "Cheeseburger, on white bun, 1 large patty"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 2706903,
+            "desc": "Cheeseburger, on white bun, 1 large patty",
+            "portion": "1 cheeseburger"
+          }
+        }
+      ],
+      "note": "FNDDS 'beyaz ekmekte, büyük köfteli cheeseburger' kaydı."
+    },
+    {
+      "key": "islak_hamburger",
+      "name": "Islak hamburger",
+      "aliases": [
+        "ıslak burger",
+        "Taksim ıslak hamburger"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172796,
+            "desc": "Rolls, hamburger or hotdog, plain",
+            "g": 50
+          },
+          {
+            "fdc": 171798,
+            "desc": "Beef, ground, 80% lean meat / 20% fat, patty, cooked, pan-broiled",
+            "g": 45
+          },
+          {
+            "fdc": 170050,
+            "desc": "Tomatoes, red, ripe, cooked",
+            "g": 35
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 5
+          }
+        ],
+        "basis": "tahmin: ıslak hamburger; 50 g küçük burger ekmeği, 45 g pişmiş kıyma köfte, ekmeği ıslatan 35 g domates ve sarımsaklı sos (domates kaydı) ve 5 g tereyağı"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "wet_burger",
+            "grams": 135,
+            "why": "bir ıslak hamburger yaklaşık 135 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Sosun içeriği yazıldığı kadar basitleştirildi (domates, sarımsak, yağ)."
+    },
+    {
+      "key": "pizza_peynirli",
+      "name": "Pizza (peynirli, margarita)",
+      "aliases": [
+        "pizza",
+        "margarita pizza",
+        "peynirli pizza"
+      ],
+      "kcal": {
+        "fdc": 2708616,
+        "desc": "Pizza, cheese, from restaurant or fast food, medium crust"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "portion": {
+            "fdc": 2708616,
+            "desc": "Pizza, cheese, from restaurant or fast food, medium crust",
+            "portion": "1 piece, medium pizza"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "portion": {
+            "fdc": 2708616,
+            "desc": "Pizza, cheese, from restaurant or fast food, medium crust",
+            "portion": "1 personal size pizza (5-7\" diameter)"
+          }
+        }
+      ],
+      "note": "FNDDS restoran ya da fast food peynirli pizza (orta kalınlık). Dilim 1/8 orta boy pizza; porsiyon kişilik pizza (175 g)."
+    },
+    {
+      "key": "pizza_sucuklu",
+      "name": "Pizza (sucuklu)",
+      "aliases": [
+        "sucuklu pizza",
+        "karışık pizza",
+        "salamlı pizza"
+      ],
+      "kcal": {
+        "fdc": 2708638,
+        "desc": "Pizza with pepperoni, from restaurant or fast food, NS as to type of crust"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "portion": {
+            "fdc": 2708638,
+            "desc": "Pizza with pepperoni, from restaurant or fast food, NS as to type of crust",
+            "portion": "1 piece, medium pizza"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "portion": {
+            "fdc": 2708638,
+            "desc": "Pizza with pepperoni, from restaurant or fast food, NS as to type of crust",
+            "portion": "1 personal size pizza (5-7\" diameter)"
+          }
+        }
+      ],
+      "note": "Sucuğun FDC karşılığı yok; en yakın sıcak baharatlı sucuk benzeri olarak pepperoni'li pizza kaydı kullanıldı."
+    },
+    {
+      "key": "kasarli_tost",
+      "name": "Kaşarlı tost",
+      "aliases": [
+        "tost",
+        "peynirli tost"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 174924,
+            "desc": "Bread, white, commercially prepared (includes soft bread crumbs)",
+            "g": 60
+          },
+          {
+            "ciqual": 12736,
+            "desc": "Gouda cheese, from cow's milk",
+            "g": 50
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 5
+          }
+        ],
+        "basis": "tahmin: tost makinesinde kaşarlı tost; 60 g beyaz ekmek (2 dilim), 50 g kaşar (Gouda kaydı, CIQUAL 12736) ve 5 g tereyağı"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "cheese_toast",
+            "grams": 115,
+            "why": "bir kaşarlı tost yaklaşık 115 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Kaşar, katalogun her yerinde CIQUAL 12736 (Gouda, inek sütü) ile hesaplanır: iki kaynakta kaşar kaydı yok, Gouda olgunlaştırılmış yarı sert inek peyniri olarak en yakın karşılıktır."
+    },
+    {
+      "key": "karisik_tost",
+      "name": "Karışık tost",
+      "aliases": [
+        "jambonlu tost",
+        "kaşarlı jambonlu tost"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 174924,
+            "desc": "Bread, white, commercially prepared (includes soft bread crumbs)",
+            "g": 60
+          },
+          {
+            "fdc": 173864,
+            "desc": "Ham, sliced, regular (approximately 11% fat)",
+            "g": 25
+          },
+          {
+            "ciqual": 12736,
+            "desc": "Gouda cheese, from cow's milk",
+            "g": 35
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 5
+          }
+        ],
+        "basis": "tahmin: tost makinesinde karışık tost; 60 g beyaz ekmek (2 dilim), 25 g jambon, 35 g kaşar (Gouda kaydı, CIQUAL 12736) ve 5 g tereyağı"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "mixed_toast",
+            "grams": 125,
+            "why": "bir karışık tost yaklaşık 125 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Salam/sucuk yerine genel dilimli jambon kullanıldı. Kaşar, katalogun her yerinde CIQUAL 12736 (Gouda, inek sütü) ile hesaplanır: iki kaynakta kaşar kaydı yok, Gouda olgunlaştırılmış yarı sert inek peyniri olarak en yakın karşılıktır."
+    },
+    {
+      "key": "kumpir",
+      "name": "Kumpir",
+      "aliases": [
+        "kumpir (karışık)",
+        "fırında patates kumpir"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170093,
+            "desc": "Potatoes, baked, flesh and skin, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 15
+          },
+          {
+            "ciqual": 12736,
+            "desc": "Gouda cheese, from cow's milk",
+            "g": 40
+          },
+          {
+            "fdc": 2706167,
+            "desc": "Hot dog, beef",
+            "g": 30
+          },
+          {
+            "fdc": 168556,
+            "desc": "Catsup",
+            "g": 10
+          },
+          {
+            "fdc": 171009,
+            "desc": "Salad dressing, mayonnaise, regular",
+            "g": 10
+          }
+        ],
+        "basis": "tahmin: karışık kumpir; 300 g fırında patates (kabuklu), 15 g tereyağı, 40 g kaşar (Gouda kaydı, CIQUAL 12736), 30 g sosis, 10 g ketçap ve 10 g mayonez"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "kumpir_whole",
+            "grams": 400,
+            "why": "bir kumpir (orta boy patates ve malzemeler) yaklaşık 400 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Garnitür çeşidi (mısır, turşu, zeytin) kişiden kişiye değişir; yalnız temel malzemeler sayıldı. Kaşar, katalogun her yerinde CIQUAL 12736 (Gouda, inek sütü) ile hesaplanır: iki kaynakta kaşar kaydı yok, Gouda olgunlaştırılmış yarı sert inek peyniri olarak en yakın karşılıktır."
+    },
+    {
+      "key": "patates_kizartmasi",
+      "name": "Patates kızartması",
+      "aliases": [
+        "patates",
+        "cips patates",
+        "kızartma patates",
+        "french fries"
+      ],
+      "kcal": {
+        "fdc": 2709461,
+        "desc": "Potato, french fries, fast food"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 2709461,
+            "desc": "Potato, french fries, fast food",
+            "portion": "1 medium fast food order"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 2709461,
+            "desc": "Potato, french fries, fast food",
+            "portion": "1 straight cut"
+          }
+        }
+      ],
+      "note": "FNDDS fast food patates kızartması (marka içermeyen genel kayıt). Porsiyon orta boy sipariş (145 g)."
+    },
+    {
+      "key": "cig_kofte",
+      "name": "Çiğ köfte",
+      "aliases": [
+        "çiğ köfte (etsiz)",
+        "vegan çiğ köfte"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170287,
+            "desc": "Bulgur, cooked",
+            "g": 100
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 15
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 20
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 10
+          },
+          {
+            "fdc": 2709796,
+            "desc": "Parsley, raw",
+            "g": 5
+          }
+        ],
+        "basis": "tahmin: etsiz çiğ köfte; 100 g ıslatılmış ince bulgur (pişmiş bulgur kaydı), 15 g domates salçası, 20 g soğan, 10 g ayçiçek yağı ve 5 g maydanoz (biber salçası ve baharat yok sayıldı)"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "raw_kofte_serving",
+            "grams": 150,
+            "why": "bir porsiyon çiğ köfte (yaklaşık 6 köfte) yaklaşık 150 g; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "raw_kofte_piece",
+            "grams": 25,
+            "why": "bir çiğ köfte parçası yaklaşık 25 g; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 170287,
+            "desc": "Bulgur, cooked",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Etli değil, bugün satılan etsiz çiğ köfte. Kap gramı için pişmiş bulgurun 'cup' ölçüsü kullanıldı."
+    },
+    {
+      "key": "cig_kofte_durum",
+      "name": "Çiğ köfte dürüm",
+      "aliases": [
+        "çiğ köfte lavaş",
+        "çiğ köfte dürümü"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 174915,
+            "desc": "Bread, pita, white, enriched",
+            "g": 80
+          },
+          {
+            "fdc": 170287,
+            "desc": "Bulgur, cooked",
+            "g": 70
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 10
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 12
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 7
+          },
+          {
+            "fdc": 169249,
+            "desc": "Lettuce, green leaf, raw",
+            "g": 20
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 20
+          }
+        ],
+        "basis": "tahmin: marul ve domatesli çiğ köfte dürüm; 80 g lavaş (beyaz pide ekmeği kaydı), 70 g bulgur, 10 g salça, 12 g soğan, 7 g yağ, 20 g marul ve 20 g domates"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "raw_kofte_wrap",
+            "grams": 220,
+            "why": "bir çiğ köfte dürüm yaklaşık 220 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir."
+    },
+    {
+      "key": "sosisli_sandvic",
+      "name": "Sosisli sandviç",
+      "aliases": [
+        "hot dog",
+        "sosisli",
+        "sosisli ekmek"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172796,
+            "desc": "Rolls, hamburger or hotdog, plain",
+            "g": 80
+          },
+          {
+            "fdc": 2706167,
+            "desc": "Hot dog, beef",
+            "g": 100
+          },
+          {
+            "fdc": 168556,
+            "desc": "Catsup",
+            "g": 10
+          },
+          {
+            "fdc": 171009,
+            "desc": "Salad dressing, mayonnaise, regular",
+            "g": 8
+          },
+          {
+            "fdc": 168558,
+            "desc": "Pickles, cucumber, dill or kosher dill",
+            "g": 20
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 20
+          }
+        ],
+        "basis": "tahmin: bayi usulü sosisli sandviç; 80 g sosis ekmeği, 100 g sosis (2 adet, sığır sosis kaydı), 10 g ketçap, 8 g mayonez, 20 g turşu ve 20 g domates"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "hot_dog_sandwich",
+            "grams": 240,
+            "why": "bir sosisli sandviç yaklaşık 240 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Sosis FNDDS 'Hot dog, beef' kaydı."
+    },
+    {
+      "key": "balik_ekmek",
+      "name": "Balık ekmek",
+      "aliases": [
+        "balık sandviç",
+        "ızgara balık ekmek"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 174924,
+            "desc": "Bread, white, commercially prepared (includes soft bread crumbs)",
+            "g": 100
+          },
+          {
+            "fdc": 175120,
+            "desc": "Fish, mackerel, Atlantic, cooked, dry heat",
+            "g": 90
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 20
+          },
+          {
+            "fdc": 169249,
+            "desc": "Lettuce, green leaf, raw",
+            "g": 15
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 20
+          }
+        ],
+        "basis": "tahmin: Eminönü usulü ızgara uskumru balık ekmek; 100 g beyaz ekmek (yarım somun), 90 g ızgara uskumru, 20 g soğan, 15 g marul ve 20 g domates"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "fish_sandwich",
+            "grams": 245,
+            "why": "bir balık ekmek yaklaşık 245 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Balık Atlantik uskumrusu (Scomber scombrus) pişmiş kaydı; yağ eklenmemiş kayıt."
+    },
+    {
+      "key": "tantuni",
+      "name": "Tantuni",
+      "aliases": [
+        "Mersin tantunisi",
+        "tantuni dürüm",
+        "et tantuni"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 174915,
+            "desc": "Bread, pita, white, enriched",
+            "g": 70
+          },
+          {
+            "fdc": 168649,
+            "desc": "Beef, round, top round steak, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, grilled",
+            "g": 80
+          },
+          {
+            "fdc": 170050,
+            "desc": "Tomatoes, red, ripe, cooked",
+            "g": 40
+          },
+          {
+            "fdc": 170428,
+            "desc": "Peppers, sweet, green, cooked, boiled, drained, without salt",
+            "g": 25
+          },
+          {
+            "fdc": 170001,
+            "desc": "Onions, cooked, boiled, drained, without salt",
+            "g": 15
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 10
+          }
+        ],
+        "basis": "tahmin: dürüm tantuni; 70 g lavaş (beyaz pide ekmeği kaydı), 80 g ızgara dana but eti, 40 g domates, 25 g biber, 15 g soğan ve 10 g yağ"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "tantuni_wrap",
+            "grams": 240,
+            "why": "bir tantuni dürüm yaklaşık 240 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Dana eti FDC 'top round' pişmiş kaydı."
+    },
+    {
+      "key": "kofte_ekmek",
+      "name": "Köfte ekmek",
+      "aliases": [
+        "ızgara köfte ekmek",
+        "köfte sandviç"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 174924,
+            "desc": "Bread, white, commercially prepared (includes soft bread crumbs)",
+            "g": 100
+          },
+          {
+            "fdc": 171798,
+            "desc": "Beef, ground, 80% lean meat / 20% fat, patty, cooked, pan-broiled",
+            "g": 90
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 25
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 20
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 4
+          }
+        ],
+        "basis": "tahmin: ızgara köfte ekmek; 100 g beyaz ekmek (yarım somun), 90 g pişmiş sığır köftesi, 25 g domates, 20 g soğan ve 4 g yağ"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "kofte_sandwich",
+            "grams": 240,
+            "why": "bir köfte ekmek yaklaşık 240 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Köfte FDC pişmiş %80 yağsız sığır kıyması kaydı."
+    },
+    {
+      "key": "haslanmis_misir",
+      "name": "Haşlanmış mısır (koçan)",
+      "aliases": [
+        "mısır",
+        "haşlama mısır",
+        "közde mısır",
+        "sokak mısırı"
+      ],
+      "kcal": {
+        "fdc": 168539,
+        "desc": "Corn, sweet, white, cooked, boiled, drained, without salt"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 168539,
+            "desc": "Corn, sweet, white, cooked, boiled, drained, without salt",
+            "portion": "ear, medium (6-3/4\" to 7-1/2\" long)"
+          }
+        }
+      ],
+      "note": "Haşlanmış tatlı mısır. Adet, FDC'nin orta boy koçan ölçüsü (yenen kısım). Türkiye'deki sokak mısırı (dane mısır) için en yakın kayıt."
+    },
+    {
+      "key": "kestane_komur",
+      "name": "Közde kestane",
+      "aliases": [
+        "kestane kebap",
+        "kavrulmuş kestane"
+      ],
+      "kcal": {
+        "fdc": 170190,
+        "desc": "Nuts, chestnuts, european, roasted"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "roasted_chestnut_serving",
+            "grams": 100,
+            "why": "bir kese közde kestane (yaklaşık 10 adet, kabuksuz) yaklaşık 100 g; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 170190,
+            "desc": "Nuts, chestnuts, european, roasted",
+            "portion": "kernels"
+          }
+        }
+      ],
+      "note": "Avrupa kestanesi, kavrulmuş (kabuksuz). Adet gramı FDC'nin 10 kestane = 84 g ölçüsünden."
+    },
+    {
+      "key": "pilav_ustu_tavuk",
+      "name": "Pilav üstü tavuk",
+      "aliases": [
+        "tavuklu pilav",
+        "pilav üstü tavuk döner"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 200
+          },
+          {
+            "fdc": 171478,
+            "desc": "Chicken, broilers or fryers, breast, meat only, cooked, stewed",
+            "g": 90
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 8
+          }
+        ],
+        "basis": "tahmin: pilav üstü haşlama tavuk; 200 g pirinç pilavı, 90 g didiklenmiş haşlanmış tavuk göğsü ve 8 g tereyağı"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "estimate": {
+            "name": "chicken_over_rice_serving",
+            "grams": 300,
+            "why": "bir porsiyon pilav üstü tavuk yaklaşık 300 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Tabak gramı için pişmiş pirincin 'cup' ölçüsü kullanıldı; tavuk dahil porsiyon için ayrıca tahmin birimi var."
+    }
+  ]
+}

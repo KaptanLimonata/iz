@@ -1,0 +1,1085 @@
+{
+  "category": "baklagiller",
+  "foods": [
+    {
+      "key": "kuru_fasulye",
+      "name": "Kuru fasulye (etli)",
+      "aliases": [
+        "etli kuru fasulye",
+        "kuru fasulye"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 175203,
+            "desc": "Beans, white, mature seeds, cooked, boiled, without salt",
+            "g": 330
+          },
+          {
+            "fdc": 169444,
+            "desc": "Beef, chuck, under blade pot roast, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, braised",
+            "g": 60
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 15
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 8
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 8
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 130
+          }
+        ],
+        "basis": "tahmin: ev usulü; haşlanmış kuru fasulye, kuşbaşı dana eti, soğan, salça, tereyağı ve ayçiçek yağı, sulu pişirilmiş; malzemeler (toplam 601 g): 330 g haşlanmış kuru fasulye, 60 g haşlanmış veya kavrulmuş dana kuşbaşı, 50 g soğan, 15 g domates salçası, 8 g tereyağı, 8 g ayçiçek yağı, 130 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC kuzu yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek). Sulu yemek olduğu için kap gramı fasulye kabının değil yahni kabının cup ölçüsünden."
+    },
+    {
+      "key": "kuru_fasulye_etsiz",
+      "name": "Kuru fasulye (etsiz)",
+      "aliases": [
+        "etsiz kuru fasulye"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 175203,
+            "desc": "Beans, white, mature seeds, cooked, boiled, without salt",
+            "g": 350
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 15
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 15
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 150
+          }
+        ],
+        "basis": "tahmin: ev usulü; haşlanmış kuru fasulye, soğan, salça ve ayçiçek yağı, sulu pişirilmiş; malzemeler (toplam 580 g): 350 g haşlanmış kuru fasulye, 50 g soğan, 15 g domates salçası, 15 g ayçiçek yağı, 150 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC kuzu yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "nohut_yemegi_etli",
+      "name": "Nohut yemeği (etli)",
+      "aliases": [
+        "etli nohut"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 173757,
+            "desc": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 169444,
+            "desc": "Beef, chuck, under blade pot roast, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, braised",
+            "g": 60
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 12
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 8
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 8
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 150
+          }
+        ],
+        "basis": "tahmin: ev usulü; haşlanmış nohut, kuşbaşı dana eti, soğan, salça ve yağ, sulu pişirilmiş; malzemeler (toplam 588 g): 300 g haşlanmış nohut, 60 g haşlanmış veya kavrulmuş dana kuşbaşı, 50 g soğan, 12 g domates salçası, 8 g tereyağı, 8 g ayçiçek yağı, 150 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC kuzu yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "nohut_yemegi",
+      "name": "Nohut yemeği (etsiz)",
+      "aliases": [
+        "etsiz nohut",
+        "nohut yemeği"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 173757,
+            "desc": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+            "g": 320
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 12
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 15
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 150
+          }
+        ],
+        "basis": "tahmin: ev usulü; haşlanmış nohut, soğan, salça ve ayçiçek yağı, sulu pişirilmiş; malzemeler (toplam 547 g): 320 g haşlanmış nohut, 50 g soğan, 12 g domates salçası, 15 g ayçiçek yağı, 150 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC kuzu yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "barbunya_pilaki",
+      "name": "Barbunya pilaki",
+      "aliases": [
+        "zeytinyağlı barbunya",
+        "pilaki"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 173736,
+            "desc": "Beans, cranberry (roman), mature seeds, cooked, boiled, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170394,
+            "desc": "Carrots, cooked, boiled, drained, without salt",
+            "g": 40
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 30
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 50
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 8
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 25
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 80
+          }
+        ],
+        "basis": "tahmin: ev usulü zeytinyağlı; barbunya, soğan, havuç, patates, domates, salça ve zeytinyağı, soğuk yenir; malzemeler (toplam 583 g): 300 g haşlanmış barbunya, 50 g soğan, 40 g haşlanmış havuç, 30 g haşlanmış patates, 50 g domates, 8 g domates salçası, 25 g zeytinyağı, 80 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC kuzu yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "etli_barbunya",
+      "name": "Etli barbunya",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 173736,
+            "desc": "Beans, cranberry (roman), mature seeds, cooked, boiled, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 169444,
+            "desc": "Beef, chuck, under blade pot roast, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, braised",
+            "g": 60
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 50
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 10
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 12
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 100
+          }
+        ],
+        "basis": "tahmin: ev usulü; barbunya, kuşbaşı dana eti, soğan, domates, salça ve yağ; malzemeler (toplam 582 g): 300 g haşlanmış barbunya, 60 g haşlanmış veya kavrulmuş dana kuşbaşı, 50 g soğan, 50 g domates, 10 g domates salçası, 12 g ayçiçek yağı, 100 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC kuzu yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "fasulye_pilaki",
+      "name": "Fasulye pilaki",
+      "aliases": [
+        "zeytinyağlı kuru fasulye"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 175203,
+            "desc": "Beans, white, mature seeds, cooked, boiled, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 170394,
+            "desc": "Carrots, cooked, boiled, drained, without salt",
+            "g": 50
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 40
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 8
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 25
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 80
+          }
+        ],
+        "basis": "tahmin: ev usulü zeytinyağlı; kuru fasulye, havuç, patates, soğan, salça ve zeytinyağı; malzemeler (toplam 543 g): 300 g haşlanmış kuru fasulye, 50 g haşlanmış havuç, 40 g haşlanmış patates, 40 g soğan, 8 g domates salçası, 25 g zeytinyağı, 80 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC kuzu yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "yesil_mercimek_yemegi",
+      "name": "Yeşil mercimek yemeği",
+      "aliases": [
+        "mercimek yemeği"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172421,
+            "desc": "Lentils, mature seeds, cooked, boiled, without salt",
+            "g": 330
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 60
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 12
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 15
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 150
+          }
+        ],
+        "basis": "tahmin: ev usulü; yeşil mercimek, soğan, salça ve ayçiçek yağı, sulu pişirilmiş; malzemeler (toplam 567 g): 330 g haşlanmış mercimek, 60 g soğan, 12 g domates salçası, 15 g ayçiçek yağı, 150 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC kuzu yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "kiymali_mercimek",
+      "name": "Kıymalı mercimek yemeği",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172421,
+            "desc": "Lentils, mature seeds, cooked, boiled, without salt",
+            "g": 280
+          },
+          {
+            "fdc": 174033,
+            "desc": "Beef, ground, 85% lean meat / 15% fat, patty, cooked, pan-broiled",
+            "g": 70
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 10
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 12
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 120
+          }
+        ],
+        "basis": "tahmin: ev usulü; mercimek, kıyma, soğan, salça ve yağ; malzemeler (toplam 542 g): 280 g haşlanmış mercimek, 70 g pişmiş dana kıyma, 50 g soğan, 10 g domates salçası, 12 g ayçiçek yağı, 120 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC kuzu yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "borulce_yemegi",
+      "name": "Börülce yemeği",
+      "aliases": [
+        "zeytinyağlı börülce"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 173759,
+            "desc": "Cowpeas, common (blackeyes, crowder, southern), mature seeds, cooked, boiled, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 50
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 5
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 20
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 80
+          }
+        ],
+        "basis": "tahmin: ev usulü zeytinyağlı; börülce, soğan, domates, salça ve zeytinyağı; malzemeler (toplam 495 g): 300 g haşlanmış börülce, 40 g soğan, 50 g domates, 5 g domates salçası, 20 g zeytinyağı, 80 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC kuzu yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "bakla_yemegi",
+      "name": "Kuru bakla yemeği",
+      "aliases": [
+        "zeytinyağlı kuru bakla"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 173753,
+            "desc": "Broadbeans (fava beans), mature seeds, cooked, boiled, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 20
+          },
+          {
+            "fdc": 172233,
+            "desc": "Dill weed, fresh",
+            "g": 3
+          },
+          {
+            "fdc": 167747,
+            "desc": "Lemon juice, raw",
+            "g": 8
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 80
+          }
+        ],
+        "basis": "tahmin: ev usulü zeytinyağlı; kuru bakla, soğan, zeytinyağı, dereotu ve limon; malzemeler (toplam 451 g): 300 g haşlanmış kuru bakla, 40 g soğan, 20 g zeytinyağı, 3 g dereotu, 8 g limon suyu, 80 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC kuzu yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "ispanakli_nohut",
+      "name": "Ispanaklı nohut",
+      "aliases": [
+        "nohutlu ıspanak"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 173757,
+            "desc": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+            "g": 250
+          },
+          {
+            "fdc": 168463,
+            "desc": "Spinach, cooked, boiled, drained, without salt",
+            "g": 150
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 10
+          },
+          {
+            "fdc": 171413,
+            "desc": "Oil, olive, salad or cooking",
+            "g": 20
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 100
+          }
+        ],
+        "basis": "tahmin: ev usulü; nohut, ıspanak, soğan, salça ve zeytinyağı; malzemeler (toplam 580 g): 250 g haşlanmış nohut, 150 g haşlanmış ıspanak, 50 g soğan, 10 g domates salçası, 20 g zeytinyağı, 100 g su"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2706660,
+            "desc": "Stew, lamb",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC kuzu yahni kaydının 1 cup ölçüsü kullanıldı (benzer yoğunlukta pişmiş yemek)."
+    },
+    {
+      "key": "haslanmis_nohut",
+      "name": "Haşlanmış nohut",
+      "aliases": [
+        "nohut"
+      ],
+      "kcal": {
+        "fdc": 173757,
+        "desc": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 173757,
+            "desc": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 173757,
+            "desc": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 173757,
+            "desc": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Sade haşlanmış nohut. Doğrudan FDC kaydı (tuzsuz haşlanmış). Kap gramları için kaydın kendi cup ölçüsü."
+    },
+    {
+      "key": "haslanmis_kuru_fasulye",
+      "name": "Haşlanmış kuru fasulye",
+      "aliases": [
+        "haşlanmış fasulye"
+      ],
+      "kcal": {
+        "fdc": 175203,
+        "desc": "Beans, white, mature seeds, cooked, boiled, without salt"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 175203,
+            "desc": "Beans, white, mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 175203,
+            "desc": "Beans, white, mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 175203,
+            "desc": "Beans, white, mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Sade haşlanmış kuru fasulye (sos ve et yok). Doğrudan FDC kaydı (tuzsuz haşlanmış). Kap gramları için kaydın kendi cup ölçüsü."
+    },
+    {
+      "key": "haslanmis_mercimek",
+      "name": "Haşlanmış mercimek",
+      "aliases": [],
+      "kcal": {
+        "fdc": 172421,
+        "desc": "Lentils, mature seeds, cooked, boiled, without salt"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 172421,
+            "desc": "Lentils, mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 172421,
+            "desc": "Lentils, mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 172421,
+            "desc": "Lentils, mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Sade haşlanmış mercimek. Doğrudan FDC kaydı (tuzsuz haşlanmış). Kap gramları için kaydın kendi cup ölçüsü."
+    },
+    {
+      "key": "haslanmis_barbunya",
+      "name": "Haşlanmış barbunya",
+      "aliases": [],
+      "kcal": {
+        "fdc": 173736,
+        "desc": "Beans, cranberry (roman), mature seeds, cooked, boiled, without salt"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 173736,
+            "desc": "Beans, cranberry (roman), mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 173736,
+            "desc": "Beans, cranberry (roman), mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 173736,
+            "desc": "Beans, cranberry (roman), mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Sade haşlanmış barbunya. Doğrudan FDC kaydı (tuzsuz haşlanmış). Kap gramları için kaydın kendi cup ölçüsü."
+    },
+    {
+      "key": "haslanmis_borulce",
+      "name": "Haşlanmış börülce",
+      "aliases": [],
+      "kcal": {
+        "fdc": 173759,
+        "desc": "Cowpeas, common (blackeyes, crowder, southern), mature seeds, cooked, boiled, without salt"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 173759,
+            "desc": "Cowpeas, common (blackeyes, crowder, southern), mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 173759,
+            "desc": "Cowpeas, common (blackeyes, crowder, southern), mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 173759,
+            "desc": "Cowpeas, common (blackeyes, crowder, southern), mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Sade haşlanmış börülce. Doğrudan FDC kaydı (tuzsuz haşlanmış). Kap gramları için kaydın kendi cup ölçüsü."
+    },
+    {
+      "key": "haslanmis_bakla",
+      "name": "Haşlanmış kuru bakla",
+      "aliases": [],
+      "kcal": {
+        "fdc": 173753,
+        "desc": "Broadbeans (fava beans), mature seeds, cooked, boiled, without salt"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 173753,
+            "desc": "Broadbeans (fava beans), mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 173753,
+            "desc": "Broadbeans (fava beans), mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 173753,
+            "desc": "Broadbeans (fava beans), mature seeds, cooked, boiled, without salt",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Sade haşlanmış kuru bakla. Doğrudan FDC kaydı (tuzsuz haşlanmış). Kap gramları için kaydın kendi cup ölçüsü."
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "category": "ekmek",
+  "foods": [
+    {
+      "key": "beyaz_ekmek",
+      "name": "Beyaz ekmek",
+      "aliases": [
+        "ekmek",
+        "somun ekmek",
+        "halk ekmeği",
+        "francala"
+      ],
+      "kcal": {
+        "fdc": 174924,
+        "desc": "Bread, white, commercially prepared (includes soft bread crumbs)"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "estimate": {
+            "name": "beyaz_ekmek_dilim",
+            "grams": 29,
+            "why": "FDC 174924 kaydının dilim ağırlığı 29 g; kayıtta iki dilim satırı olduğu için etiketle seçilemedi, değer elle yazıldı"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "somun_ekmek",
+            "grams": 250,
+            "why": "Türkiye'de tam bir somun (halk ekmeği) 250 g; yarım ve çeyrek ekmek için miktar 0,5 ve 0,25 girilir"
+          }
+        }
+      ],
+      "note": "Beyaz buğday ekmeği (266 kcal). Dilim gramı FDC beyaz ekmek dilimi (29 g)."
+    },
+    {
+      "key": "tost_ekmegi",
+      "name": "Tost ekmeği",
+      "aliases": [
+        "dilimli ekmek",
+        "sandviç ekmeği",
+        "tost"
+      ],
+      "kcal": {
+        "fdc": 167532,
+        "desc": "Bread, white wheat"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "portion": {
+            "fdc": 167532,
+            "desc": "Bread, white wheat",
+            "portion": "slice"
+          }
+        }
+      ],
+      "note": "Paketli dilimli beyaz ekmek (238 kcal, dilim 28 g); kızartılmamış hâl."
+    },
+    {
+      "key": "tam_bugday_ekmegi",
+      "name": "Tam buğday ekmeği",
+      "aliases": [
+        "kepekli ekmek",
+        "tam tahıllı ekmek",
+        "kepek ekmeği"
+      ],
+      "kcal": {
+        "fdc": 172688,
+        "desc": "Bread, whole-wheat, commercially prepared"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "portion": {
+            "fdc": 172688,
+            "desc": "Bread, whole-wheat, commercially prepared",
+            "portion": "slice"
+          }
+        }
+      ]
+    },
+    {
+      "key": "cavdar_ekmegi",
+      "name": "Çavdar ekmeği",
+      "aliases": [
+        "çavdarlı ekmek",
+        "siyah ekmek"
+      ],
+      "kcal": {
+        "fdc": 172684,
+        "desc": "Bread, rye"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "portion": {
+            "fdc": 172684,
+            "desc": "Bread, rye",
+            "portion": "slice, regular"
+          }
+        }
+      ]
+    },
+    {
+      "key": "koy_ekmegi",
+      "name": "Köy ekmeği",
+      "aliases": [
+        "ekşi mayalı ekmek",
+        "somun",
+        "taş fırın ekmeği"
+      ],
+      "kcal": {
+        "ciqual": 7100,
+        "desc": "French bread, country-style"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "estimate": {
+            "name": "koy_ekmegi_dilim",
+            "grams": 40,
+            "why": "tahmin: köy ekmeğinin yaklaşık 1,5 cm kalınlığındaki orta dilimi"
+          }
+        }
+      ],
+      "note": "CIQUAL'ın köy tipi ekmeği (253 kcal); daha yoğun, kalın kabuklu ve ekşi mayalı ekmeklere yaklaşık bir karşılık."
+    },
+    {
+      "key": "baget",
+      "name": "Baget",
+      "aliases": [
+        "baget ekmek",
+        "baget ekmeği"
+      ],
+      "kcal": {
+        "ciqual": 7001,
+        "desc": "Bread, French bread, baguette"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "estimate": {
+            "name": "baget_dilim",
+            "grams": 25,
+            "why": "tahmin: yaklaşık 2 cm kalınlığında baget dilimi"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "baget_tam",
+            "grams": 250,
+            "why": "tahmin: standart fırın bagetinin ağırlığı yaklaşık 250 g"
+          }
+        }
+      ]
+    },
+    {
+      "key": "simit",
+      "name": "Simit",
+      "aliases": [
+        "susamlı simit",
+        "gevrek",
+        "Ankara simidi"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 100
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 40
+          },
+          {
+            "fdc": 170150,
+            "desc": "Seeds, sesame seeds, whole, dried",
+            "g": 10
+          },
+          {
+            "fdc": 168820,
+            "desc": "Molasses",
+            "g": 4
+          }
+        ],
+        "basis": "tahmin: 100 g undan yaklaşık 154 g hamur; üzerine 10 g susam ve pekmezli su (4 g pekmez); pişmiş simitin nem payı için 40 g su sayıldı"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "simit_adet",
+            "grams": 110,
+            "why": "tahmin: fırın simidinin ağırlığı yaklaşık 100-130 g; ortası 110 g alındı"
+          }
+        }
+      ],
+      "note": "Tarif suyu pişme sonrası kalan nemi temsil eder; birim gramı pişmiş simitin ağırlığıdır."
+    },
+    {
+      "key": "bazlama",
+      "name": "Bazlama",
+      "aliases": [
+        "köy bazlaması"
+      ],
+      "kcal": {
+        "fdc": 174915,
+        "desc": "Bread, pita, white, enriched"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "bazlama_adet",
+            "grams": 120,
+            "why": "tahmin: orta boy bazlama (yaklaşık 15 cm çap, 1 cm kalınlık) yaklaşık 120 g"
+          }
+        }
+      ],
+      "note": "Bazlama yağsız, mayalı, kalın bir saç ekmeğidir; iki kaynakta karşılığı yok, beyaz pide ekmeği (275 kcal) hamur ve nem bakımından en yakın kayıttır."
+    },
+    {
+      "key": "lavas",
+      "name": "Lavaş",
+      "aliases": [
+        "lavaş ekmeği",
+        "dürüm lavaşı"
+      ],
+      "kcal": {
+        "fdc": 2707616,
+        "desc": "Bread, pita"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "lavas_adet",
+            "grams": 50,
+            "why": "tahmin: dürüm ve sarma için kullanılan market lavaşının tek yaprağı yaklaşık 50 g"
+          }
+        }
+      ],
+      "note": "Lavaşın iki kaynakta birebir kaydı yok; ince, mayasız veya az mayalı yassı ekmek olarak FNDDS pide kaydı (275 kcal) en yakın karşılıktır."
+    },
+    {
+      "key": "yufka_ekmegi",
+      "name": "Yufka",
+      "aliases": [
+        "yufka ekmeği",
+        "sac yufkası",
+        "böreklik yufka",
+        "dürüm yufkası"
+      ],
+      "kcal": {
+        "ciqual": 23445,
+        "desc": "Phyllo or filo dough, raw"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "yufka_adet",
+            "grams": 90,
+            "why": "tahmin: market yufkasının tek yaprağı yaklaşık 90 g (paketler genelde 3-5 yaprak)"
+          }
+        }
+      ],
+      "note": "CIQUAL'ın hazır yufka hamuru kaydı (289 kcal) kullanıldı; Türk yufkası aynı hamur türüdür (un, su, tuz). Yaprak ağırlığı markaya göre değişir."
+    },
+    {
+      "key": "pide_ekmegi",
+      "name": "Pide ekmeği",
+      "aliases": [
+        "ramazan pidesi",
+        "pide",
+        "çörek otlu pide"
+      ],
+      "kcal": {
+        "fdc": 174915,
+        "desc": "Bread, pita, white, enriched"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "estimate": {
+            "name": "pide_dilim",
+            "grams": 40,
+            "why": "tahmin: bir ekmek pidesinin sekizde biri yaklaşık 40 g"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "pide_adet",
+            "grams": 300,
+            "why": "tahmin: Ramazan pidesi boyundaki ekmek pidesi yaklaşık 300 g"
+          }
+        }
+      ],
+      "note": "Ekmek pidesi için en yakın kayıt beyaz pide ekmeğidir (275 kcal)."
+    },
+    {
+      "key": "galeta",
+      "name": "Galeta",
+      "aliases": [
+        "galeta bisküvi",
+        "tost galetası",
+        "kuru ekmek"
+      ],
+      "kcal": {
+        "ciqual": 7300,
+        "desc": "Rusk"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 174981,
+            "desc": "Crackers, rusk toast",
+            "portion": "rusk"
+          }
+        }
+      ],
+      "note": "Galeta kızartılıp kurutulmuş ekmek dilimi olduğundan CIQUAL'ın peksimet kaydı (394 kcal) kullanıldı; adet gramı FDC rusk dilimi (10 g)."
+    },
+    {
+      "key": "kruvasan",
+      "name": "Kruvasan",
+      "aliases": [
+        "tereyağlı kruvasan",
+        "croissant"
+      ],
+      "kcal": {
+        "fdc": 174987,
+        "desc": "Croissants, butter"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 174987,
+            "desc": "Croissants, butter",
+            "portion": "croissant, medium"
+          }
+        }
+      ]
+    },
+    {
+      "key": "misir_ekmegi",
+      "name": "Mısır ekmeği",
+      "aliases": [
+        "mısır unlu ekmek",
+        "karadeniz mısır ekmeği"
+      ],
+      "kcal": {
+        "fdc": 174910,
+        "desc": "Bread, cornbread, prepared from recipe, made with low fat (2%) milk"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "portion": {
+            "fdc": 174910,
+            "desc": "Bread, cornbread, prepared from recipe, made with low fat (2%) milk",
+            "portion": "piece"
+          }
+        }
+      ],
+      "note": "FDC'nin evde yapılan mısır ekmeği kaydı (266 kcal); Karadeniz usulü sade mısır ekmeğinden biraz daha zengin olabilir (süt ve yumurta içerir)."
+    },
+    {
+      "key": "grissini",
+      "name": "Grissini",
+      "aliases": [
+        "ekmek çubuğu"
+      ],
+      "kcal": {
+        "fdc": 2707690,
+        "desc": "Breadsticks, hard, NFS"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 2707690,
+            "desc": "Breadsticks, hard, NFS",
+            "portion": "1 medium stick"
+          }
+        }
+      ]
+    },
+    {
+      "key": "bagel",
+      "name": "Bagel",
+      "aliases": [
+        "bagel ekmek"
+      ],
+      "kcal": {
+        "fdc": 167533,
+        "desc": "Bagels, wheat"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 167533,
+            "desc": "Bagels, wheat",
+            "portion": "bagel"
+          }
+        }
+      ]
+    }
+  ]
+}

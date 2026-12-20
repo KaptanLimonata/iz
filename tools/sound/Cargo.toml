@@ -1,0 +1,10 @@
+[package]
+name = "iz-sound"
+version = "0.1.0"
+edition = "2021"
+description = "Generates the UI sound sets of the Iz design directions (design/iz2) from code; std only."
+
+[dependencies]
+
+[profile.release]
+opt-level = 3

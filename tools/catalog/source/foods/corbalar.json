@@ -1,0 +1,1311 @@
+{
+  "category": "corbalar",
+  "foods": [
+    {
+      "key": "mercimek_corbasi",
+      "name": "Mercimek çorbası",
+      "aliases": [
+        "kırmızı mercimek çorbası",
+        "süzme mercimek çorbası"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172421,
+            "desc": "Lentils, mature seeds, cooked, boiled, without salt",
+            "g": 230
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 60
+          },
+          {
+            "fdc": 170394,
+            "desc": "Carrots, cooked, boiled, drained, without salt",
+            "g": 50
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 15
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 10
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 10
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 650
+          }
+        ],
+        "basis": "tahmin: ev usulü; 1 su bardağı mercimek, 1 soğan, 1 havuç, tereyağı ve ayçiçek yağı, 1 tatlı kaşığı salça, püre yapılıp 6 su bardağı suyla kaynatılmış; malzemeler (toplam 1025 g): 230 g haşlanmış mercimek, 60 g soğan, 50 g haşlanmış havuç, 15 g tereyağı, 10 g ayçiçek yağı, 10 g domates salçası, 650 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC mercimek çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer). Pişmiş mercimek olarak yeşil/kahverengi mercimek kaydı kullanıldı (kırmızı mercimeğin pişmiş kaydı yok, kalorisi çok yakın)."
+    },
+    {
+      "key": "ezogelin_corbasi",
+      "name": "Ezogelin çorbası",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172421,
+            "desc": "Lentils, mature seeds, cooked, boiled, without salt",
+            "g": 150
+          },
+          {
+            "fdc": 170287,
+            "desc": "Bulgur, cooked",
+            "g": 90
+          },
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 50
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 20
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 15
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 10
+          },
+          {
+            "fdc": 171329,
+            "desc": "Spices, paprika",
+            "g": 2
+          },
+          {
+            "fdc": 172239,
+            "desc": "Spearmint, dried",
+            "g": 1
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 650
+          }
+        ],
+        "basis": "tahmin: ev usulü; mercimek, bulgur ve pirinçle, soğan, salça, tereyağı, pul biber ve nane ile; malzemeler (toplam 1038 g): 150 g haşlanmış mercimek, 90 g pişmiş bulgur, 50 g pişmiş pirinç, 50 g soğan, 20 g domates salçası, 15 g tereyağı, 10 g ayçiçek yağı, 2 g pul biber veya toz biber, 1 g kuru nane, 650 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC mercimek çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer)."
+    },
+    {
+      "key": "yayla_corbasi",
+      "name": "Yayla çorbası",
+      "aliases": [
+        "yoğurt çorbası"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 171284,
+            "desc": "Yogurt, plain, whole milk",
+            "g": 150
+          },
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 130
+          },
+          {
+            "fdc": 172184,
+            "desc": "Egg, yolk, raw, fresh",
+            "g": 17
+          },
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 12
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 12
+          },
+          {
+            "fdc": 172239,
+            "desc": "Spearmint, dried",
+            "g": 1
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 680
+          }
+        ],
+        "basis": "tahmin: ev usulü; 1 su bardağı yoğurt, yarım su bardağı pirinç, 1 yumurta sarısı, 1 yemek kaşığı un, nane ve tereyağı; malzemeler (toplam 1002 g): 150 g yoğurt, 130 g pişmiş pirinç, 17 g yumurta sarısı, 12 g un, 12 g tereyağı, 1 g kuru nane, 680 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC mercimek çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer)."
+    },
+    {
+      "key": "tarhana_corbasi",
+      "name": "Tarhana çorbası",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 70
+          },
+          {
+            "fdc": 171284,
+            "desc": "Yogurt, plain, whole milk",
+            "g": 45
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 12
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 15
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 860
+          }
+        ],
+        "basis": "tahmin: ev usulü; 5 yemek kaşığı kuru tarhana yaklaşık 100 g, un ve yoğurt eşdeğeri olarak hesaplandı (kuruyken suyu çekilmiş), salça ve tereyağı; malzemeler (toplam 1002 g): 70 g un, 45 g yoğurt, 12 g domates salçası, 15 g tereyağı, 860 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC mercimek çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer). Kuru tarhana FDC'de yok; un ve yoğurt eşdeğerinden kuru madde tahmini."
+    },
+    {
+      "key": "domates_corbasi",
+      "name": "Domates çorbası",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 300
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 15
+          },
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 20
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 20
+          },
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 100
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 550
+          }
+        ],
+        "basis": "tahmin: ev usulü; taze domates, salça, un ve tereyağıyla kavrulmuş, biraz sütle; malzemeler (toplam 1005 g): 300 g domates, 15 g domates salçası, 20 g un, 20 g tereyağı, 100 g süt, 550 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC mercimek çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer). FDC'deki 'Soup, tomato' kaydı un, tereyağı ve süt içermediği için kullanılmadı."
+    },
+    {
+      "key": "iskembe_corbasi",
+      "name": "İşkembe çorbası",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 174769,
+            "desc": "Beef, variety meats and by-products, tripe, cooked, simmered",
+            "g": 150
+          },
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 25
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 25
+          },
+          {
+            "fdc": 172184,
+            "desc": "Egg, yolk, raw, fresh",
+            "g": 17
+          },
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 100
+          },
+          {
+            "fdc": 169230,
+            "desc": "Garlic, raw",
+            "g": 4
+          },
+          {
+            "fdc": 167747,
+            "desc": "Lemon juice, raw",
+            "g": 10
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 660
+          }
+        ],
+        "basis": "tahmin: restoran usulü; haşlanmış işkembe, un ve tereyağı, süt, yumurta sarısı, sarımsak ve limonla terbiyeli; malzemeler (toplam 991 g): 150 g haşlanmış işkembe, 25 g un, 25 g tereyağı, 17 g yumurta sarısı, 100 g süt, 4 g sarımsak, 10 g limon suyu, 660 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC mercimek çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer). FDC'deki 'Restaurant, Latino, tripe soup' menudo olduğu için kullanılmadı."
+    },
+    {
+      "key": "tavuk_corbasi",
+      "name": "Tavuk suyu çorbası",
+      "aliases": [
+        "şehriyeli tavuk çorbası",
+        "tavuk çorbası"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172884,
+            "desc": "Soup, stock, chicken, home-prepared",
+            "g": 800
+          },
+          {
+            "fdc": 171478,
+            "desc": "Chicken, broilers or fryers, breast, meat only, cooked, stewed",
+            "g": 80
+          },
+          {
+            "fdc": 169737,
+            "desc": "Pasta, cooked, enriched, without added salt",
+            "g": 70
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 8
+          },
+          {
+            "fdc": 172184,
+            "desc": "Egg, yolk, raw, fresh",
+            "g": 17
+          },
+          {
+            "fdc": 167747,
+            "desc": "Lemon juice, raw",
+            "g": 10
+          }
+        ],
+        "basis": "tahmin: ev usulü; tavuk suyuna şehriye, didiklenmiş tavuk göğsü, tereyağı, yumurta sarısı ve limon; malzemeler (toplam 985 g): 800 g tavuk suyu, 80 g haşlanmış tavuk göğsü, 70 g haşlanmış şehriye veya makarna, 8 g tereyağı, 17 g yumurta sarısı, 10 g limon suyu"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2709149,
+            "desc": "Soup, chicken noodle",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2709149,
+            "desc": "Soup, chicken noodle",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2709149,
+            "desc": "Soup, chicken noodle",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC tavuk şehriye çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer)."
+    },
+    {
+      "key": "sehriye_corbasi",
+      "name": "Şehriye çorbası",
+      "aliases": [
+        "arpa şehriye çorbası"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169737,
+            "desc": "Pasta, cooked, enriched, without added salt",
+            "g": 110
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 15
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 12
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 8
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 20
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 830
+          }
+        ],
+        "basis": "tahmin: ev usulü; salçalı, yağda kavrulmuş şehriye, 5 su bardağı su; malzemeler (toplam 995 g): 110 g haşlanmış şehriye veya makarna, 15 g domates salçası, 12 g tereyağı, 8 g ayçiçek yağı, 20 g soğan, 830 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2709149,
+            "desc": "Soup, chicken noodle",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2709149,
+            "desc": "Soup, chicken noodle",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2709149,
+            "desc": "Soup, chicken noodle",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC tavuk şehriye çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer)."
+    },
+    {
+      "key": "sebze_corbasi",
+      "name": "Sebze çorbası",
+      "aliases": [
+        "terbiyeli sebze çorbası"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170394,
+            "desc": "Carrots, cooked, boiled, drained, without salt",
+            "g": 70
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 80
+          },
+          {
+            "fdc": 170420,
+            "desc": "Peas, green, cooked, boiled, drained, without salt",
+            "g": 40
+          },
+          {
+            "fdc": 169141,
+            "desc": "Beans, snap, green, cooked, boiled, drained, without salt",
+            "g": 40
+          },
+          {
+            "fdc": 170457,
+            "desc": "Tomatoes, red, ripe, raw, year round average",
+            "g": 50
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 10
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 8
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 700
+          }
+        ],
+        "basis": "tahmin: ev usulü; havuç, patates, bezelye, fasulye, domates ve soğanla, az yağlı; malzemeler (toplam 1038 g): 70 g haşlanmış havuç, 80 g haşlanmış patates, 40 g haşlanmış bezelye, 40 g haşlanmış taze fasulye, 50 g domates, 40 g soğan, 10 g tereyağı, 8 g ayçiçek yağı, 700 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2709149,
+            "desc": "Soup, chicken noodle",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2709149,
+            "desc": "Soup, chicken noodle",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2709149,
+            "desc": "Soup, chicken noodle",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC tavuk şehriye çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer)."
+    },
+    {
+      "key": "dugun_corbasi",
+      "name": "Düğün çorbası",
+      "aliases": [
+        "etli yoğurtlu düğün çorbası"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169444,
+            "desc": "Beef, chuck, under blade pot roast, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, braised",
+            "g": 100
+          },
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 25
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 25
+          },
+          {
+            "fdc": 172184,
+            "desc": "Egg, yolk, raw, fresh",
+            "g": 34
+          },
+          {
+            "fdc": 167747,
+            "desc": "Lemon juice, raw",
+            "g": 15
+          },
+          {
+            "fdc": 171329,
+            "desc": "Spices, paprika",
+            "g": 2
+          },
+          {
+            "fdc": 172883,
+            "desc": "Soup, stock, beef, home-prepared",
+            "g": 800
+          }
+        ],
+        "basis": "tahmin: restoran ve ev usulü; haşlanmış dana eti, un ve tereyağı, 2 yumurta sarısı ve limon terbiyesi, tereyağlı pul biber; malzemeler (toplam 1001 g): 100 g haşlanmış veya kavrulmuş dana kuşbaşı, 25 g un, 25 g tereyağı, 34 g yumurta sarısı, 15 g limon suyu, 2 g pul biber veya toz biber, 800 g et suyu"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC mercimek çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer)."
+    },
+    {
+      "key": "balkabagi_corbasi",
+      "name": "Balkabağı çorbası",
+      "aliases": [
+        "bal kabağı çorbası"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168449,
+            "desc": "Pumpkin, cooked, boiled, drained, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 50
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 60
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 12
+          },
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 120
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 450
+          }
+        ],
+        "basis": "tahmin: ev usulü; balkabağı, patates ve soğan, tereyağı ve süt, blenderdan geçirilmiş; malzemeler (toplam 992 g): 300 g haşlanmış balkabağı, 50 g soğan, 60 g haşlanmış patates, 12 g tereyağı, 120 g süt, 450 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC mercimek çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer)."
+    },
+    {
+      "key": "havuc_corbasi",
+      "name": "Havuç çorbası",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170394,
+            "desc": "Carrots, cooked, boiled, drained, without salt",
+            "g": 300
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 60
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 12
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 8
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 600
+          }
+        ],
+        "basis": "tahmin: ev usulü; havuç, patates ve soğan, ayçiçek yağı ve tereyağı, blenderdan geçirilmiş; malzemeler (toplam 1020 g): 300 g haşlanmış havuç, 60 g haşlanmış patates, 40 g soğan, 12 g ayçiçek yağı, 8 g tereyağı, 600 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC mercimek çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer)."
+    },
+    {
+      "key": "patates_corbasi",
+      "name": "Patates çorbası",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 250
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 15
+          },
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 100
+          },
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 10
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 600
+          }
+        ],
+        "basis": "tahmin: ev usulü; haşlanmış patates, soğan, tereyağı, süt ve bir miktar un; malzemeler (toplam 1015 g): 250 g haşlanmış patates, 40 g soğan, 15 g tereyağı, 100 g süt, 10 g un, 600 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC mercimek çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer)."
+    },
+    {
+      "key": "mantar_corbasi",
+      "name": "Mantar çorbası",
+      "aliases": [
+        "kremalı mantar çorbası"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169252,
+            "desc": "Mushrooms, white, cooked, boiled, drained, without salt",
+            "g": 200
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 30
+          },
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 25
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 20
+          },
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 250
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 500
+          }
+        ],
+        "basis": "tahmin: ev usulü; mantar, soğan, tereyağı ve un ile kavrulmuş, sütlü; malzemeler (toplam 1025 g): 200 g haşlanmış mantar, 30 g soğan, 25 g un, 20 g tereyağı, 250 g süt, 500 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC mercimek çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer). Krema yerine süt varsayıldı; kremalı restoran çorbasında kalori daha yüksek olabilir."
+    },
+    {
+      "key": "brokoli_corbasi",
+      "name": "Brokoli çorbası",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169967,
+            "desc": "Broccoli, cooked, boiled, drained, without salt",
+            "g": 250
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 60
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 30
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 15
+          },
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 150
+          },
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 10
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 500
+          }
+        ],
+        "basis": "tahmin: ev usulü; brokoli, patates ve soğan, tereyağı, süt ve un, blenderdan geçirilmiş; malzemeler (toplam 1015 g): 250 g haşlanmış brokoli, 60 g haşlanmış patates, 30 g soğan, 15 g tereyağı, 150 g süt, 10 g un, 500 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC mercimek çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer)."
+    },
+    {
+      "key": "un_corbasi",
+      "name": "Un çorbası",
+      "aliases": [],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 40
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 25
+          },
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 250
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 5
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 700
+          }
+        ],
+        "basis": "tahmin: ev usulü; tereyağında kavrulmuş un, salça, süt ve su; malzemeler (toplam 1020 g): 40 g un, 25 g tereyağı, 250 g süt, 5 g domates salçası, 700 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC mercimek çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer)."
+    },
+    {
+      "key": "toyga_corbasi",
+      "name": "Toyga çorbası",
+      "aliases": [
+        "bulgurlu yoğurt çorbası"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 171284,
+            "desc": "Yogurt, plain, whole milk",
+            "g": 150
+          },
+          {
+            "fdc": 170287,
+            "desc": "Bulgur, cooked",
+            "g": 100
+          },
+          {
+            "fdc": 172184,
+            "desc": "Egg, yolk, raw, fresh",
+            "g": 17
+          },
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 12
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 12
+          },
+          {
+            "fdc": 172239,
+            "desc": "Spearmint, dried",
+            "g": 1
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 650
+          }
+        ],
+        "basis": "tahmin: ev usulü; yoğurt, bulgur, yumurta sarısı, un, tereyağı ve nane; malzemeler (toplam 942 g): 150 g yoğurt, 100 g pişmiş bulgur, 17 g yumurta sarısı, 12 g un, 12 g tereyağı, 1 g kuru nane, 650 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC mercimek çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer)."
+    },
+    {
+      "key": "ispanak_corbasi",
+      "name": "Ispanak çorbası",
+      "aliases": [
+        "ıspanak çorbası"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168463,
+            "desc": "Spinach, cooked, boiled, drained, without salt",
+            "g": 200
+          },
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 60
+          },
+          {
+            "fdc": 170000,
+            "desc": "Onions, raw",
+            "g": 40
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 12
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 5
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 690
+          }
+        ],
+        "basis": "tahmin: ev usulü; ıspanak, pirinç ve soğan, salça ve tereyağı; malzemeler (toplam 1007 g): 200 g haşlanmış ıspanak, 60 g pişmiş pirinç, 40 g soğan, 12 g tereyağı, 5 g domates salçası, 690 g su"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 2707462,
+            "desc": "Soup, lentil",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Tarifle hesaplanan tahmini değer. Kap gramları için FDC mercimek çorbası kaydının 1 cup ölçüsü kullanıldı (çorba yoğunluğu benzer)."
+    }
+  ]
+}

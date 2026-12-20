@@ -1,0 +1,848 @@
+{
+  "category": "tatlilar",
+  "foods": [
+    {
+      "key": "baklava",
+      "name": "Baklava",
+      "aliases": [
+        "fıstıklı baklava",
+        "cevizli baklava",
+        "şöbiyet"
+      ],
+      "kcal": {
+        "ciqual": 23300,
+        "desc": "Baklava (oriental pastry with almonds and syrup)"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "estimate": {
+            "name": "baklava_dilim",
+            "grams": 50,
+            "why": "tahmin: Türkiye'de tepsi baklavasının kare veya baklava dilimi yaklaşık 45-55 g (FNDDS'nin 80 g'lık dilimi daha büyüktür)"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "estimate": {
+            "name": "baklava_porsiyon",
+            "grams": 200,
+            "why": "tahmin: pastane porsiyonu 4 dilim, 4 x 50 g"
+          }
+        }
+      ],
+      "note": "CIQUAL'ın baklava kaydı (459 kcal, şerbetli, bademli); FNDDS kaydı 440 kcal ile çok yakın."
+    },
+    {
+      "key": "sutlac",
+      "name": "Sütlaç",
+      "aliases": [
+        "fırın sütlaç",
+        "sütlü pirinç tatlısı"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 1000
+          },
+          {
+            "fdc": 168881,
+            "desc": "Rice, white, short-grain, enriched, uncooked",
+            "g": 100
+          },
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 120
+          },
+          {
+            "fdc": 169698,
+            "desc": "Cornstarch",
+            "g": 20
+          }
+        ],
+        "basis": "tahmin: 1 litre sütle yapılan geleneksel sütlaç; 100 g pirinç, 120 g şeker ve 20 g nişasta"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "sutlac_porsiyon",
+            "grams": 150,
+            "why": "tahmin: lokanta ve pastanelerde tek kişilik sütlaç kasesi yaklaşık 150 g"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2705685,
+            "desc": "Pudding, rice",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Kase gramı FNDDS pirinç pudingi kaydının 1 cup ağırlığından."
+    },
+    {
+      "key": "kazandibi",
+      "name": "Kazandibi",
+      "aliases": [
+        "tavuk göğsü kazandibi"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 1000
+          },
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 150
+          },
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 40
+          },
+          {
+            "fdc": 169698,
+            "desc": "Cornstarch",
+            "g": 30
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 20
+          }
+        ],
+        "basis": "tahmin: 1 litre sütlü muhallebi hamuru, karamelize tabanı için şeker; un, nişasta ve 20 g tereyağı"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "estimate": {
+            "name": "kazandibi_dilim",
+            "grams": 130,
+            "why": "tahmin: tepsiden kesilen bir dilim yaklaşık 130 g"
+          }
+        }
+      ]
+    },
+    {
+      "key": "revani",
+      "name": "Revani",
+      "aliases": [
+        "revani tatlısı",
+        "irmikli tatlı",
+        "şerbetli irmik tatlısı"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 171287,
+            "desc": "Egg, whole, raw, fresh",
+            "g": 200
+          },
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 500
+          },
+          {
+            "fdc": 169715,
+            "desc": "Semolina, enriched",
+            "g": 200
+          },
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 100
+          },
+          {
+            "fdc": 171284,
+            "desc": "Yogurt, plain, whole milk",
+            "g": 125
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 100
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 250
+          }
+        ],
+        "basis": "tahmin: 4 yumurta, 200 g şeker (hamur) ve 300 g şeker (şerbet), 200 g irmik, 100 g un, 1 su bardağı yoğurt, yarım su bardağı yağ; şerbetin emilen suyu 250 g sayıldı; tepsi yaklaşık 16 dilim"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "estimate": {
+            "name": "revani_dilim",
+            "grams": 100,
+            "why": "tahmin: 6x6 cm kare dilim, şerbetli hâlde yaklaşık 100 g"
+          }
+        }
+      ]
+    },
+    {
+      "key": "kunefe",
+      "name": "Künefe",
+      "aliases": [
+        "peynirli künefe",
+        "hatay künefesi"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "ciqual": 23445,
+            "desc": "Phyllo or filo dough, raw",
+            "g": 150
+          },
+          {
+            "fdc": 170845,
+            "desc": "Cheese, mozzarella, whole milk",
+            "g": 150
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 70
+          },
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 90
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 50
+          }
+        ],
+        "basis": "tahmin: tel kadayıf yerine CIQUAL'daki yufka hamuru (aynı un ve su hamuru) 150 g, tuzsuz eriyen peynir yerine mozzarella 150 g, 70 g tereyağı, şerbette 90 g şeker; 1 porsiyon yaklaşık 200 g"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "kunefe_porsiyon",
+            "grams": 200,
+            "why": "tahmin: künefecide tek kişilik küçük tabak porsiyonu yaklaşık 200 g"
+          }
+        }
+      ],
+      "note": "Tel kadayıf iki kaynakta yok; kadayıf un-su hamurundan yapıldığı için yufka hamuru kaydı (289 kcal) kullanıldı."
+    },
+    {
+      "key": "lokum",
+      "name": "Lokum",
+      "aliases": [
+        "Türk lokumu",
+        "sade lokum",
+        "rahat lokum"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 100
+          },
+          {
+            "fdc": 169698,
+            "desc": "Cornstarch",
+            "g": 25
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 15
+          }
+        ],
+        "basis": "tahmin: sade lokum şeker ve nişasta jölesidir; 100 g şeker, 25 g nişasta, pişmeden sonra kalan yaklaşık 15 g nem"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "lokum_kup",
+            "grams": 12,
+            "why": "tahmin: standart 2 cm küp lokum yaklaşık 12 g"
+          }
+        }
+      ],
+      "note": "Fıstıklı ve cevizli lokumlar daha kalorilidir; bu kayıt sade lokumdur."
+    },
+    {
+      "key": "tahin_helvasi",
+      "name": "Tahin helvası",
+      "aliases": [
+        "helva",
+        "susam helvası",
+        "kakaolu helva"
+      ],
+      "kcal": {
+        "fdc": 167996,
+        "desc": "Candies, halavah, plain"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "estimate": {
+            "name": "helva_dilim",
+            "grams": 40,
+            "why": "tahmin: bir kalıptan kesilen helva dilimi yaklaşık 40 g"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "estimate": {
+            "name": "helva_porsiyon",
+            "grams": 60,
+            "why": "tahmin: kahvaltıda veya tatlı olarak tek porsiyon yaklaşık 60 g"
+          }
+        }
+      ],
+      "note": "FDC halavah kaydı (469 kcal) tahin ve şekerden yapılan helvadır; ticari Türk helvası bu değerin biraz üstünde olabilir."
+    },
+    {
+      "key": "irmik_helvasi",
+      "name": "İrmik helvası",
+      "aliases": [
+        "irmik helva",
+        "sütlü irmik helvası"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169715,
+            "desc": "Semolina, enriched",
+            "g": 100
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 100
+          },
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 100
+          },
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 250
+          }
+        ],
+        "basis": "tahmin: 1 ölçü irmik, 1 ölçü tereyağı, 1 ölçü şeker ve 2,5 ölçü süt; pişerken buharlaşan su sayılmadığı için süt miktarı azaltılarak (250 g) yazıldı"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "irmik_helvasi_porsiyon",
+            "grams": 100,
+            "why": "tahmin: servis tabağında bir kepçe yaklaşık 100 g"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "estimate": {
+            "name": "irmik_helvasi_kasik",
+            "grams": 30,
+            "why": "tahmin: tepeleme yemek kaşığı helva yaklaşık 30 g"
+          }
+        }
+      ]
+    },
+    {
+      "key": "asure",
+      "name": "Aşure",
+      "aliases": [
+        "noah pudingi",
+        "aşure tatlısı"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170287,
+            "desc": "Bulgur, cooked",
+            "g": 100
+          },
+          {
+            "fdc": 173757,
+            "desc": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+            "g": 40
+          },
+          {
+            "fdc": 175203,
+            "desc": "Beans, white, mature seeds, cooked, boiled, without salt",
+            "g": 40
+          },
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 40
+          },
+          {
+            "fdc": 168165,
+            "desc": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)",
+            "g": 15
+          },
+          {
+            "fdc": 173941,
+            "desc": "Apricots, dried, sulfured, uncooked",
+            "g": 15
+          },
+          {
+            "fdc": 170187,
+            "desc": "Nuts, walnuts, english",
+            "g": 10
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 150
+          }
+        ],
+        "basis": "tahmin: aşure buğdayı yerine pişmiş bulgur, nohut, fasulye, şeker, kuru üzüm, kayısı, ceviz ve pişme suyunun kalan kısmı; tarifler çok değişir"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 170287,
+            "desc": "Bulgur, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 170287,
+            "desc": "Bulgur, cooked",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Aşurenin ana malzemesi olan haşlanmış buğday FDC'de ayrı yok, pişmiş bulgur karşılık alındı; kap gramı pişmiş bulgurun 1 cup ağırlığından."
+    },
+    {
+      "key": "kek",
+      "name": "Kek",
+      "aliases": [
+        "sade kek",
+        "ev keki",
+        "islak kek",
+        "limonlu kek"
+      ],
+      "kcal": {
+        "fdc": 2707882,
+        "desc": "Cake, pound"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "estimate": {
+            "name": "kek_dilim",
+            "grams": 50,
+            "why": "tahmin: ev keki kalıbından kesilen orta dilim yaklaşık 50 g (FNDDS dilimi 115 g, Türk dilimi daha incedir)"
+          }
+        }
+      ],
+      "note": "Tereyağlı sade kek (353 kcal) kaydı; kakaolu, meyveli veya şerbetli keklerde değer değişir."
+    },
+    {
+      "key": "kurabiye",
+      "name": "Kurabiye",
+      "aliases": [
+        "un kurabiyesi",
+        "tereyağlı kurabiye"
+      ],
+      "kcal": {
+        "fdc": 2707964,
+        "desc": "Cookie, shortbread"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 2707964,
+            "desc": "Cookie, shortbread",
+            "portion": "1 small"
+          }
+        }
+      ],
+      "note": "Türk un kurabiyesi (tereyağı, un, pudra şekeri) shortbread tarifine çok yakındır (514 kcal)."
+    },
+    {
+      "key": "dondurma",
+      "name": "Dondurma",
+      "aliases": [
+        "vanilyalı dondurma",
+        "sütlü dondurma",
+        "top dondurma"
+      ],
+      "kcal": {
+        "fdc": 167575,
+        "desc": "Ice creams, vanilla"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 167575,
+            "desc": "Ice creams, vanilla",
+            "portion": "serving 1/2 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 167573,
+            "desc": "Ice creams, vanilla, rich",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Adet bir top dondurmadır (yarım cup, 66 g). Kase gramı FDC'nin yoğun (rich) vanilyalı dondurma kaydının 1 cup ağırlığından."
+    },
+    {
+      "key": "sutlu_cikolata",
+      "name": "Sütlü çikolata",
+      "aliases": [
+        "çikolata",
+        "tablet çikolata",
+        "kare çikolata"
+      ],
+      "kcal": {
+        "fdc": 167587,
+        "desc": "Candies, milk chocolate"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 167587,
+            "desc": "Candies, milk chocolate",
+            "portion": "bar (1.55 oz)"
+          }
+        }
+      ],
+      "note": "Adet bir küçük çikolata bar (44 g)."
+    },
+    {
+      "key": "bitter_cikolata",
+      "name": "Bitter çikolata",
+      "aliases": [
+        "acı çikolata",
+        "kakaolu bitter çikolata"
+      ],
+      "kcal": {
+        "fdc": 170272,
+        "desc": "Chocolate, dark, 60-69% cacao solids"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "bitter_cikolata_porsiyon",
+            "grams": 20,
+            "why": "tahmin: tabletten 4 kare, yaklaşık 20 g"
+          }
+        }
+      ]
+    },
+    {
+      "key": "cikolatali_puding",
+      "name": "Çikolatalı puding",
+      "aliases": [
+        "puding",
+        "sütlü çikolatalı puding",
+        "kakaolu puding"
+      ],
+      "kcal": {
+        "fdc": 168780,
+        "desc": "Puddings, chocolate, dry mix, regular, prepared with 2% milk"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 168780,
+            "desc": "Puddings, chocolate, dry mix, regular, prepared with 2% milk",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 168780,
+            "desc": "Puddings, chocolate, dry mix, regular, prepared with 2% milk",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Süt ve toz karışımla hazırlanan çikolatalı puding (111 kcal); ev yapımı yarım yağlı süt tarifleri benzerdir. Kap gramı bu kaydın 1 cup ağırlığından (kayıtta 0,5 cup = 128 g)."
+    },
+    {
+      "key": "muhallebi",
+      "name": "Muhallebi",
+      "aliases": [
+        "sütlü muhallebi",
+        "vanilyalı muhallebi"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 1000
+          },
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 100
+          },
+          {
+            "fdc": 169698,
+            "desc": "Cornstarch",
+            "g": 40
+          }
+        ],
+        "basis": "tahmin: 1 litre sütle yapılan sade muhallebi; 100 g şeker ve 40 g nişasta"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "muhallebi_porsiyon",
+            "grams": 150,
+            "why": "tahmin: tek kişilik muhallebi kasesi yaklaşık 150 g"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2705685,
+            "desc": "Pudding, rice",
+            "portion": "1 cup"
+          }
+        }
+      ],
+      "note": "Kase gramı FNDDS pirinç pudingi kaydının 1 cup ağırlığından (benzer yoğunlukta sütlü tatlı)."
+    },
+    {
+      "key": "tulumba",
+      "name": "Tulumba",
+      "aliases": [
+        "tulumba tatlısı",
+        "şerbetli tulumba"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 100
+          },
+          {
+            "fdc": 171287,
+            "desc": "Egg, whole, raw, fresh",
+            "g": 25
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 25
+          },
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 90
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 15
+          }
+        ],
+        "basis": "tahmin: choux benzeri hamurun unu, yumurtası, kızartmada emilen 25 g yağ ve şerbetten emilen 90 g şeker; hamur suyu kızartmada buharlaştığı için yalnız 15 g nem sayıldı"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "tulumba_adet",
+            "grams": 30,
+            "why": "tahmin: bir tulumba (yaklaşık 6 cm) şerbetli hâlde 30 g"
+          }
+        }
+      ]
+    },
+    {
+      "key": "kabak_tatlisi",
+      "name": "Kabak tatlısı",
+      "aliases": [
+        "balkabağı tatlısı",
+        "tahinli cevizli kabak tatlısı"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168448,
+            "desc": "Pumpkin, raw",
+            "g": 300
+          },
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 100
+          },
+          {
+            "fdc": 170187,
+            "desc": "Nuts, walnuts, english",
+            "g": 20
+          }
+        ],
+        "basis": "tahmin: 300 g çiğ balkabağı, 100 g şeker ve üzerine 20 g ceviz; pişerken kabağın suyunu bırakıp şekerle koyulaşmasıyla yaklaşık 140 kcal/100 g beklenir"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "kabak_tatlisi_porsiyon",
+            "grams": 150,
+            "why": "tahmin: tabakta 2-3 dilim kabak tatlısı yaklaşık 150 g"
+          }
+        }
+      ]
+    },
+    {
+      "key": "profiterol",
+      "name": "Profiterol",
+      "aliases": [
+        "profiterole",
+        "çikolata soslu profiterol"
+      ],
+      "kcal": {
+        "ciqual": 23474,
+        "desc": "Profiteroles (chou pastry) with custard and chocolate sauce, refrigerated"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "estimate": {
+            "name": "profiterol_porsiyon",
+            "grams": 125,
+            "why": "tahmin: pastane tabağında yaklaşık 5 küçük top ve çikolata sosu, 125 g"
+          }
+        },
+        {
+          "unit": "adet",
+          "estimate": {
+            "name": "profiterol_adet",
+            "grams": 25,
+            "why": "tahmin: sosla birlikte tek profiterol topu yaklaşık 25 g"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tiramisu",
+      "name": "Tiramisu",
+      "aliases": [
+        "tiramisu tatlısı"
+      ],
+      "kcal": {
+        "fdc": 2705702,
+        "desc": "Tiramisu"
+      },
+      "units": [
+        {
+          "unit": "porsiyon",
+          "default": true,
+          "portion": {
+            "fdc": 2705702,
+            "desc": "Tiramisu",
+            "portion": "1 piece"
+          }
+        }
+      ]
+    },
+    {
+      "key": "cheesecake",
+      "name": "Cheesecake",
+      "aliases": [
+        "çizkek",
+        "peynirli kek",
+        "limonlu cheesecake"
+      ],
+      "kcal": {
+        "fdc": 172711,
+        "desc": "Cake, cheesecake, commercially prepared"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "portion": {
+            "fdc": 172711,
+            "desc": "Cake, cheesecake, commercially prepared",
+            "portion": "piece (1 NLEA serving)"
+          }
+        }
+      ]
+    },
+    {
+      "key": "brownie",
+      "name": "Brownie",
+      "aliases": [
+        "browni",
+        "çikolatalı kek"
+      ],
+      "kcal": {
+        "fdc": 172713,
+        "desc": "Cookies, brownies, commercially prepared"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 172713,
+            "desc": "Cookies, brownies, commercially prepared",
+            "portion": "square, large (2-3/4\" sq x 7/8\")"
+          }
+        }
+      ]
+    }
+  ]
+}

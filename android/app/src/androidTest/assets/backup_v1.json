@@ -1,0 +1,209 @@
+{
+    "app": "iz",
+    "version": 1,
+    "exportedAt": "2026-12-16T21:30:00.123",
+    "trackers": [
+        {
+            "name": "Uyku",
+            "type": "SLEEP",
+            "color": 4286611711,
+            "icon": "moon",
+            "unit": "",
+            "decimals": 1,
+            "ratingMax": 10,
+            "choices": [],
+            "multiChoice": false,
+            "aggregation": "SUM",
+            "target": null,
+            "sortOrder": 0,
+            "archived": false,
+            "createdAt": 1765000000000,
+            "entries": [],
+            "sleeps": [
+                {
+                    "bedAt": 29420000,
+                    "wakeAt": 29420480,
+                    "flagged": false,
+                    "note": "iyi"
+                },
+                {
+                    "bedAt": 29421400,
+                    "wakeAt": null,
+                    "flagged": true,
+                    "note": ""
+                },
+                {
+                    "bedAt": null,
+                    "wakeAt": 29423000,
+                    "flagged": true,
+                    "note": ""
+                }
+            ],
+            "locations": [],
+            "moods": []
+        },
+        {
+            "name": "Konum",
+            "type": "LOCATION",
+            "color": 4283215696,
+            "icon": "pin",
+            "unit": "",
+            "decimals": 1,
+            "ratingMax": 10,
+            "choices": [],
+            "multiChoice": false,
+            "aggregation": "SUM",
+            "target": null,
+            "sortOrder": 1,
+            "archived": false,
+            "createdAt": 1765000000001,
+            "entries": [],
+            "sleeps": [],
+            "locations": [
+                {
+                    "epochDay": 20438,
+                    "places": [
+                        "İzmir",
+                        "Kayseri"
+                    ],
+                    "note": "yol"
+                },
+                {
+                    "epochDay": 20439,
+                    "places": [
+                        "Kayseri"
+                    ],
+                    "note": ""
+                }
+            ],
+            "moods": []
+        },
+        {
+            "name": "Ruh hali",
+            "type": "MOOD",
+            "color": 4294945600,
+            "icon": "smile",
+            "unit": "",
+            "decimals": 1,
+            "ratingMax": 10,
+            "choices": [],
+            "multiChoice": false,
+            "aggregation": "SUM",
+            "target": null,
+            "sortOrder": 2,
+            "archived": false,
+            "createdAt": 1765000000002,
+            "entries": [],
+            "sleeps": [],
+            "locations": [],
+            "moods": [
+                {
+                    "epochDay": 20439,
+                    "slot": 0,
+                    "at": 29432000,
+                    "valence": 0.25,
+                    "arousal": -0.5,
+                    "hue": 120.5,
+                    "sat": 0.4,
+                    "value": 0.8,
+                    "note": "sabah"
+                },
+                {
+                    "epochDay": 20439,
+                    "slot": 1,
+                    "at": 29432700,
+                    "valence": -0.75,
+                    "arousal": 0.5,
+                    "hue": 10.0,
+                    "sat": 0.9,
+                    "value": 0.6,
+                    "note": ""
+                }
+            ]
+        },
+        {
+            "name": "Kilo",
+            "type": "NUMBER",
+            "color": 4288585374,
+            "icon": "scale",
+            "unit": "kg",
+            "decimals": 1,
+            "ratingMax": 10,
+            "choices": [],
+            "multiChoice": false,
+            "aggregation": "AVERAGE",
+            "target": 70.0,
+            "sortOrder": 3,
+            "archived": false,
+            "createdAt": 1765000000003,
+            "entries": [
+                {
+                    "epochDay": 20439,
+                    "value": 68.6,
+                    "text": "",
+                    "note": "sabah"
+                }
+            ],
+            "sleeps": [],
+            "locations": [],
+            "moods": []
+        },
+        {
+            "name": "Kahvaltı",
+            "type": "CHOICE",
+            "color": 4294198070,
+            "icon": "tag",
+            "unit": "",
+            "decimals": 1,
+            "ratingMax": 10,
+            "choices": [
+                "yumurta",
+                "peynir"
+            ],
+            "multiChoice": true,
+            "aggregation": "SUM",
+            "target": null,
+            "sortOrder": 4,
+            "archived": false,
+            "createdAt": 1765000000004,
+            "entries": [
+                {
+                    "epochDay": 20439,
+                    "value": null,
+                    "text": "yumurta\u001fpeynir",
+                    "note": ""
+                }
+            ],
+            "sleeps": [],
+            "locations": [],
+            "moods": []
+        },
+        {
+            "name": "Şekerleme",
+            "type": "SLEEP",
+            "color": 4286611711,
+            "icon": "moon",
+            "unit": "",
+            "decimals": 1,
+            "ratingMax": 10,
+            "choices": [],
+            "multiChoice": false,
+            "aggregation": "SUM",
+            "target": null,
+            "sortOrder": 5,
+            "archived": false,
+            "createdAt": 1765000000005,
+            "entries": [],
+            "sleeps": [
+                {
+                    "bedAt": 29424100,
+                    "wakeAt": 29424160,
+                    "flagged": false,
+                    "note": ""
+                }
+            ],
+            "locations": [],
+            "moods": []
+        }
+    ]
+}

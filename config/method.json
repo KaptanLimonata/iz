@@ -1,0 +1,6 @@
+{
+  "compaction_limit": 5,
+  "memory_per_working_session_gb": 1.0,
+  "journal_keep_days": 14,
+  "subagent_summary_tokens": 2000
+}

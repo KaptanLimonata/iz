@@ -1,0 +1,13 @@
+[package]
+name = "iz-catalog"
+version = "0.1.0"
+edition = "2021"
+description = "Builds the Iz food catalog (foods.json) from the catalog source file and the downloaded FDC and CIQUAL data."
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+quick-xml = "0.41"
+
+[profile.release]
+opt-level = 3

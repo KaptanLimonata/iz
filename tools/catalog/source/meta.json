@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "cup": {
+    "ml": 236.6,
+    "basis": "estimate:us_customary_cup",
+    "why": "FDC'nin 'cup' ölçüsünün ml değeri FDC belgelerinde bulunamadı (SR Legacy belgesi, Nisan 2018, 'Weight File' bölümü ölçüyü tanımlamaz). Değer ABD ölçüsüdür: 1 cup = 8 ABD sıvı onsu = 236,6 ml (adı konmuş tahmin). Denetim: dört yağın Foundation 2026-10-29'daki 100 ml ağırlığı ile SR Legacy'deki 1 cup ağırlığı 238,1-239,8 ml verir (kanola 748278/172336, zeytinyağı 748608/171413, soya 748366/171411, mısır 748323/171029); fark yüzde 1,3'ün altında."
+  },
+  "sources": [
+    {
+      "id": "fdc",
+      "name": "USDA FoodData Central",
+      "license": "CC0 1.0 Universal (public domain)",
+      "version": "Foundation Foods 2026-10-29; SR Legacy 2018-04; FNDDS 2021-2023 (2024-10-31)",
+      "citation": "USDA FoodData Central, fdc.nal.usda.gov"
+    },
+    {
+      "id": "ciqual",
+      "name": "Anses-Ciqual",
+      "license": "Licence Ouverte / Open Licence",
+      "version": "Ciqual 2025 (2025-11-03)",
+      "citation": "Anses. 2025. Ciqual French food composition table."
+    }
+  ],
+  "units": [
+    {"key": "tabak", "name": "Tabak", "kind": "container", "ml": 300},
+    {"key": "buyuk_tabak", "name": "Büyük tabak", "kind": "container", "ml": 450},
+    {"key": "kase", "name": "Kase", "kind": "container", "ml": 250},
+    {"key": "su_bardagi", "name": "Su bardağı", "kind": "container", "ml": 200},
+    {"key": "cay_bardagi", "name": "Çay bardağı", "kind": "container", "ml": 100},
+    {"key": "yemek_kasigi", "name": "Yemek kaşığı", "kind": "container", "ml": 15},
+    {"key": "tatli_kasigi", "name": "Tatlı kaşığı", "kind": "container", "ml": 10},
+    {"key": "cay_kasigi", "name": "Çay kaşığı", "kind": "container", "ml": 5},
+    {"key": "adet", "name": "Adet", "kind": "piece"},
+    {"key": "dilim", "name": "Dilim", "kind": "piece"},
+    {"key": "avuc", "name": "Avuç", "kind": "piece"},
+    {"key": "porsiyon", "name": "Porsiyon", "kind": "piece"}
+  ],
+  "categories": [
+    {"key": "corbalar", "name": "Çorbalar"},
+    {"key": "zeytinyaglilar", "name": "Zeytinyağlılar ve sebze yemekleri"},
+    {"key": "baklagiller", "name": "Kuru baklagiller"},
+    {"key": "et_yemekleri", "name": "Et yemekleri"},
+    {"key": "tavuk", "name": "Tavuk"},
+    {"key": "balik", "name": "Balık ve deniz ürünleri"},
+    {"key": "pilav_makarna", "name": "Pilav, makarna ve tahıllar"},
+    {"key": "hamur_isleri", "name": "Hamur işleri"},
+    {"key": "kahvaltiliklar", "name": "Kahvaltılıklar"},
+    {"key": "ekmek", "name": "Ekmek ve unlu mamuller"},
+    {"key": "salata_meze", "name": "Salatalar ve mezeler"},
+    {"key": "tatlilar", "name": "Tatlılar"},
+    {"key": "meyveler", "name": "Meyveler"},
+    {"key": "kuruyemis", "name": "Kuruyemişler"},
+    {"key": "sut_urunleri", "name": "Süt ürünleri"},
+    {"key": "icecekler", "name": "İçecekler"},
+    {"key": "ayakustu", "name": "Ayaküstü yemekler"},
+    {"key": "atistirmaliklar", "name": "Atıştırmalıklar"}
+  ]
+}

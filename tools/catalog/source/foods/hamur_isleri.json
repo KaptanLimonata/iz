@@ -1,0 +1,1035 @@
+{
+  "category": "hamur_isleri",
+  "foods": [
+    {
+      "key": "su_boregi",
+      "name": "Su böreği",
+      "aliases": [
+        "su böreği dilimi",
+        "tepsi su böreği"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172791,
+            "desc": "Phyllo dough",
+            "g": 120
+          },
+          {
+            "fdc": 173420,
+            "desc": "Cheese, feta",
+            "g": 100
+          },
+          {
+            "fdc": 171287,
+            "desc": "Egg, whole, raw, fresh",
+            "g": 50
+          },
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 100
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 40
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 100
+          },
+          {
+            "fdc": 2709796,
+            "desc": "Parsley, raw",
+            "g": 5
+          }
+        ],
+        "basis": "tahmin: ev usulü su böreği; 120 g yufka, 100 g beyaz peynir, 50 g yumurta, 100 g süt, 40 g ayçiçek yağı, haşlama suyundan emilen 100 g su ve 5 g maydanoz"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "estimate": {
+            "name": "water_borek_slice",
+            "grams": 150,
+            "why": "bir dilim su böreği yaklaşık 150 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Yufka (FDC'de 'Phyllo dough' kaydı) ince hamur olarak kullanıldı; su böreğinde suyun hamura emilmesi tarifte ayrıca su kalemiyle gösterildi."
+    },
+    {
+      "key": "sigara_boregi",
+      "name": "Sigara böreği",
+      "aliases": [
+        "sigara böreği (peynirli)",
+        "kızarmış sigara böreği"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172791,
+            "desc": "Phyllo dough",
+            "g": 110
+          },
+          {
+            "fdc": 173420,
+            "desc": "Cheese, feta",
+            "g": 70
+          },
+          {
+            "fdc": 2709796,
+            "desc": "Parsley, raw",
+            "g": 5
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 20
+          }
+        ],
+        "basis": "tahmin: kızarmış peynirli sigara böreği; 110 g yufka, 70 g beyaz peynir, 5 g maydanoz ve kızartmada emilen 20 g ayçiçek yağı"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "cigarette_borek",
+            "grams": 35,
+            "why": "bir sigara böreği yaklaşık 35 g; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "estimate": {
+            "name": "cigarette_borek_serving",
+            "grams": 175,
+            "why": "bir porsiyon 5 sigara böreği yaklaşık 175 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Yufka FDC 'Phyllo dough' kaydı, peynir FDC beyaz peynir (feta) kaydı."
+    },
+    {
+      "key": "kiymali_borek",
+      "name": "Kıymalı börek",
+      "aliases": [
+        "kıymalı tepsi böreği",
+        "kıymalı yufka böreği"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172791,
+            "desc": "Phyllo dough",
+            "g": 110
+          },
+          {
+            "fdc": 171798,
+            "desc": "Beef, ground, 80% lean meat / 20% fat, patty, cooked, pan-broiled",
+            "g": 100
+          },
+          {
+            "fdc": 170001,
+            "desc": "Onions, cooked, boiled, drained, without salt",
+            "g": 30
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 25
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 20
+          }
+        ],
+        "basis": "tahmin: ev usulü fırın kıymalı börek; 110 g yufka, 100 g pişmiş sığır kıyma, 30 g soğan, 25 g ayçiçek yağı ve 20 g su"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "estimate": {
+            "name": "meat_borek_slice",
+            "grams": 120,
+            "why": "bir dilim kıymalı börek yaklaşık 120 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Kıyma FDC pişmiş %80 yağsız sığır kıyması kaydı."
+    },
+    {
+      "key": "peynirli_borek",
+      "name": "Peynirli börek",
+      "aliases": [
+        "peynirli tepsi böreği",
+        "beyaz peynirli börek"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172791,
+            "desc": "Phyllo dough",
+            "g": 120
+          },
+          {
+            "fdc": 173420,
+            "desc": "Cheese, feta",
+            "g": 100
+          },
+          {
+            "fdc": 171287,
+            "desc": "Egg, whole, raw, fresh",
+            "g": 50
+          },
+          {
+            "fdc": 171284,
+            "desc": "Yogurt, plain, whole milk",
+            "g": 60
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 35
+          },
+          {
+            "fdc": 2709796,
+            "desc": "Parsley, raw",
+            "g": 5
+          }
+        ],
+        "basis": "tahmin: ev usulü fırın peynirli börek; 120 g yufka, 100 g beyaz peynir, 50 g yumurta, 60 g yoğurt, 35 g ayçiçek yağı ve 5 g maydanoz"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "estimate": {
+            "name": "cheese_borek_slice",
+            "grams": 120,
+            "why": "bir dilim peynirli börek yaklaşık 120 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Yufka FDC 'Phyllo dough' kaydı."
+    },
+    {
+      "key": "ispanakli_borek",
+      "name": "Ispanaklı börek",
+      "aliases": [
+        "ıspanaklı börek",
+        "ıspanaklı tepsi böreği"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172791,
+            "desc": "Phyllo dough",
+            "g": 110
+          },
+          {
+            "fdc": 168463,
+            "desc": "Spinach, cooked, boiled, drained, without salt",
+            "g": 200
+          },
+          {
+            "fdc": 173420,
+            "desc": "Cheese, feta",
+            "g": 60
+          },
+          {
+            "fdc": 171287,
+            "desc": "Egg, whole, raw, fresh",
+            "g": 25
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 35
+          },
+          {
+            "fdc": 170001,
+            "desc": "Onions, cooked, boiled, drained, without salt",
+            "g": 20
+          }
+        ],
+        "basis": "tahmin: ev usulü fırın ıspanaklı börek; 110 g yufka, 200 g pişmiş ıspanak, 60 g beyaz peynir, 25 g yumurta, 35 g ayçiçek yağı ve 20 g soğan"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "estimate": {
+            "name": "spinach_borek_slice",
+            "grams": 120,
+            "why": "bir dilim ıspanaklı börek yaklaşık 120 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Ispanak FDC haşlanmış ıspanak kaydı."
+    },
+    {
+      "key": "patatesli_borek",
+      "name": "Patatesli börek",
+      "aliases": [
+        "patatesli yufka böreği",
+        "patatesli tepsi böreği"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 172791,
+            "desc": "Phyllo dough",
+            "g": 110
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 180
+          },
+          {
+            "fdc": 170001,
+            "desc": "Onions, cooked, boiled, drained, without salt",
+            "g": 30
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 30
+          }
+        ],
+        "basis": "tahmin: ev usulü fırın patatesli börek; 110 g yufka, 180 g haşlanmış patates, 30 g soğan ve 30 g ayçiçek yağı"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "estimate": {
+            "name": "potato_borek_slice",
+            "grams": 120,
+            "why": "bir dilim patatesli börek yaklaşık 120 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Patates FDC haşlanmış patates (kabuksuz) kaydı."
+    },
+    {
+      "key": "peynirli_pogaca",
+      "name": "Peynirli poğaça",
+      "aliases": [
+        "poğaça",
+        "beyaz peynirli poğaça"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 100
+          },
+          {
+            "fdc": 171284,
+            "desc": "Yogurt, plain, whole milk",
+            "g": 40
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 25
+          },
+          {
+            "fdc": 171287,
+            "desc": "Egg, whole, raw, fresh",
+            "g": 15
+          },
+          {
+            "fdc": 173420,
+            "desc": "Cheese, feta",
+            "g": 40
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 25
+          }
+        ],
+        "basis": "tahmin: ev usulü peynirli poğaça; 100 g un, 40 g yoğurt, 25 g ayçiçek yağı, 15 g yumurta (iç ve üst), 40 g beyaz peynir ve 25 g su"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "cheese_pogaca",
+            "grams": 60,
+            "why": "bir peynirli poğaça yaklaşık 60 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Un FDC beyaz çok amaçlı un kaydı."
+    },
+    {
+      "key": "kiymali_pogaca",
+      "name": "Kıymalı poğaça",
+      "aliases": [
+        "kıymalı poğaça"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 100
+          },
+          {
+            "fdc": 171284,
+            "desc": "Yogurt, plain, whole milk",
+            "g": 30
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 25
+          },
+          {
+            "fdc": 171287,
+            "desc": "Egg, whole, raw, fresh",
+            "g": 15
+          },
+          {
+            "fdc": 171798,
+            "desc": "Beef, ground, 80% lean meat / 20% fat, patty, cooked, pan-broiled",
+            "g": 50
+          },
+          {
+            "fdc": 170001,
+            "desc": "Onions, cooked, boiled, drained, without salt",
+            "g": 20
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 25
+          }
+        ],
+        "basis": "tahmin: ev usulü kıymalı poğaça; 100 g un, 30 g yoğurt, 25 g ayçiçek yağı, 15 g yumurta, 50 g pişmiş kıyma, 20 g soğan ve 25 g su"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "meat_pogaca",
+            "grams": 70,
+            "why": "bir kıymalı poğaça yaklaşık 70 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Kıyma FDC pişmiş %80 yağsız sığır kıyması kaydı."
+    },
+    {
+      "key": "acma",
+      "name": "Açma",
+      "aliases": [
+        "tereyağlı açma",
+        "sade açma"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 100
+          },
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 40
+          },
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 5
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 25
+          },
+          {
+            "fdc": 171287,
+            "desc": "Egg, whole, raw, fresh",
+            "g": 10
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 30
+          }
+        ],
+        "basis": "tahmin: fırıncı usulü açma; 100 g un, 40 g süt, 5 g şeker, 25 g tereyağı, 10 g yumurta ve 30 g su"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "acma_piece",
+            "grams": 70,
+            "why": "bir açma yaklaşık 70 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Un FDC beyaz çok amaçlı un kaydı."
+    },
+    {
+      "key": "lahmacun",
+      "name": "Lahmacun",
+      "aliases": [
+        "lahmacun (ince hamurlu)",
+        "Antep lahmacunu"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 45
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 25
+          },
+          {
+            "fdc": 171798,
+            "desc": "Beef, ground, 80% lean meat / 20% fat, patty, cooked, pan-broiled",
+            "g": 35
+          },
+          {
+            "fdc": 170001,
+            "desc": "Onions, cooked, boiled, drained, without salt",
+            "g": 15
+          },
+          {
+            "fdc": 170050,
+            "desc": "Tomatoes, red, ripe, cooked",
+            "g": 15
+          },
+          {
+            "fdc": 170428,
+            "desc": "Peppers, sweet, green, cooked, boiled, drained, without salt",
+            "g": 8
+          },
+          {
+            "fdc": 2709796,
+            "desc": "Parsley, raw",
+            "g": 3
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 4
+          }
+        ],
+        "basis": "tahmin: taş fırın lahmacun; 45 g un ve 25 g su (hamur), 35 g pişmiş kıyma, 15 g soğan, 15 g domates, 8 g biber, 3 g maydanoz ve 4 g yağ"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "lahmacun_piece",
+            "grams": 120,
+            "why": "bir lahmacun yaklaşık 120 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Hamur için un ve su kalemleri ayrı yazıldı; kıyma pişmiş kayıt olduğu için pişme kaybı sayılmadı."
+    },
+    {
+      "key": "kiymali_pide",
+      "name": "Kıymalı pide",
+      "aliases": [
+        "kıymalı kayık pide",
+        "etli pide"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 100
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 55
+          },
+          {
+            "fdc": 171798,
+            "desc": "Beef, ground, 80% lean meat / 20% fat, patty, cooked, pan-broiled",
+            "g": 80
+          },
+          {
+            "fdc": 170001,
+            "desc": "Onions, cooked, boiled, drained, without salt",
+            "g": 30
+          },
+          {
+            "fdc": 170050,
+            "desc": "Tomatoes, red, ripe, cooked",
+            "g": 25
+          },
+          {
+            "fdc": 170428,
+            "desc": "Peppers, sweet, green, cooked, boiled, drained, without salt",
+            "g": 15
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 8
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 8
+          },
+          {
+            "fdc": 2709796,
+            "desc": "Parsley, raw",
+            "g": 3
+          }
+        ],
+        "basis": "tahmin: pide fırını kıymalı kayık pide; 100 g un ve 55 g su (hamur), 80 g pişmiş kıyma, 30 g soğan, 25 g domates, 15 g biber, 8 g yağ, 8 g tereyağı ve 3 g maydanoz"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "meat_pide",
+            "grams": 330,
+            "why": "bir kıymalı pide yaklaşık 330 g; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "dilim",
+          "estimate": {
+            "name": "meat_pide_slice",
+            "grams": 55,
+            "why": "bir pide dilimi (pideyi 6 dilime bölerek) yaklaşık 55 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Hamur için un ve su kalemleri ayrı yazıldı."
+    },
+    {
+      "key": "kasarli_pide",
+      "name": "Kaşarlı pide",
+      "aliases": [
+        "peynirli pide",
+        "kaşarlı kayık pide"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 100
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 55
+          },
+          {
+            "ciqual": 12736,
+            "desc": "Gouda cheese, from cow's milk",
+            "g": 100
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 10
+          },
+          {
+            "fdc": 171287,
+            "desc": "Egg, whole, raw, fresh",
+            "g": 20
+          }
+        ],
+        "basis": "tahmin: pide fırını kaşarlı pide; 100 g un ve 55 g su (hamur), 100 g kaşar peyniri (Gouda kaydı, CIQUAL 12736), 10 g tereyağı ve 20 g yumurta"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "cheese_pide",
+            "grams": 300,
+            "why": "bir kaşarlı pide yaklaşık 300 g; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "dilim",
+          "estimate": {
+            "name": "cheese_pide_slice",
+            "grams": 50,
+            "why": "bir pide dilimi (pideyi 6 dilime bölerek) yaklaşık 50 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Kaşar, katalogun her yerinde CIQUAL 12736 (Gouda, inek sütü) ile hesaplanır: iki kaynakta kaşar kaydı yok, Gouda olgunlaştırılmış yarı sert inek peyniri olarak en yakın karşılıktır."
+    },
+    {
+      "key": "peynirli_gozleme",
+      "name": "Peynirli gözleme",
+      "aliases": [
+        "gözleme",
+        "beyaz peynirli gözleme"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 80
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 40
+          },
+          {
+            "fdc": 173420,
+            "desc": "Cheese, feta",
+            "g": 60
+          },
+          {
+            "fdc": 2709796,
+            "desc": "Parsley, raw",
+            "g": 5
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 8
+          }
+        ],
+        "basis": "tahmin: sacda peynirli gözleme; 80 g un ve 40 g su (hamur), 60 g beyaz peynir, 5 g maydanoz ve 8 g tereyağı"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "cheese_gozleme",
+            "grams": 200,
+            "why": "bir gözleme yaklaşık 200 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Hamur için un ve su kalemleri ayrı yazıldı."
+    },
+    {
+      "key": "ispanakli_gozleme",
+      "name": "Ispanaklı gözleme",
+      "aliases": [
+        "ıspanaklı gözleme"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 80
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 40
+          },
+          {
+            "fdc": 168463,
+            "desc": "Spinach, cooked, boiled, drained, without salt",
+            "g": 100
+          },
+          {
+            "fdc": 173420,
+            "desc": "Cheese, feta",
+            "g": 40
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 12
+          }
+        ],
+        "basis": "tahmin: sacda ıspanaklı gözleme; 80 g un ve 40 g su (hamur), 100 g pişmiş ıspanak, 40 g beyaz peynir ve 12 g yağ"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "spinach_gozleme",
+            "grams": 250,
+            "why": "bir gözleme yaklaşık 250 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Hamur için un ve su kalemleri ayrı yazıldı."
+    },
+    {
+      "key": "patatesli_gozleme",
+      "name": "Patatesli gözleme",
+      "aliases": [
+        "patates gözleme"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 80
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 40
+          },
+          {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "g": 120
+          },
+          {
+            "fdc": 170001,
+            "desc": "Onions, cooked, boiled, drained, without salt",
+            "g": 20
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 12
+          }
+        ],
+        "basis": "tahmin: sacda patatesli gözleme; 80 g un ve 40 g su (hamur), 120 g haşlanmış patates, 20 g soğan ve 12 g yağ"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "potato_gozleme",
+            "grams": 250,
+            "why": "bir gözleme yaklaşık 250 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Hamur için un ve su kalemleri ayrı yazıldı."
+    },
+    {
+      "key": "manti",
+      "name": "Mantı (yoğurtlu)",
+      "aliases": [
+        "yoğurtlu mantı",
+        "kayseri mantısı"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 70
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 30
+          },
+          {
+            "fdc": 171287,
+            "desc": "Egg, whole, raw, fresh",
+            "g": 10
+          },
+          {
+            "fdc": 171798,
+            "desc": "Beef, ground, 80% lean meat / 20% fat, patty, cooked, pan-broiled",
+            "g": 50
+          },
+          {
+            "fdc": 170001,
+            "desc": "Onions, cooked, boiled, drained, without salt",
+            "g": 15
+          },
+          {
+            "fdc": 171284,
+            "desc": "Yogurt, plain, whole milk",
+            "g": 100
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 12
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 5
+          }
+        ],
+        "basis": "tahmin: yoğurtlu ve tereyağlı mantı; 70 g un, 30 g su ve 10 g yumurta (hamur), 50 g pişmiş kıyma, 15 g soğan, üstüne 100 g yoğurt, 12 g tereyağı ve 5 g salça"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 2708766,
+            "desc": "Ravioli, meat-filled, with cream sauce",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 2708766,
+            "desc": "Ravioli, meat-filled, with cream sauce",
+            "portion": "1 cup"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "estimate": {
+            "name": "manti_serving",
+            "grams": 290,
+            "why": "bir porsiyon yoğurtlu mantı yaklaşık 290 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Kap gramı için kremalı soslu etli ravioli kaydının '1 cup' ölçüsü kullanıldı (yoğurtlu mantı benzer yoğunlukta)."
+    },
+    {
+      "key": "katmer",
+      "name": "Katmer",
+      "aliases": [
+        "Gaziantep katmeri",
+        "fıstıklı katmer"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 60
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 25
+          },
+          {
+            "fdc": 170859,
+            "desc": "Cream, fluid, heavy whipping",
+            "g": 40
+          },
+          {
+            "fdc": 170184,
+            "desc": "Nuts, pistachio nuts, raw",
+            "g": 40
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 25
+          },
+          {
+            "fdc": 169655,
+            "desc": "Sugars, granulated",
+            "g": 10
+          }
+        ],
+        "basis": "tahmin: Gaziantep usulü katmer; 60 g un ve 25 g su (hamur), 40 g kaymak yerine krema, 40 g çiğ antep fıstığı, 25 g tereyağı ve 10 g şeker"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "katmer_piece",
+            "grams": 200,
+            "why": "bir porsiyon katmer yaklaşık 200 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Kaymağın FDC karşılığı yok; en yakın yağlı süt ürünü olarak krema kullanıldı."
+    },
+    {
+      "key": "pisi",
+      "name": "Pişi",
+      "aliases": [
+        "pişi (kızarmış hamur)",
+        "tava pişisi"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168894,
+            "desc": "Wheat flour, white, all-purpose, enriched, bleached",
+            "g": 100
+          },
+          {
+            "fdc": 171284,
+            "desc": "Yogurt, plain, whole milk",
+            "g": 40
+          },
+          {
+            "fdc": 173647,
+            "desc": "Beverages, water, tap, drinking",
+            "g": 30
+          },
+          {
+            "fdc": 171287,
+            "desc": "Egg, whole, raw, fresh",
+            "g": 10
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 30
+          }
+        ],
+        "basis": "tahmin: kahvaltılık pişi; 100 g un, 40 g yoğurt, 30 g su, 10 g yumurta ve kızartmada emilen 30 g ayçiçek yağı"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "estimate": {
+            "name": "pisi_piece",
+            "grams": 50,
+            "why": "bir pişi yaklaşık 50 g; adı konmuş tahmin"
+          }
+        },
+        {
+          "unit": "porsiyon",
+          "estimate": {
+            "name": "pisi_serving",
+            "grams": 150,
+            "why": "bir porsiyon 3 pişi yaklaşık 150 g; adı konmuş tahmin"
+          }
+        }
+      ],
+      "note": "Tarif tahminidir. Un FDC beyaz çok amaçlı un kaydı."
+    }
+  ]
+}

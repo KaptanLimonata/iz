@@ -1,0 +1,3 @@
+# build output outside git (local/ is ignored)
+[build]
+target-dir = "../../local/districts-target"

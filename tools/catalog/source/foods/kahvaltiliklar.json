@@ -1,0 +1,246 @@
+{
+  "category": "kahvaltiliklar",
+  "foods": [
+    {
+      "key": "beyaz_peynir",
+      "name": "Beyaz peynir",
+      "aliases": ["peynir", "koyun peyniri", "feta"],
+      "kcal": {"ciqual": 12066, "desc": "Feta cheese, 70% min. from ewe's milk, 30% min. from goat's milk"},
+      "units": [
+        {"unit": "dilim", "default": true, "portion": {"fdc": 173420, "desc": "Cheese, feta", "portion": "wedge (1.33 oz)"}},
+        {"unit": "yemek_kasigi", "container": {"fdc": 173420, "desc": "Cheese, feta", "portion": "cup, crumbled"}}
+      ],
+      "note": "Türk beyaz peynirine en yakın kayıt CIQUAL'daki koyun ve keçi sütlü fetadır (yağlı, salamura). Dilim gramı FDC feta kaydının 38 g'lık dilimi; kaşık gramı ufalanmış fetanın 1 cup ağırlığından."
+    },
+    {
+      "key": "kasar_peyniri",
+      "name": "Kaşar peyniri",
+      "aliases": ["kaşar", "taze kaşar", "eski kaşar"],
+      "kcal": {"ciqual": 12736, "desc": "Gouda cheese, from cow's milk"},
+      "units": [
+        {"unit": "dilim", "default": true, "portion": {"fdc": 2705717, "desc": "Cheese, Gouda or Edam", "portion": "1 slice"}}
+      ],
+      "note": "Kaşarın iki kaynakta birebir kaydı yok; yarı sert, inek sütlü, benzer yağ oranlı Gouda en yakın karşılıktır. Dilim gramı FDC'nin Gouda dilimi (21 g)."
+    },
+    {
+      "key": "siyah_zeytin",
+      "name": "Siyah zeytin",
+      "aliases": ["zeytin", "gemlik zeytini", "yağlı sele zeytin"],
+      "kcal": {"ciqual": 13186, "desc": "Olives, black (average food)"},
+      "units": [
+        {"unit": "adet", "default": true, "portion": {"fdc": 2710090, "desc": "Olives, black", "portion": "1 olive"}}
+      ],
+      "note": "Kalori CIQUAL'ın siyah zeytin ortalaması (yaklaşık 182); salamura konserve zeytinden (FDC, 116) daha yağlıdır ve kahvaltı sofrasındaki yağlı zeytine daha yakındır. Adet gramı FDC'nin tek zeytin ağırlığı."
+    },
+    {
+      "key": "yesil_zeytin",
+      "name": "Yeşil zeytin",
+      "aliases": ["zeytin"],
+      "kcal": {"fdc": 2710089, "desc": "Olives, green"},
+      "units": [
+        {"unit": "adet", "default": true, "portion": {"fdc": 2710089, "desc": "Olives, green", "portion": "1 olive"}}
+      ]
+    },
+    {
+      "key": "haslanmis_yumurta",
+      "name": "Haşlanmış yumurta",
+      "aliases": ["yumurta", "rafadan yumurta", "katı yumurta"],
+      "kcal": {"fdc": 173424, "desc": "Egg, whole, cooked, hard-boiled"},
+      "units": [
+        {"unit": "adet", "default": true, "portion": {"fdc": 173424, "desc": "Egg, whole, cooked, hard-boiled", "portion": "large"}}
+      ],
+      "note": "Katı haşlanmış büyük boy yumurta (50 g)."
+    },
+    {
+      "key": "sahanda_yumurta",
+      "name": "Sahanda yumurta",
+      "aliases": ["göz yumurta", "yağda yumurta"],
+      "kcal": {"fdc": 2707159, "desc": "Egg, whole, fried with butter"},
+      "units": [
+        {"unit": "adet", "default": true, "portion": {"fdc": 2707159, "desc": "Egg, whole, fried with butter", "portion": "1 egg"}}
+      ],
+      "note": "Tereyağında kızarmış tek yumurta (FNDDS kaydı: 55 g). Sıvı yağla yapılırsa kalori çok az değişir (192)."
+    },
+    {
+      "key": "omlet",
+      "name": "Omlet",
+      "aliases": ["yumurta omleti", "çırpılmış yumurta"],
+      "kcal": {"fdc": 2707201, "desc": "Egg omelet or scrambled egg, made with butter"},
+      "units": [
+        {"unit": "porsiyon", "default": true, "portion": {"fdc": 2707201, "desc": "Egg omelet or scrambled egg, made with butter", "portion": "Quantity not specified"}}
+      ],
+      "note": "Tereyağlı sade omlet. Porsiyon FNDDS'in belirtilmemiş miktar ağırlığı (110 g, yaklaşık 2 yumurta)."
+    },
+    {
+      "key": "menemen",
+      "name": "Menemen",
+      "aliases": ["domatesli yumurta", "biberli yumurta"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 171287, "desc": "Egg, whole, raw, fresh", "g": 100},
+          {"fdc": 2709719, "desc": "Tomatoes, raw", "g": 100},
+          {"fdc": 170427, "desc": "Peppers, sweet, green, raw", "g": 30},
+          {"fdc": 171017, "desc": "Oil, sunflower, linoleic (less than 60%)", "g": 15}
+        ],
+        "basis": "tahmin: ev usulü soğansız menemen, 2 yumurtalık porsiyon; pişmiş hâldeki gramlar (domates ve biber pişerken suyunu kaybeder, 1 porsiyon yaklaşık 245 g), 1 yemek kaşığı ayçiçek yağı"
+      },
+      "units": [
+        {"unit": "porsiyon", "default": true, "estimate": {"name": "menemen_2_yumurtalik", "grams": 245, "why": "tahmin: 2 yumurta, 100 g pişmiş domates, 30 g biber ve 15 g yağ toplamı; tek kişilik tavada servis"}},
+        {"unit": "yemek_kasigi", "container": {"fdc": 172187, "desc": "Egg, whole, cooked, scrambled", "portion": "cup"}}
+      ],
+      "note": "Kaşık gramı FDC'nin pişmiş çırpılmış yumurta kaydının 1 cup ağırlığından (benzer yoğunluk)."
+    },
+    {
+      "key": "sucuklu_yumurta",
+      "name": "Sucuklu yumurta",
+      "aliases": ["sucuklu", "sucuk yumurta"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 171287, "desc": "Egg, whole, raw, fresh", "g": 100},
+          {"ciqual": 30300, "desc": "Dry sausage", "g": 40},
+          {"fdc": 173410, "desc": "Butter, salted", "g": 5}
+        ],
+        "basis": "tahmin: 2 yumurta, 40 g sucuk (yaklaşık 6 dilim) ve 1 çay kaşığı tereyağı; sucuğun yağı yumurtaya geçtiği için ek yağ azdır"
+      },
+      "units": [
+        {"unit": "porsiyon", "default": true, "estimate": {"name": "sucuklu_yumurta_2_yumurtalik", "grams": 145, "why": "tahmin: 100 g yumurta, 40 g sucuk ve 5 g tereyağı toplamı"}}
+      ],
+      "note": "Sucuk için CIQUAL'ın kuru sosisi (418) kullanıldı; Türk sucuğu baharatlı kuru et sucuğudur, kayıt yaklaşık bir karşılıktır."
+    },
+    {
+      "key": "sucuk",
+      "name": "Sucuk",
+      "aliases": ["kuru sucuk", "dana sucuk"],
+      "kcal": {"ciqual": 30300, "desc": "Dry sausage"},
+      "units": [
+        {"unit": "porsiyon", "default": true, "estimate": {"name": "sucuk_porsiyon", "grams": 40, "why": "tahmin: kahvaltıda kızartılmış yaklaşık 6 ince dilim, 40 g"}},
+        {"unit": "dilim", "estimate": {"name": "sucuk_dilim", "grams": 7, "why": "tahmin: yaklaşık 7 mm kalınlığında bir sucuk dilimi, 7 g"}}
+      ],
+      "note": "CIQUAL'ın kuru sosisi (418 kcal); Türk sucuğuna yaklaşık bir karşılık, gerçek sucuk yağ oranına göre biraz daha yüksek olabilir."
+    },
+    {
+      "key": "bal",
+      "name": "Bal",
+      "aliases": ["çiçek balı", "petek balı"],
+      "kcal": {"fdc": 169640, "desc": "Honey"},
+      "units": [
+        {"unit": "yemek_kasigi", "default": true, "container": {"fdc": 169640, "desc": "Honey", "portion": "cup"}},
+        {"unit": "tatli_kasigi", "container": {"fdc": 169640, "desc": "Honey", "portion": "cup"}},
+        {"unit": "cay_kasigi", "container": {"fdc": 169640, "desc": "Honey", "portion": "cup"}}
+      ]
+    },
+    {
+      "key": "recel",
+      "name": "Reçel",
+      "aliases": ["kayısı reçeli", "çilek reçeli", "vişne reçeli", "marmelat"],
+      "kcal": {"fdc": 169641, "desc": "Jams and preserves"},
+      "units": [
+        {"unit": "yemek_kasigi", "default": true, "estimate": {"name": "recel_yemek_kasigi", "grams": 20, "why": "FDC 169641 kaydının 'tbsp' porsiyonu 20 g; reçelin yoğunluğu 1,3 g/ml olduğu için cup yerine bu değer alındı"}},
+        {"unit": "tatli_kasigi", "estimate": {"name": "recel_tatli_kasigi", "grams": 13, "why": "yemek kaşığı gramının 10/15'i (20 g x 10/15)"}},
+        {"unit": "cay_kasigi", "estimate": {"name": "recel_cay_kasigi", "grams": 7, "why": "yemek kaşığı gramının 5/15'i (20 g x 5/15)"}}
+      ],
+      "note": "Meyve türünden bağımsız genel reçel kaydı (278 kcal); yüksek şekerli ev reçelleri benzer aralıktadır."
+    },
+    {
+      "key": "tereyagi",
+      "name": "Tereyağı",
+      "aliases": ["tereyağ", "yayık tereyağı"],
+      "kcal": {"fdc": 173410, "desc": "Butter, salted"},
+      "units": [
+        {"unit": "yemek_kasigi", "default": true, "container": {"fdc": 173410, "desc": "Butter, salted", "portion": "cup"}},
+        {"unit": "tatli_kasigi", "container": {"fdc": 173410, "desc": "Butter, salted", "portion": "cup"}},
+        {"unit": "cay_kasigi", "container": {"fdc": 173410, "desc": "Butter, salted", "portion": "cup"}}
+      ]
+    },
+    {
+      "key": "kaymak",
+      "name": "Kaymak",
+      "aliases": ["afyon kaymağı", "manda kaymağı"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 170859, "desc": "Cream, fluid, heavy whipping", "g": 80},
+          {"fdc": 173410, "desc": "Butter, salted", "g": 20}
+        ],
+        "basis": "tahmin: kaymak yaklaşık yüzde 40-50 yağlı koyulaştırılmış krema; yüzde 80 yağlı krema ve yüzde 20 tereyağı karışımı ile yaklaşık bir değer (iki kaynakta kaymak kaydı yok)"
+      },
+      "units": [
+        {"unit": "yemek_kasigi", "default": true, "container": {"fdc": 170859, "desc": "Cream, fluid, heavy whipping", "portion": "cup, fluid (yields 2 cups whipped)"}},
+        {"unit": "tatli_kasigi", "container": {"fdc": 170859, "desc": "Cream, fluid, heavy whipping", "portion": "cup, fluid (yields 2 cups whipped)"}}
+      ],
+      "note": "Kaşık gramı sıvı kremanın 1 cup ağırlığından (yoğunluk yaklaşık 1 g/ml)."
+    },
+    {
+      "key": "tahin",
+      "name": "Tahin",
+      "aliases": ["susam ezmesi", "susam tahini"],
+      "kcal": {"fdc": 170189, "desc": "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)"},
+      "units": [
+        {"unit": "yemek_kasigi", "default": true, "estimate": {"name": "tahin_yemek_kasigi", "grams": 15, "why": "FDC 170189 kaydının 'tbsp' porsiyonu 15 g"}},
+        {"unit": "tatli_kasigi", "estimate": {"name": "tahin_tatli_kasigi", "grams": 10, "why": "yemek kaşığı gramının 10/15'i (15 g x 10/15)"}},
+        {"unit": "cay_kasigi", "estimate": {"name": "tahin_cay_kasigi", "grams": 5, "why": "yemek kaşığı gramının 5/15'i (15 g x 5/15)"}}
+      ],
+      "note": "Kavrulmuş susamdan yapılan tahin (en yaygın tür)."
+    },
+    {
+      "key": "pekmez",
+      "name": "Pekmez",
+      "aliases": ["üzüm pekmezi", "dut pekmezi", "harnup pekmezi"],
+      "kcal": {"fdc": 168820, "desc": "Molasses"},
+      "units": [
+        {"unit": "yemek_kasigi", "default": true, "container": {"fdc": 168820, "desc": "Molasses", "portion": "cup"}},
+        {"unit": "tatli_kasigi", "container": {"fdc": 168820, "desc": "Molasses", "portion": "cup"}},
+        {"unit": "cay_kasigi", "container": {"fdc": 168820, "desc": "Molasses", "portion": "cup"}}
+      ],
+      "note": "İki kaynakta üzüm pekmezi kaydı yok; FDC'nin melas (şeker kamışı pekmezi) kaydı yoğunluk ve şeker oranı bakımından en yakın karşılıktır (290 kcal)."
+    },
+    {
+      "key": "tahin_pekmez",
+      "name": "Tahin pekmez",
+      "aliases": ["pekmez tahin", "tahinli pekmez"],
+      "kcal": {
+        "recipe": [
+          {"fdc": 170189, "desc": "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)", "g": 50},
+          {"fdc": 168820, "desc": "Molasses", "g": 50}
+        ],
+        "basis": "tahmin: tahin ve pekmez eşit ağırlıkta (1:1) karıştırılır; kahvaltı karışımı"
+      },
+      "units": [
+        {"unit": "yemek_kasigi", "default": true, "container": {"fdc": 168820, "desc": "Molasses", "portion": "cup"}},
+        {"unit": "tatli_kasigi", "container": {"fdc": 168820, "desc": "Molasses", "portion": "cup"}}
+      ],
+      "note": "Kaşık gramı pekmezin 1 cup ağırlığından; karışım pekmeze yakın yoğunluktadır."
+    },
+    {
+      "key": "findik_kremasi",
+      "name": "Fındık kreması",
+      "aliases": ["çikolatalı krema", "nutella", "kakaolu fındık kreması", "sürülebilir çikolata"],
+      "kcal": {"fdc": 2710289, "desc": "Chocolate hazelnut spread"},
+      "units": [
+        {"unit": "yemek_kasigi", "default": true, "estimate": {"name": "krema_yemek_kasigi", "grams": 20, "why": "FDC 2710289 kaydının '1 tablespoon' porsiyonu 20 g"}},
+        {"unit": "tatli_kasigi", "estimate": {"name": "krema_tatli_kasigi", "grams": 13, "why": "yemek kaşığı gramının 10/15'i (20 g x 10/15)"}},
+        {"unit": "cay_kasigi", "estimate": {"name": "krema_cay_kasigi", "grams": 7, "why": "yemek kaşığı gramının 5/15'i (20 g x 5/15)"}}
+      ],
+      "note": "Kakaolu fındık kreması genel kaydı (539 kcal); marka değil tür kaydıdır."
+    },
+    {
+      "key": "domates",
+      "name": "Domates",
+      "aliases": ["taze domates", "salkım domates"],
+      "kcal": {"fdc": 2709719, "desc": "Tomatoes, raw"},
+      "units": [
+        {"unit": "adet", "default": true, "portion": {"fdc": 2709719, "desc": "Tomatoes, raw", "portion": "1 whole"}},
+        {"unit": "dilim", "portion": {"fdc": 2709719, "desc": "Tomatoes, raw", "portion": "1 slice"}}
+      ]
+    },
+    {
+      "key": "salatalik",
+      "name": "Salatalık",
+      "aliases": ["hıyar", "taze salatalık"],
+      "kcal": {"fdc": 2709784, "desc": "Cucumber, raw"},
+      "units": [
+        {"unit": "adet", "default": true, "estimate": {"name": "salatalik_orta_boy", "grams": 150, "why": "tahmin: Türkiye'de sofralık orta boy salatalık yaklaşık 150 g"}},
+        {"unit": "dilim", "portion": {"fdc": 2709784, "desc": "Cucumber, raw", "portion": "1 piece/slice"}}
+      ]
+    }
+  ]
+}

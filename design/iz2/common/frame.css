@@ -1,0 +1,89 @@
+/* Preview chrome shared by the three directions: desk, phone frame, side panel, notification shade.
+   Only the inside of .screen is design; everything else is the preview's own furniture. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  background: #050506; color: #c9c9cf; overflow: hidden;
+  font: 13px/1.45 "Plex Sans", system-ui, sans-serif;
+  display: flex; align-items: center; justify-content: center; gap: 40px;
+}
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+
+/* ---- desk side panel (not part of the design) ---- */
+.desk { width: 300px; max-height: 92vh; display: flex; flex-direction: column; gap: 14px; }
+.desk h1 { font: 600 20px/1.2 "Barlow", sans-serif; color: #f2f2f4; }
+.desk .sub { color: #8a8a94; font-size: 12px; }
+.desk .about { color: #b5b5bd; font-size: 12.5px; }
+.desk .flows { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.desk .flows button { text-align: left; padding: 7px 9px; border: 1px solid #26262c; border-radius: 8px; color: #d8d8de; font-size: 12px; }
+.desk .flows button:hover { border-color: #55555f; background: #111114; }
+.desk .nav { display: flex; gap: 10px; font-size: 12px; }
+.desk .nav a { color: #9a9aa6; }
+.desk .nav a.on { color: #f2f2f4; text-decoration: none; }
+.desk .log { flex: 1; min-height: 120px; overflow: auto; border-top: 1px solid #1d1d22; padding-top: 8px;
+  font: 11px/1.5 "Plex Mono", monospace; color: #8d8d98; }
+.desk .log div { white-space: pre-wrap; }
+.desk .log .hap { color: #c6b8ff; }
+.desk .log .snd { color: #9fd6c8; }
+.desk .hint { font-size: 11.5px; color: #77777f; }
+
+/* ---- phone ---- */
+.phone-wrap { position: relative; transform-origin: center center; }
+.phone {
+  width: 427px; height: 924px; padding: 10px; border-radius: 46px;
+  background: linear-gradient(160deg, #26262b, #0d0d0f 40%, #1a1a1e);
+  box-shadow: 0 0 0 1px #2c2c31, 0 40px 120px rgba(0,0,0,.8);
+}
+.phone.buzz { animation: buzz 60ms linear infinite; }
+@keyframes buzz { 0% { transform: translate(0,0); } 25% { transform: translate(1px,-1px); } 50% { transform: translate(-1px,1px); } 75% { transform: translate(1px,1px); } }
+.screen {
+  position: relative; width: 407px; height: 904px; border-radius: 37px; overflow: hidden;
+  background: #000; isolation: isolate; user-select: none; -webkit-user-select: none;
+}
+.punch { position: absolute; top: 12px; left: 50%; width: 11px; height: 11px; margin-left: -5px; border-radius: 50%; background: #000; box-shadow: 0 0 0 1px #111; z-index: 60; }
+.statusbar { position: absolute; top: 0; left: 0; right: 0; height: 36px; padding: 10px 26px 0; display: flex; justify-content: space-between;
+  font: 500 13px/1 "Plex Sans", sans-serif; color: rgba(255,255,255,.86); z-index: 50; pointer-events: none; }
+.statusbar .icons { display: flex; gap: 6px; align-items: center; }
+.statusbar .bat { width: 22px; height: 11px; border: 1.4px solid currentColor; border-radius: 3px; position: relative; }
+.statusbar .bat::after { content: ""; position: absolute; inset: 1.5px; right: 6px; background: currentColor; border-radius: 1px; }
+.statusbar .sig { width: 14px; height: 11px; background: linear-gradient(to top right, currentColor 50%, transparent 50%); }
+.pull-zone { position: absolute; top: 0; left: 0; right: 0; height: 40px; z-index: 55; cursor: ns-resize; }
+.gesture-bar { position: absolute; bottom: 8px; left: 50%; width: 120px; height: 4px; margin-left: -60px; border-radius: 2px; background: rgba(255,255,255,.55); z-index: 50; pointer-events: none; }
+
+/* ---- Android notification shade mock (system UI, not ours: only the card's accent is ours) ---- */
+.shade { position: absolute; inset: 0; z-index: 70; pointer-events: none; }
+.shade .sh-dim { position: absolute; inset: 0; background: rgba(0,0,0,.55); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); opacity: 0; transition: opacity .28s; }
+.shade .sh-panel { position: absolute; left: 0; right: 0; top: 0; padding: 44px 12px 18px; transform: translateY(-105%); transition: transform .38s cubic-bezier(.16,1,.3,1); }
+.shade.open { pointer-events: auto; }
+.shade.open .sh-dim { opacity: 1; }
+.shade.open .sh-panel { transform: none; }
+.shade .sh-clock { font: 300 44px/1 "Plex Sans", sans-serif; color: #fff; padding: 6px 10px 2px; }
+.shade .sh-date { font: 400 13px/1 "Plex Sans", sans-serif; color: rgba(255,255,255,.7); padding: 4px 10px 16px; }
+.shade .sh-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 0 4px 16px; }
+.shade .sh-tiles i { height: 52px; border-radius: 18px; background: rgba(255,255,255,.08); }
+.shade .sh-tiles i:nth-child(1) { background: rgba(255,255,255,.18); }
+.ncard { background: rgba(30,30,34,.94); border-radius: 22px; padding: 14px 16px 12px; margin: 0 4px 8px; color: #eee; font-family: "Plex Sans", sans-serif;
+  transition: transform .3s cubic-bezier(.16,1,.3,1), opacity .25s; }
+.ncard.colorized { color: #fff; }
+.ncard .nc-head { display: flex; align-items: center; gap: 7px; font-size: 11.5px; color: rgba(255,255,255,.62); }
+.ncard .nc-icon { width: 18px; height: 18px; border-radius: 50%; display: grid; place-items: center; }
+.ncard .nc-icon svg { width: 11px; height: 11px; }
+.ncard .nc-title { font-size: 15px; font-weight: 500; margin-top: 8px; }
+.ncard .nc-text { font-size: 13px; opacity: .78; margin-top: 2px; }
+.ncard .nc-actions { display: flex; gap: 8px; margin-top: 12px; }
+.ncard .nc-actions button { padding: 8px 16px; border-radius: 18px; font-size: 13px; font-weight: 500; background: rgba(255,255,255,.12); }
+.ncard.leave { transform: translateX(110%); opacity: 0; }
+.ncard.swipe-back { animation: back .5s cubic-bezier(.16,1,.3,1); }
+@keyframes back { from { transform: translateX(-30%); opacity: 0; } to { transform: none; opacity: 1; } }
+.shade .sh-grip { width: 36px; height: 4px; border-radius: 2px; background: rgba(255,255,255,.4); margin: 10px auto 0; }
+
+/* heads-up toast for an arriving notification */
+.headsup { position: absolute; left: 10px; right: 10px; top: 34px; z-index: 65; transform: translateY(-140%); transition: transform .42s cubic-bezier(.16,1,.3,1); }
+.headsup.on { transform: none; }
+.headsup .ncard { margin: 0; box-shadow: 0 10px 40px rgba(0,0,0,.6); cursor: pointer; }
+
+@media (max-width: 780px) { .desk { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 120ms !important; }
+}

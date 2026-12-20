@@ -1,0 +1,683 @@
+{
+  "category": "pilav_makarna",
+  "foods": [
+    {
+      "key": "makarna",
+      "name": "Makarna",
+      "aliases": [
+        "kuskus",
+        "kelebek",
+        "burgu",
+        "fiyonk",
+        "spagetti",
+        "erişte",
+        "penne",
+        "arpa şehriye"
+      ],
+      "kcal": {
+        "fdc": 169737,
+        "desc": "Pasta, cooked, enriched, without added salt"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 169737,
+            "desc": "Pasta, cooked, enriched, without added salt",
+            "portion": "cup spaghetti not packed"
+          }
+        },
+        {
+          "unit": "buyuk_tabak",
+          "container": {
+            "fdc": 169737,
+            "desc": "Pasta, cooked, enriched, without added salt",
+            "portion": "cup spaghetti not packed"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 169737,
+            "desc": "Pasta, cooked, enriched, without added salt",
+            "portion": "cup spaghetti not packed"
+          }
+        }
+      ],
+      "note": "Bütün makarna şekilleri tek yemektir, şekil adları eşanlamdır. Kalori FDC'nin pişmiş makarna kaydından (169737). Kap gramı spagettinin sıkıştırılmamış 1 cup ağırlığından (124 g)."
+    },
+    {
+      "key": "pirinc_pilavi",
+      "name": "Pirinç pilavı",
+      "aliases": [
+        "pilav"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 500
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 15
+          }
+        ],
+        "basis": "tahmin: ev usulü tereyağlı pilav; 1 su bardağı pirinçten yaklaşık 500 g pişmiş pirinç ve 1 yemek kaşığı (15 g) tereyağı"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "portion": "cup"
+          }
+        }
+      ]
+    },
+    {
+      "key": "bulgur_pilavi",
+      "name": "Bulgur pilavı",
+      "aliases": [
+        "bulgur"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 170287,
+            "desc": "Bulgur, cooked",
+            "g": 450
+          },
+          {
+            "fdc": 171017,
+            "desc": "Oil, sunflower, linoleic (less than 60%)",
+            "g": 14
+          },
+          {
+            "fdc": 170459,
+            "desc": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+            "g": 16
+          }
+        ],
+        "basis": "tahmin: ev usulü salçalı bulgur pilavı; 1 su bardağı bulgurdan yaklaşık 450 g pişmiş bulgur, 1 yemek kaşığı yağ ve 1 yemek kaşığı domates salçası"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 170287,
+            "desc": "Bulgur, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 170287,
+            "desc": "Bulgur, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 170287,
+            "desc": "Bulgur, cooked",
+            "portion": "cup"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sehriyeli_pilav",
+      "name": "Şehriyeli pilav",
+      "aliases": [
+        "şehriye pilavı",
+        "tel şehriyeli pilav"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 400
+          },
+          {
+            "fdc": 169737,
+            "desc": "Pasta, cooked, enriched, without added salt",
+            "g": 100
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 15
+          }
+        ],
+        "basis": "tahmin: ev usulü şehriyeli pirinç pilavı; 400 g pişmiş pirinç, 100 g pişmiş şehriye (FDC'de şehriye yok, pişmiş makarna kaydı alındı) ve 1 yemek kaşığı (15 g) tereyağı"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Kap gramı pişmiş pirinç pilavının 1 cup ağırlığından."
+    },
+    {
+      "key": "sebzeli_pilav",
+      "name": "Sebzeli pilav",
+      "aliases": [
+        "bezelyeli havuçlu pilav"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 400
+          },
+          {
+            "fdc": 170420,
+            "desc": "Peas, green, cooked, boiled, drained, without salt",
+            "g": 60
+          },
+          {
+            "fdc": 170394,
+            "desc": "Carrots, cooked, boiled, drained, without salt",
+            "g": 60
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 15
+          }
+        ],
+        "basis": "tahmin: 400 g pişmiş pirinç, 60 g haşlanmış bezelye, 60 g haşlanmış havuç ve 1 yemek kaşığı (15 g) tereyağı"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Kap gramı pişmiş pirinç pilavının 1 cup ağırlığından."
+    },
+    {
+      "key": "nohutlu_pilav",
+      "name": "Nohutlu pilav",
+      "aliases": [
+        "pilav üstü nohut"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "g": 400
+          },
+          {
+            "fdc": 173757,
+            "desc": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+            "g": 100
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 15
+          }
+        ],
+        "basis": "tahmin: 400 g pişmiş pirinç, 100 g haşlanmış nohut ve 1 yemek kaşığı (15 g) tereyağı"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 168878,
+            "desc": "Rice, white, long-grain, regular, enriched, cooked",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Kap gramı pişmiş pirinç pilavının 1 cup ağırlığından."
+    },
+    {
+      "key": "esmer_pirinc_pilavi",
+      "name": "Esmer pirinç",
+      "aliases": [
+        "esmer pirinç pilavı",
+        "kahverengi pirinç"
+      ],
+      "kcal": {
+        "fdc": 169704,
+        "desc": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 169704,
+            "desc": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 169704,
+            "desc": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 169704,
+            "desc": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Sade haşlanmış esmer (kepekli) uzun taneli pirinç."
+    },
+    {
+      "key": "firin_makarna",
+      "name": "Fırın makarna",
+      "aliases": [
+        "peynirli fırın makarna",
+        "sütlü fırın makarna"
+      ],
+      "kcal": {
+        "recipe": [
+          {
+            "fdc": 169737,
+            "desc": "Pasta, cooked, enriched, without added salt",
+            "g": 300
+          },
+          {
+            "fdc": 171265,
+            "desc": "Milk, whole, 3.25% milkfat, with added vitamin D",
+            "g": 150
+          },
+          {
+            "fdc": 171287,
+            "desc": "Egg, whole, raw, fresh",
+            "g": 50
+          },
+          {
+            "ciqual": 12736,
+            "desc": "Gouda cheese, from cow's milk",
+            "g": 60
+          },
+          {
+            "fdc": 173410,
+            "desc": "Butter, salted",
+            "g": 10
+          }
+        ],
+        "basis": "tahmin: ev usulü sütlü, yumurtalı, peynirli fırın makarna; 300 g pişmiş makarna, 150 g süt, 1 yumurta (50 g), 60 g kaşar (Gouda kaydı, CIQUAL 12736), 10 g tereyağı"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 169737,
+            "desc": "Pasta, cooked, enriched, without added salt",
+            "portion": "cup spaghetti not packed"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 169737,
+            "desc": "Pasta, cooked, enriched, without added salt",
+            "portion": "cup spaghetti not packed"
+          }
+        }
+      ],
+      "note": "Kap gramı pişmiş makarnanın 1 cup (spagetti, sıkıştırılmamış) ağırlığından; fırında sıkılaşan makarna biraz daha ağırdır. Kaşar, katalogun her yerinde CIQUAL 12736 (Gouda, inek sütü) ile hesaplanır: iki kaynakta kaşar kaydı yok, Gouda olgunlaştırılmış yarı sert inek peyniri olarak en yakın karşılıktır."
+    },
+    {
+      "key": "yulaf_ezmesi",
+      "name": "Yulaf ezmesi",
+      "aliases": [
+        "yulaf",
+        "yulaf ruşeym"
+      ],
+      "kcal": {
+        "fdc": 169705,
+        "desc": "Oats (Includes foods for USDA's Food Distribution Program)"
+      },
+      "units": [
+        {
+          "unit": "yemek_kasigi",
+          "default": true,
+          "container": {
+            "fdc": 169705,
+            "desc": "Oats (Includes foods for USDA's Food Distribution Program)",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 169705,
+            "desc": "Oats (Includes foods for USDA's Food Distribution Program)",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 169705,
+            "desc": "Oats (Includes foods for USDA's Food Distribution Program)",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Kuru, pişmemiş yulaf ezmesi (suyla pişince ağırlığı yaklaşık 2,5 katına çıkar; pişmiş hâli için 'Yulaf lapası')."
+    },
+    {
+      "key": "yulaf_lapasi",
+      "name": "Yulaf lapası",
+      "aliases": [
+        "pişmiş yulaf",
+        "porridge"
+      ],
+      "kcal": {
+        "fdc": 173905,
+        "desc": "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 171662,
+            "desc": "Cereals, oats, instant, fortified, plain, prepared with water (boiling water added or microwaved)",
+            "portion": "cup, cooked"
+          }
+        },
+        {
+          "unit": "tabak",
+          "container": {
+            "fdc": 171662,
+            "desc": "Cereals, oats, instant, fortified, plain, prepared with water (boiling water added or microwaved)",
+            "portion": "cup, cooked"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 171662,
+            "desc": "Cereals, oats, instant, fortified, plain, prepared with water (boiling water added or microwaved)",
+            "portion": "cup, cooked"
+          }
+        }
+      ],
+      "note": "Suyla pişmiş yulaf ezmesi. Kalori düzenli yulaf kaydından; kap gramı hazır yulafın 'cup, cooked' ağırlığından (düzenli yulaf kaydında cup ölçüsü iki kez geçtiği için seçilemez). Süt ya da şeker eklenmedi."
+    },
+    {
+      "key": "misir_gevregi",
+      "name": "Mısır gevreği",
+      "aliases": [
+        "cornflakes",
+        "gevrek"
+      ],
+      "kcal": {
+        "fdc": 174648,
+        "desc": "Cereals ready-to-eat, RALSTON Corn Flakes"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 174648,
+            "desc": "Cereals ready-to-eat, RALSTON Corn Flakes",
+            "portion": "cup (1 NLEA serving)"
+          }
+        },
+        {
+          "unit": "su_bardagi",
+          "container": {
+            "fdc": 174648,
+            "desc": "Cereals ready-to-eat, RALSTON Corn Flakes",
+            "portion": "cup (1 NLEA serving)"
+          }
+        }
+      ],
+      "note": "Sütsüz, kuru mısır gevreği; kap gramı 1 cup'lık porsiyon ağırlığından (28 g)."
+    },
+    {
+      "key": "karabugday",
+      "name": "Karabuğday",
+      "aliases": [
+        "karabuğday pilavı"
+      ],
+      "kcal": {
+        "fdc": 170686,
+        "desc": "Buckwheat groats, roasted, cooked"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 170686,
+            "desc": "Buckwheat groats, roasted, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 170686,
+            "desc": "Buckwheat groats, roasted, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 170686,
+            "desc": "Buckwheat groats, roasted, cooked",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Kavrulmuş karabuğday (kasha) tanesi, haşlanmış."
+    },
+    {
+      "key": "kinoa",
+      "name": "Kinoa",
+      "aliases": [
+        "kinoa pilavı"
+      ],
+      "kcal": {
+        "fdc": 168917,
+        "desc": "Quinoa, cooked"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 168917,
+            "desc": "Quinoa, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 168917,
+            "desc": "Quinoa, cooked",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 168917,
+            "desc": "Quinoa, cooked",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Haşlanmış kinoa."
+    },
+    {
+      "key": "patates_puresi",
+      "name": "Patates püresi",
+      "aliases": [
+        "püre"
+      ],
+      "kcal": {
+        "fdc": 168555,
+        "desc": "Potatoes, mashed, home-prepared, whole milk and butter added"
+      },
+      "units": [
+        {
+          "unit": "tabak",
+          "default": true,
+          "container": {
+            "fdc": 168555,
+            "desc": "Potatoes, mashed, home-prepared, whole milk and butter added",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 168555,
+            "desc": "Potatoes, mashed, home-prepared, whole milk and butter added",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 168555,
+            "desc": "Potatoes, mashed, home-prepared, whole milk and butter added",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Süt ve tereyağlı ev yapımı patates püresi."
+    },
+    {
+      "key": "haslanmis_patates",
+      "name": "Haşlanmış patates",
+      "aliases": [
+        "patates haşlama"
+      ],
+      "kcal": {
+        "fdc": 170440,
+        "desc": "Potatoes, boiled, cooked without skin, flesh, without salt"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "portion": "medium (2-1/4\" to 3-1/4\" dia.)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 170440,
+            "desc": "Potatoes, boiled, cooked without skin, flesh, without salt",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Kabuğu soyulmuş, tuzsuz haşlanmış patates; adet orta boy patates (167 g), kase küp doğranmış patatesin 1 cup ağırlığından."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+/* Local, embeddable fonts (licences in ../fonts/; see README "Yazı tipleri"). */
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Barlow"; src: url("../fonts/Barlow-SemiBold.ttf") format("truetype"); font-weight: 600; }
+@font-face { font-family: "Barlow Condensed"; src: url("../fonts/BarlowCondensed-SemiBold.ttf") format("truetype"); font-weight: 600; }
+@font-face { font-family: "Plex Sans"; src: url("../fonts/IBMPlexSans-Var.ttf") format("truetype"); font-weight: 100 700; }
+@font-face { font-family: "Plex Mono"; src: url("../fonts/IBMPlexMono-Light.ttf") format("truetype"); font-weight: 300; }
+@font-face { font-family: "Hack"; src: url("../fonts/Hack-Regular.ttf") format("truetype"); font-weight: 400; }

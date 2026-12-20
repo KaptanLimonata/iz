@@ -1,0 +1,685 @@
+{
+  "category": "meyveler",
+  "foods": [
+    {
+      "key": "elma",
+      "name": "Elma",
+      "aliases": [],
+      "kcal": {
+        "fdc": 171688,
+        "desc": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 171688,
+            "desc": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+            "portion": "medium (3\" dia)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 171688,
+            "desc": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+            "portion": "cup slices"
+          }
+        }
+      ],
+      "note": "Kalori ve ağırlık FDC'nin kabuklu çiğ elma kaydından. Kase, dilimlenmiş elmanın 1 cup ağırlığından."
+    },
+    {
+      "key": "armut",
+      "name": "Armut",
+      "aliases": [],
+      "kcal": {
+        "fdc": 169118,
+        "desc": "Pears, raw"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 169118,
+            "desc": "Pears, raw",
+            "portion": "medium"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 169118,
+            "desc": "Pears, raw",
+            "portion": "cup, slices"
+          }
+        }
+      ]
+    },
+    {
+      "key": "muz",
+      "name": "Muz",
+      "aliases": [],
+      "kcal": {
+        "fdc": 173944,
+        "desc": "Bananas, raw"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 173944,
+            "desc": "Bananas, raw",
+            "portion": "medium (7\" to 7-7/8\" long)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 173944,
+            "desc": "Bananas, raw",
+            "portion": "cup, sliced"
+          }
+        }
+      ],
+      "note": "FDC'nin muz ağırlıkları kabuksuz yenen kısımdır; kabuğu ile tartılan muzun gramı daha büyüktür."
+    },
+    {
+      "key": "portakal",
+      "name": "Portakal",
+      "aliases": [],
+      "kcal": {
+        "fdc": 169097,
+        "desc": "Oranges, raw, all commercial varieties"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 169097,
+            "desc": "Oranges, raw, all commercial varieties",
+            "portion": "fruit (2-5/8\" dia)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 169097,
+            "desc": "Oranges, raw, all commercial varieties",
+            "portion": "cup, sections"
+          }
+        }
+      ],
+      "note": "Adet ağırlığı FDC'nin kabuğu soyulmuş portakal ölçüsüdür."
+    },
+    {
+      "key": "mandalina",
+      "name": "Mandalina",
+      "aliases": [],
+      "kcal": {
+        "fdc": 169105,
+        "desc": "Tangerines, (mandarin oranges), raw"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 169105,
+            "desc": "Tangerines, (mandarin oranges), raw",
+            "portion": "medium (2-1/2\" dia)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 169105,
+            "desc": "Tangerines, (mandarin oranges), raw",
+            "portion": "cup, sections"
+          }
+        }
+      ]
+    },
+    {
+      "key": "uzum",
+      "name": "Üzüm",
+      "aliases": [],
+      "kcal": {
+        "fdc": 174683,
+        "desc": "Grapes, red or green (European type, such as Thompson seedless), raw"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 174683,
+            "desc": "Grapes, red or green (European type, such as Thompson seedless), raw",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 174683,
+            "desc": "Grapes, red or green (European type, such as Thompson seedless), raw",
+            "portion": "grapes"
+          }
+        }
+      ],
+      "note": "Adet tek üzüm tanesidir (FDC'nin 10 tane = 49 g ölçüsünün onda biri). Kalori çekirdeksiz Avrupa türü üzüm kaydından."
+    },
+    {
+      "key": "karpuz",
+      "name": "Karpuz",
+      "aliases": [],
+      "kcal": {
+        "fdc": 167765,
+        "desc": "Watermelon, raw"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "portion": {
+            "fdc": 167765,
+            "desc": "Watermelon, raw",
+            "portion": "wedge (approx 1/16 of melon)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 167765,
+            "desc": "Watermelon, raw",
+            "portion": "cup, diced"
+          }
+        }
+      ],
+      "note": "Dilim FDC'nin karpuzun 1/16'sı ölçüsüdür (kabuksuz yenen kısım ağırlığı); kullanıcının dilimi farklıysa düzenlenebilir."
+    },
+    {
+      "key": "kavun",
+      "name": "Kavun",
+      "aliases": [],
+      "kcal": {
+        "fdc": 169092,
+        "desc": "Melons, cantaloupe, raw"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "portion": {
+            "fdc": 169092,
+            "desc": "Melons, cantaloupe, raw",
+            "portion": "wedge, large (1/8 of large melon)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 169092,
+            "desc": "Melons, cantaloupe, raw",
+            "portion": "cup, cubes"
+          }
+        }
+      ],
+      "note": "FDC'de Türk kavunu yok; en yakın karşılık kantalup (cantaloupe) kavunudur. Dilim, büyük kavunun 1/8'i (yenen kısım)."
+    },
+    {
+      "key": "cilek",
+      "name": "Çilek",
+      "aliases": [],
+      "kcal": {
+        "fdc": 167762,
+        "desc": "Strawberries, raw"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 167762,
+            "desc": "Strawberries, raw",
+            "portion": "cup, whole"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 167762,
+            "desc": "Strawberries, raw",
+            "portion": "medium (1-1/4\" dia)"
+          }
+        }
+      ]
+    },
+    {
+      "key": "kiraz",
+      "name": "Kiraz",
+      "aliases": [],
+      "kcal": {
+        "fdc": 171719,
+        "desc": "Cherries, sweet, raw"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 171719,
+            "desc": "Cherries, sweet, raw",
+            "portion": "cup, without pits"
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 171719,
+            "desc": "Cherries, sweet, raw",
+            "portion": "cherry"
+          }
+        }
+      ],
+      "note": "Kalori çekirdeksiz yenen kısım içindir; adet ağırlığı FDC'nin tek kiraz ölçüsüdür."
+    },
+    {
+      "key": "seftali",
+      "name": "Şeftali",
+      "aliases": [],
+      "kcal": {
+        "fdc": 169928,
+        "desc": "Peaches, yellow, raw"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 169928,
+            "desc": "Peaches, yellow, raw",
+            "portion": "medium (2-2/3\" dia)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 169928,
+            "desc": "Peaches, yellow, raw",
+            "portion": "cup slices"
+          }
+        }
+      ]
+    },
+    {
+      "key": "kayisi",
+      "name": "Kayısı",
+      "aliases": [],
+      "kcal": {
+        "fdc": 171697,
+        "desc": "Apricots, raw"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 171697,
+            "desc": "Apricots, raw",
+            "portion": "apricot"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 171697,
+            "desc": "Apricots, raw",
+            "portion": "cup, halves"
+          }
+        }
+      ]
+    },
+    {
+      "key": "incir",
+      "name": "İncir",
+      "aliases": [
+        "taze incir"
+      ],
+      "kcal": {
+        "fdc": 173021,
+        "desc": "Figs, raw"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 173021,
+            "desc": "Figs, raw",
+            "portion": "medium (2-1/4\" dia)"
+          }
+        }
+      ]
+    },
+    {
+      "key": "nar",
+      "name": "Nar",
+      "aliases": [],
+      "kcal": {
+        "fdc": 169134,
+        "desc": "Pomegranates, raw"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 169134,
+            "desc": "Pomegranates, raw",
+            "portion": "cup arils (seed/juice sacs)"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 169134,
+            "desc": "Pomegranates, raw",
+            "portion": "cup arils (seed/juice sacs)"
+          }
+        }
+      ],
+      "note": "Narın FDC'deki bütün meyve ağırlığı kabuk payını içerdiğinden adet birimi verilmedi; yenen taneler (aril) kap olarak tartılır."
+    },
+    {
+      "key": "ayva",
+      "name": "Ayva",
+      "aliases": [],
+      "kcal": {
+        "fdc": 168163,
+        "desc": "Quinces, raw"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 168163,
+            "desc": "Quinces, raw",
+            "portion": "fruit without refuse"
+          }
+        }
+      ],
+      "note": "Adet, FDC'nin atıksız (soyulmuş, çekirdeksiz) ayva ağırlığıdır; bütün ayva daha ağırdır."
+    },
+    {
+      "key": "erik",
+      "name": "Erik",
+      "aliases": [],
+      "kcal": {
+        "fdc": 169949,
+        "desc": "Plums, raw"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 169949,
+            "desc": "Plums, raw",
+            "portion": "fruit (2-1/8\" dia)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 169949,
+            "desc": "Plums, raw",
+            "portion": "cup, sliced"
+          }
+        }
+      ]
+    },
+    {
+      "key": "kivi",
+      "name": "Kivi",
+      "aliases": [],
+      "kcal": {
+        "fdc": 168153,
+        "desc": "Kiwifruit, green, raw"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 168153,
+            "desc": "Kiwifruit, green, raw",
+            "portion": "fruit (2\" dia)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 168153,
+            "desc": "Kiwifruit, green, raw",
+            "portion": "cup, sliced"
+          }
+        }
+      ]
+    },
+    {
+      "key": "dut",
+      "name": "Dut",
+      "aliases": [],
+      "kcal": {
+        "fdc": 169913,
+        "desc": "Mulberries, raw"
+      },
+      "units": [
+        {
+          "unit": "kase",
+          "default": true,
+          "container": {
+            "fdc": 169913,
+            "desc": "Mulberries, raw",
+            "portion": "cup"
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 169913,
+            "desc": "Mulberries, raw",
+            "portion": "cup"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ananas",
+      "name": "Ananas",
+      "aliases": [],
+      "kcal": {
+        "fdc": 169124,
+        "desc": "Pineapple, raw, all varieties"
+      },
+      "units": [
+        {
+          "unit": "dilim",
+          "default": true,
+          "portion": {
+            "fdc": 169124,
+            "desc": "Pineapple, raw, all varieties",
+            "portion": "slice (4-2/3\" dia x 3/4\" thick)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 169124,
+            "desc": "Pineapple, raw, all varieties",
+            "portion": "cup, chunks"
+          }
+        }
+      ]
+    },
+    {
+      "key": "kuru_kayisi",
+      "name": "Kuru kayısı",
+      "aliases": [],
+      "kcal": {
+        "fdc": 173941,
+        "desc": "Apricots, dried, sulfured, uncooked"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_kuru_meyve",
+            "grams": 40,
+            "why": "Bir avuç yaklaşık 5-6 kuru kayısı yarısıdır; adlandırılmış tahmin, FDC'de avuç ölçüsü yok."
+          }
+        },
+        {
+          "unit": "adet",
+          "portion": {
+            "fdc": 173941,
+            "desc": "Apricots, dried, sulfured, uncooked",
+            "portion": "half"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 173941,
+            "desc": "Apricots, dried, sulfured, uncooked",
+            "portion": "cup, halves"
+          }
+        }
+      ],
+      "note": "Adet FDC'nin 'half' (kayısı yarısı) ölçüsüdür; Türk kuru kayısısı genelde bundan daha iridir, sayıyla girerken avuç ya da kase tercih edilebilir."
+    },
+    {
+      "key": "kuru_uzum",
+      "name": "Kuru üzüm",
+      "aliases": [
+        "kuru üzüm"
+      ],
+      "kcal": {
+        "fdc": 168165,
+        "desc": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)"
+      },
+      "units": [
+        {
+          "unit": "avuc",
+          "default": true,
+          "estimate": {
+            "name": "avuc_kuru_meyve",
+            "grams": 30,
+            "why": "Bir avuç kuru üzüm yaklaşık 30 g (1 oz = 28,35 g ölçüsüne yakın); adlandırılmış tahmin."
+          }
+        },
+        {
+          "unit": "yemek_kasigi",
+          "container": {
+            "fdc": 168165,
+            "desc": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)",
+            "portion": "cup (not packed)"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 168165,
+            "desc": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)",
+            "portion": "cup (not packed)"
+          }
+        }
+      ]
+    },
+    {
+      "key": "hurma",
+      "name": "Hurma",
+      "aliases": [],
+      "kcal": {
+        "fdc": 168191,
+        "desc": "Dates, medjool"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 168191,
+            "desc": "Dates, medjool",
+            "portion": "date, pitted"
+          }
+        }
+      ],
+      "note": "FDC'nin Medjool hurma kaydı (çekirdeksiz tek hurma 24 g)."
+    },
+    {
+      "key": "kuru_incir",
+      "name": "Kuru incir",
+      "aliases": [],
+      "kcal": {
+        "fdc": 174665,
+        "desc": "Figs, dried, uncooked"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 174665,
+            "desc": "Figs, dried, uncooked",
+            "portion": "fig"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 174665,
+            "desc": "Figs, dried, uncooked",
+            "portion": "cup"
+          }
+        }
+      ],
+      "note": "Adet FDC'nin kuru incir ölçüsüdür (8,4 g); Türk kuru incirleri daha iri olabilir, gerekirse düzenlenir."
+    },
+    {
+      "key": "kuru_erik",
+      "name": "Kuru erik",
+      "aliases": [],
+      "kcal": {
+        "fdc": 168162,
+        "desc": "Plums, dried (prunes), uncooked"
+      },
+      "units": [
+        {
+          "unit": "adet",
+          "default": true,
+          "portion": {
+            "fdc": 168162,
+            "desc": "Plums, dried (prunes), uncooked",
+            "portion": "prune, pitted"
+          }
+        },
+        {
+          "unit": "kase",
+          "container": {
+            "fdc": 168162,
+            "desc": "Plums, dried (prunes), uncooked",
+            "portion": "cup, pitted"
+          }
+        }
+      ]
+    }
+  ]
+}
